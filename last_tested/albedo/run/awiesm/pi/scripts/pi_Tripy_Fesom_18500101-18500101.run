@@ -25,7 +25,7 @@ module load netcdf-fortran/4.5.4-openmpi4.1.3-intel2021.6.0
 module load netcdf-cxx4/4.3.1-openmpi4.1.3-intel2021.6.0
 module load eccodes/2.25.0-openmpi4.1.3-intel2021.6.0
 module load libaec/1.0.6-intel2021.6.0
-module load cdo/2.0.5
+module load cdo/2.5.2
 module load nco/5.0.1
 module load git/2.35.2
 module load perl/5.35.0-gcc12.1.0
@@ -70,7 +70,7 @@ unset SLURM_MEM_PER_CPU
 ulimit -s unlimited
 # 3...2...1...Liftoff!
 
-echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 1850-01-01T00:00:00 44992751 - start" >> <TEST_DIR>/run/awiesm//pi/log//pi_awiesm.log
+echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 1850-01-01T00:00:00 49621962 - start" >> <TEST_DIR>/run/awiesm//pi/log//pi_awiesm.log
 
 cd <TEST_DIR>/run/awiesm//pi/run_18500101-18500101/work/
 time srun -l --kill-on-bad-exit=1 --cpu_bind=cores <TEST_DIR>/run/awiesm//pi/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/awiesm//pi/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-04T00:00:00 /albedo/pool/FESOM2//core2/ <TEST_DIR>/run/awiesm/ pi conda False NOT_SET NOT_SET 2>&1 &
