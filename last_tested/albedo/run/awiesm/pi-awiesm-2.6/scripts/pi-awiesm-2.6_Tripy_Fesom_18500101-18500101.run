@@ -71,7 +71,7 @@ unset SLURM_MEM_PER_CPU
 ulimit -s unlimited
 # 3...2...1...Liftoff!
 
-echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 1850-01-01T00:00:00 49621961 - start" >> <TEST_DIR>/run/awiesm//pi-awiesm-2.6/log//pi-awiesm-2.6_awiesm.log
+echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 1850-01-01T00:00:00 51821513 - start" >> <TEST_DIR>/run/awiesm//pi-awiesm-2.6/log//pi-awiesm-2.6_awiesm.log
 
 cd <TEST_DIR>/run/awiesm//pi-awiesm-2.6/run_18500101-18500101/work/
 time srun -l --kill-on-bad-exit=1 --cpu_bind=cores <TEST_DIR>/run/awiesm//pi-awiesm-2.6/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/awiesm//pi-awiesm-2.6/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-04T00:00:00 /albedo/pool/FESOM2//core2/ <TEST_DIR>/run/awiesm/ pi-awiesm-2.6 conda False NOT_SET NOT_SET 2>&1 &
