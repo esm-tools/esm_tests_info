@@ -20,6 +20,18 @@ finished_config:
     - "  vis_project: "
 finished_config_dicts:
     - "files_missing_when_preparing_run"
+# Only applied when running in GitHub (``esm_tests -g``)
+github:
+    # Dictionaries ignored in the ``finished_config.yaml`` comparison, but kept in the
+    # saved ``last_tested`` files, as the HPC runs do compute and compare them
+    compare_only_finished_config_dicts:
+        # Git hashes/diffs of the model sources, not available in GitHub (no sources)
+        - "^\\s*vcs_info"
+        # PROVISIONAL: until the ``last_tested`` files are updated to the recipes that
+        # write the finished config after ``modify_namelists`` and to the removal of
+        # ``namelist_objs``
+        - "^\\s*namelists"
+        - "^\\s*namelist_objs"
 # Not an ignore list: strings left untouched when user-specific info is replaced by
 # placeholders (e.g. ``<USER_ACCOUNT>``), for all models. Use it for hard-coded paths
 # that contain the username of the test-pool owner, so they are not substituted when
