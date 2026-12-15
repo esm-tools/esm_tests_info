@@ -26,7 +26,7 @@ general:
   esm_runscript_dir: <RUNSCRIPT_PATH> # no provenance info
   esm_couplings_dir: <COUPLINGS_PATH> # no provenance info
   expid: fesom2.0-initial-monthly # no provenance info
-  account: None # <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/fesom2.0-initial-monthly.yaml,line:2,col:18
+  account: ab0995 # <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/fesom2.0-initial-monthly.yaml,line:2,col:18
   setup_name: fesom # <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/fesom2.0-initial-monthly.yaml,line:3,col:21
   version: 2 # <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/fesom2.0-initial-monthly.yaml,line:4,col:18
   compute_time: 00:08:00 # <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/fesom2.0-initial-monthly.yaml,line:5,col:23
@@ -45,7 +45,7 @@ general:
   verbose: false # no provenance info
   contained_run: # no provenance info
   open_run: true # no provenance info
-  check: true # no provenance info
+  check: false # no provenance info
   modify_config_file: # no provenance info
   last_jobtype: prepcompute # no provenance info
   task: prepcompute # no provenance info
@@ -61,7 +61,7 @@ general:
   ignore_config_warnings: false # no provenance info
   computer_name: levante # no provenance info
   jobtype: prepcompute # no provenance info
-  original_command: fesom2.0-initial-monthly.yaml -e fesom2.0-initial-monthly --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+  original_command: fesom2.0-initial-monthly.yaml -e fesom2.0-initial-monthly --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
   started_from: <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/ # no provenance info
   scriptname: fesom2.0-initial-monthly.yaml # no provenance info
   isinteractive: false # no provenance info
@@ -95,7 +95,7 @@ general:
     contained_run: # no provenance info
     open_run: true # no provenance info
     expid: fesom2.0-initial-monthly # no provenance info
-    check: true # no provenance info
+    check: false # no provenance info
     modify_config_file: # no provenance info
     last_jobtype: prepcompute # no provenance info
     task: prepcompute # no provenance info
@@ -112,7 +112,7 @@ general:
     computer_name: levante # no provenance info
     jobtype: prepcompute # no provenance info
     use_venv: false # no provenance info
-    original_command: fesom2.0-initial-monthly.yaml -e fesom2.0-initial-monthly --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+    original_command: fesom2.0-initial-monthly.yaml -e fesom2.0-initial-monthly --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
     started_from: <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/ # no provenance info
     scriptname: fesom2.0-initial-monthly.yaml # no provenance info
     runscript_abspath: <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/scripts/fesom2.0-initial-monthly.yaml # no provenance info
@@ -252,7 +252,7 @@ general:
         - compute_general  # no provenance info
         submit_to_batch_system: true  # no provenance info
         batch_or_shell: batch # no provenance info
-        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:62,col:27
+        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:65,col:27
         run_before: tidy # no provenance info
         order_in_cluster: sequential # no provenance info
         nproc: 288 # no provenance info
@@ -279,7 +279,7 @@ general:
         nproc: 288  # no provenance info
         run_before: tidy # no provenance info
         submit_to_batch_system: true # no provenance info
-        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:62,col:27
+        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:65,col:27
         subjob_cluster: compute # no provenance info
       tidy_general:
         nproc: 1  # no provenance info
@@ -289,12 +289,12 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 562 # no provenance info
+  jobid: 1216805 # no provenance info
   batch: slurm # no provenance info
   experiment_log_file: <TEST_DIR>/run/fesom//fesom2.0-initial-monthly/log//fesom2.0-initial-monthly_fesom.log # no provenance info
-  esm_tools_version: 6.71.5 # no provenance info
-  logfile_path: <TEST_DIR>/run/fesom//fesom2.0-initial-monthly/log//fesom2.0-initial-monthly_fesom_prepcompute_20010101-20010131_562.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom2.0-initial-monthly/run_20010101-20010131/log//fesom2.0-initial-monthly_fesom_prepcompute_20010101-20010131_562.log # no provenance info
+  esm_tools_version: 6.72.0 # no provenance info
+  logfile_path: <TEST_DIR>/run/fesom//fesom2.0-initial-monthly/log//fesom2.0-initial-monthly_fesom_prepcompute_20010101-20010131_1216805.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom2.0-initial-monthly/run_20010101-20010131/log//fesom2.0-initial-monthly_fesom_prepcompute_20010101-20010131_1216805.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -314,115 +314,127 @@ general:
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:34,col:41
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
+  vcs_info:
+    fesom:
+      path: <TEST_DIR>/comp/fesom/fesom-2.0  # no provenance info
+      hash: 356c3c15 # no provenance info
+      branch_name: DETACHED HEAD at tag 2.0.2 # no provenance info
+      diffs: '' # no provenance info
+    esm_tools:
+      path: <CONFIGS_PATH>/../  # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: v6.68.0-rc.4/dev # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..3e8819b59 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit 3e8819b59f468287b5448fa30ee7573f1f6e99ba" # no provenance info
 computer:
   name: levante  # <CONFIGS_PATH>/machines/levante.yaml,line:4,col:11
-  account: None # <CONFIGS_PATH>/machines/levante.yaml,line:7,col:14
-  use_hyperthreading: false # <CONFIGS_PATH>/machines/levante.yaml,line:9,col:25
-  accounting: true # <CONFIGS_PATH>/machines/levante.yaml,line:44,col:17
-  batch_system: slurm # <CONFIGS_PATH>/machines/levante.yaml,line:46,col:19
-  hetjob_flag: hetjob # <CONFIGS_PATH>/machines/levante.yaml,line:47,col:18
+  hosted_by: https://esgvoc.ipsl.fr/resource/universe/organisation/dkrz # <CONFIGS_PATH>/machines/levante.yaml,line:7,col:16
+  account: None # <CONFIGS_PATH>/machines/levante.yaml,line:10,col:14
+  use_hyperthreading: false # <CONFIGS_PATH>/machines/levante.yaml,line:12,col:25
+  accounting: true # <CONFIGS_PATH>/machines/levante.yaml,line:47,col:17
+  batch_system: slurm # <CONFIGS_PATH>/machines/levante.yaml,line:49,col:19
+  hetjob_flag: hetjob # <CONFIGS_PATH>/machines/levante.yaml,line:50,col:18
   jobtype: prepcompute # no provenance info
-  sh_interpreter: /bin/bash # <CONFIGS_PATH>/machines/levante.yaml,line:49,col:21
-  partition: compute # <CONFIGS_PATH>/machines/levante.yaml,line:50,col:16
+  sh_interpreter: /bin/bash # <CONFIGS_PATH>/machines/levante.yaml,line:52,col:21
+  partition: compute # <CONFIGS_PATH>/machines/levante.yaml,line:53,col:16
   partitions:
     compute:
-      name: compute  # <CONFIGS_PATH>/machines/levante.yaml,line:62,col:27
-      cores_per_node: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:63,col:37
-    pp:
       name: compute  # <CONFIGS_PATH>/machines/levante.yaml,line:65,col:27
       cores_per_node: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:66,col:37
-  logical_cpus_per_core: 2  # <CONFIGS_PATH>/machines/levante.yaml,line:68,col:28
-  threads_per_core: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:69,col:23
+    pp:
+      name: compute  # <CONFIGS_PATH>/machines/levante.yaml,line:68,col:27
+      cores_per_node: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:69,col:37
+  logical_cpus_per_core: 2  # <CONFIGS_PATH>/machines/levante.yaml,line:71,col:28
+  threads_per_core: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:72,col:23
   pool_directories:
-    pool: /pool/data  # <CONFIGS_PATH>/machines/levante.yaml,line:72,col:19
-    focipool: /work/bb0519/foci_input2 # <CONFIGS_PATH>/machines/levante.yaml,line:73,col:23
-  pool_dir: /pool/data # <CONFIGS_PATH>/machines/levante.yaml,line:75,col:16
-  compiler_mpi: intel2022_openmpi # <CONFIGS_PATH>/machines/levante.yaml,line:78,col:19
-  iolibraries: system_libs # <CONFIGS_PATH>/machines/levante.yaml,line:81,col:18
+    pool: /pool/data  # <CONFIGS_PATH>/machines/levante.yaml,line:75,col:19
+    focipool: /work/bb0519/foci_input2 # <CONFIGS_PATH>/machines/levante.yaml,line:76,col:23
+  pool_dir: /pool/data # <CONFIGS_PATH>/machines/levante.yaml,line:78,col:16
+  compiler_mpi: intel2022_openmpi # <CONFIGS_PATH>/machines/levante.yaml,line:81,col:19
+  iolibraries: system_libs # <CONFIGS_PATH>/machines/levante.yaml,line:84,col:18
   module_actions:
-  - purge  # <CONFIGS_PATH>/machines/levante.yaml,line:84,col:15
-  - load git/2.31.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:86,col:15
-  - load cdo/2.0.5-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:87,col:15
-  - load nco/5.0.6-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:88,col:15
-  - load intel-oneapi-compilers/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:214,col:31
-  - load intel-oneapi-mkl/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:215,col:31
-  - load openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:216,col:31
-  - load netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:19
-  - load netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:19
-  - load hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:310,col:19
+  - purge  # <CONFIGS_PATH>/machines/levante.yaml,line:87,col:15
+  - load git/2.31.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:89,col:15
+  - load cdo/2.0.5-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:90,col:15
+  - load nco/5.0.6-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:91,col:15
+  - load intel-oneapi-compilers/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:217,col:31
+  - load intel-oneapi-mkl/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:218,col:31
+  - load openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:219,col:31
+  - load netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:311,col:19
+  - load netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:312,col:19
+  - load hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:313,col:19
   export_vars:
-    LC_ALL: en_US.UTF-8  # <CONFIGS_PATH>/machines/levante.yaml,line:97,col:21
-    CPU_MODEL: AMD_EPYC_ZEN3 # <CONFIGS_PATH>/machines/levante.yaml,line:100,col:24
-    FESOM_PLATFORM_STRATEGY: levante.dkrz.de # <CONFIGS_PATH>/machines/levante.yaml,line:101,col:38
-    I_MPI_PMI_LIBRARY: /usr/lib64/libpmi2.so # <CONFIGS_PATH>/machines/levante.yaml,line:104,col:32
-    I_MPI_PMI: pmi2 # <CONFIGS_PATH>/machines/levante.yaml,line:105,col:24
-    FI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:106,col:26
-    I_MPI_OFI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:107,col:33
-    I_MPI_FABRICS: shm:ofi # <CONFIGS_PATH>/machines/levante.yaml,line:108,col:28
-    HCOLL_ENABLE_MCAST_ALL: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:114,col:37
-    HCOLL_MAIN_IB: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:115,col:28
-    UCX_IB_ADDR_TYPE: ib_global # <CONFIGS_PATH>/machines/levante.yaml,line:116,col:31
-    UCX_NET_DEVICES: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:117,col:30
-    UCX_TLS: mm,knem,cma,dc_mlx5,dc_x,self # <CONFIGS_PATH>/machines/levante.yaml,line:118,col:22
-    UCX_UNIFIED_MODE: y # <CONFIGS_PATH>/machines/levante.yaml,line:119,col:31
-    KMP_LIBRARY: turnaround # <CONFIGS_PATH>/machines/levante.yaml,line:122,col:26
-    KMP_AFFINITY: granularity=fine,scatter # <CONFIGS_PATH>/machines/levante.yaml,line:123,col:27
-    OMPI_MCA_btl: self # <CONFIGS_PATH>/machines/levante.yaml,line:130,col:31
-    OMPI_MCA_coll: ^ml # <CONFIGS_PATH>/machines/levante.yaml,line:131,col:32
-    OMPI_MCA_coll_hcoll_enable: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:132,col:45
-    OMPI_MCA_io: romio321 # <CONFIGS_PATH>/machines/levante.yaml,line:133,col:30
-    OMPI_MCA_osc: pt2pt # <CONFIGS_PATH>/machines/levante.yaml,line:134,col:31
-    OMPI_MCA_pml: ucx # <CONFIGS_PATH>/machines/levante.yaml,line:135,col:31
-    FC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:219,col:33
-    F77: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:220,col:34
-    MPICC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:221,col:36
-    MPIFC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:222,col:36
-    CC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:223,col:33
-    CXX: mpicxx # <CONFIGS_PATH>/machines/levante.yaml,line:224,col:34
-    MPIROOT: "\"$(mpif90 -show | perl -lne 'm{ -I(.*?)/include } and print $1')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:225,col:38
-    MPI_LIB: "\"$(mpif90 -show |sed -e 's/^[^ ]*//' -e 's/-[I][^ ]*//g')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:226,col:38
-    MPI_HOME: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:228,col:39
-    MPI_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:229,col:39
-    mpi_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:230,col:39
-    MPI_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:231,col:38
-    mpi_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:232,col:38
-    IO_LIB_ROOT: /work/ab0246/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:313,col:30
-    HDF5ROOT: /sw/spack-levante/hdf5-1.12.1-tvymb5 # <CONFIGS_PATH>/machines/levante.yaml,line:316,col:27
-    HDF5_C_INCLUDE_DIRECTORIES: $HDF5ROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:317,col:45
-    HDF5_ROOT: $HDF5ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:318,col:28
-    NETCDFFROOT: /sw/spack-levante/netcdf-fortran-4.5.3-k6xq5g # <CONFIGS_PATH>/machines/levante.yaml,line:320,col:30
-    NETCDF_Fortran_INCLUDE_DIRECTORIES: $NETCDFFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:321,col:53
-    NetCDF_Fortran_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:322,col:38
-    NETCDF_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:323,col:30
-    NETCDFROOT: /sw/spack-levante/netcdf-c-4.8.1-2k3cmu # <CONFIGS_PATH>/machines/levante.yaml,line:325,col:29
-    NETCDF_C_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:326,col:47
-    NETCDF_CXX_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:327,col:49
-    NETCDF_CXX_LIBRARIES: $NETCDFROOT/lib # <CONFIGS_PATH>/machines/levante.yaml,line:328,col:39
-    NetCDF_C_ROOT: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:329,col:32
-    NETCDF_PATH: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:330,col:30
-    ECCODESROOT: $IO_LIB_ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:332,col:30
-    OASIS_NETCDF: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:334,col:31
-    OASIS_NETCDFF: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:335,col:32
-    PSMPIFLAGS: '"-lrt -lm -ldl"' # <CONFIGS_PATH>/machines/levante.yaml,line:339,col:29
-    LAPACK_LIB: "'-mkl=sequential'" # <CONFIGS_PATH>/machines/levante.yaml,line:342,col:29
-    ZLIBROOT: /usr # <CONFIGS_PATH>/machines/levante.yaml,line:345,col:27
-    OASIS3MCT_FC_LIB: '"-L$NETCDFFROOT/lib -lnetcdff"' # <CONFIGS_PATH>/machines/levante.yaml,line:349,col:35
-    PERL5LIB: /usr/lib64/perl5 # <CONFIGS_PATH>/machines/levante.yaml,line:352,col:27
-    LD_LIBRARY_PATH[(0)]: $HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:354,col:39
-    LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:357,col:39
-    LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
-    ACCOUNT: None # no provenance info
+    LC_ALL: en_US.UTF-8  # <CONFIGS_PATH>/machines/levante.yaml,line:100,col:21
+    CPU_MODEL: AMD_EPYC_ZEN3 # <CONFIGS_PATH>/machines/levante.yaml,line:103,col:24
+    FESOM_PLATFORM_STRATEGY: levante.dkrz.de # <CONFIGS_PATH>/machines/levante.yaml,line:104,col:38
+    I_MPI_PMI_LIBRARY: /usr/lib64/libpmi2.so # <CONFIGS_PATH>/machines/levante.yaml,line:107,col:32
+    I_MPI_PMI: pmi2 # <CONFIGS_PATH>/machines/levante.yaml,line:108,col:24
+    FI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:109,col:26
+    I_MPI_OFI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:110,col:33
+    I_MPI_FABRICS: shm:ofi # <CONFIGS_PATH>/machines/levante.yaml,line:111,col:28
+    HCOLL_ENABLE_MCAST_ALL: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:117,col:37
+    HCOLL_MAIN_IB: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:118,col:28
+    UCX_IB_ADDR_TYPE: ib_global # <CONFIGS_PATH>/machines/levante.yaml,line:119,col:31
+    UCX_NET_DEVICES: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:120,col:30
+    UCX_TLS: mm,knem,cma,dc_mlx5,dc_x,self # <CONFIGS_PATH>/machines/levante.yaml,line:121,col:22
+    UCX_UNIFIED_MODE: y # <CONFIGS_PATH>/machines/levante.yaml,line:122,col:31
+    KMP_LIBRARY: turnaround # <CONFIGS_PATH>/machines/levante.yaml,line:125,col:26
+    KMP_AFFINITY: granularity=fine,scatter # <CONFIGS_PATH>/machines/levante.yaml,line:126,col:27
+    OMPI_MCA_btl: self # <CONFIGS_PATH>/machines/levante.yaml,line:133,col:31
+    OMPI_MCA_coll: ^ml # <CONFIGS_PATH>/machines/levante.yaml,line:134,col:32
+    OMPI_MCA_coll_hcoll_enable: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:135,col:45
+    OMPI_MCA_io: romio321 # <CONFIGS_PATH>/machines/levante.yaml,line:136,col:30
+    OMPI_MCA_osc: pt2pt # <CONFIGS_PATH>/machines/levante.yaml,line:137,col:31
+    OMPI_MCA_pml: ucx # <CONFIGS_PATH>/machines/levante.yaml,line:138,col:31
+    FC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:222,col:33
+    F77: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:223,col:34
+    MPICC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:224,col:36
+    MPIFC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:225,col:36
+    CC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:226,col:33
+    CXX: mpicxx # <CONFIGS_PATH>/machines/levante.yaml,line:227,col:34
+    MPIROOT: "\"$(mpif90 -show | perl -lne 'm{ -I(.*?)/include } and print $1')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:228,col:38
+    MPI_LIB: "\"$(mpif90 -show |sed -e 's/^[^ ]*//' -e 's/-[I][^ ]*//g')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:229,col:38
+    MPI_HOME: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:231,col:39
+    MPI_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:232,col:39
+    mpi_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:233,col:39
+    MPI_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:234,col:38
+    mpi_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:235,col:38
+    IO_LIB_ROOT: /work/ab0246/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:316,col:30
+    HDF5ROOT: /sw/spack-levante/hdf5-1.12.1-tvymb5 # <CONFIGS_PATH>/machines/levante.yaml,line:319,col:27
+    HDF5_C_INCLUDE_DIRECTORIES: $HDF5ROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:320,col:45
+    HDF5_ROOT: $HDF5ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:321,col:28
+    NETCDFFROOT: /sw/spack-levante/netcdf-fortran-4.5.3-k6xq5g # <CONFIGS_PATH>/machines/levante.yaml,line:323,col:30
+    NETCDF_Fortran_INCLUDE_DIRECTORIES: $NETCDFFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:324,col:53
+    NetCDF_Fortran_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:325,col:38
+    NETCDF_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:326,col:30
+    NETCDFROOT: /sw/spack-levante/netcdf-c-4.8.1-2k3cmu # <CONFIGS_PATH>/machines/levante.yaml,line:328,col:29
+    NETCDF_C_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:329,col:47
+    NETCDF_CXX_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:330,col:49
+    NETCDF_CXX_LIBRARIES: $NETCDFROOT/lib # <CONFIGS_PATH>/machines/levante.yaml,line:331,col:39
+    NetCDF_C_ROOT: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:332,col:32
+    NETCDF_PATH: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:333,col:30
+    ECCODESROOT: $IO_LIB_ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:335,col:30
+    OASIS_NETCDF: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:337,col:31
+    OASIS_NETCDFF: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:338,col:32
+    PSMPIFLAGS: '"-lrt -lm -ldl"' # <CONFIGS_PATH>/machines/levante.yaml,line:342,col:29
+    LAPACK_LIB: "'-mkl=sequential'" # <CONFIGS_PATH>/machines/levante.yaml,line:345,col:29
+    ZLIBROOT: /usr # <CONFIGS_PATH>/machines/levante.yaml,line:348,col:27
+    OASIS3MCT_FC_LIB: '"-L$NETCDFFROOT/lib -lnetcdff"' # <CONFIGS_PATH>/machines/levante.yaml,line:352,col:35
+    PERL5LIB: /usr/lib64/perl5 # <CONFIGS_PATH>/machines/levante.yaml,line:355,col:27
+    LD_LIBRARY_PATH[(0)]: $HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:357,col:39
+    LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
+    LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:363,col:39
+    ACCOUNT: ab0995 # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/fesom/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/fesom/fesom-2.0 # no provenance info
-  load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:137,col:18
-  load_libaec: false # <CONFIGS_PATH>/machines/levante.yaml,line:144,col:18
-  load_tbb: false # <CONFIGS_PATH>/machines/levante.yaml,line:156,col:15
-  fc: $FC # <CONFIGS_PATH>/machines/levante.yaml,line:529,col:9
-  cc: $CC # <CONFIGS_PATH>/machines/levante.yaml,line:530,col:9
-  mpifc: $MPIFC # <CONFIGS_PATH>/machines/levante.yaml,line:531,col:12
-  mpicc: $MPICC # <CONFIGS_PATH>/machines/levante.yaml,line:532,col:12
-  cxx: $CXX # <CONFIGS_PATH>/machines/levante.yaml,line:533,col:10
-  launcher_flags: -l # <CONFIGS_PATH>/machines/levante.yaml,line:540,col:21
+  load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:140,col:18
+  load_libaec: false # <CONFIGS_PATH>/machines/levante.yaml,line:147,col:18
+  load_tbb: false # <CONFIGS_PATH>/machines/levante.yaml,line:159,col:15
+  fc: $FC # <CONFIGS_PATH>/machines/levante.yaml,line:532,col:9
+  cc: $CC # <CONFIGS_PATH>/machines/levante.yaml,line:533,col:9
+  mpifc: $MPIFC # <CONFIGS_PATH>/machines/levante.yaml,line:534,col:12
+  mpicc: $MPICC # <CONFIGS_PATH>/machines/levante.yaml,line:535,col:12
+  cxx: $CXX # <CONFIGS_PATH>/machines/levante.yaml,line:536,col:10
+  launcher_flags: -l # <CONFIGS_PATH>/machines/levante.yaml,line:543,col:21
   header_start: '#SBATCH' # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:6,col:19
   submit: sbatch # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:7,col:13
   launcher: srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:8,col:15
@@ -444,7 +456,7 @@ computer:
   output_flags: --output=<TEST_DIR>/run/fesom//fesom2.0-initial-monthly/log/fesom2.0-initial-monthly_fesom_@jobtype@_20010101-20010131_%j.log --error=<TEST_DIR>/run/fesom//fesom2.0-initial-monthly/log/fesom2.0-initial-monthly_fesom_@jobtype@_20010101-20010131_%j.log # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:51,col:19
   name_flag: --job-name=fesom2.0-initial-monthly # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:52,col:16
   taskset: false # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:54,col:14
-  mt_launcher_flag: --hint=nomultithread # <CONFIGS_PATH>/machines/levante.yaml,line:34,col:55
+  mt_launcher_flag: --hint=nomultithread # <CONFIGS_PATH>/machines/levante.yaml,line:37,col:55
   submitted: false # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:101,col:16
   script_name: <--methods.scriptname-- # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:102,col:18
   actual_script_dir: <--methods.script_dir-- # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:103,col:24
@@ -469,30 +481,30 @@ computer:
   nnodes: 1 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:152,col:13
   model: computer # no provenance info
   add_export_vars:
-    ACCOUNT: None  # no provenance info
+    ACCOUNT: ab0995  # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/fesom/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/fesom/fesom-2.0 # no provenance info
   post_run_commands:
   - '@conda_activate@'  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:55,col:11
-  launched_with_conda: false  # no provenance info
+  launched_with_conda: true  # no provenance info
   heterogeneous_parallelization: false # no provenance info
   load_python_command: []
-  lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:154,col:22
-  lib_tbbmalloc: '' # <CONFIGS_PATH>/machines/levante.yaml,line:164,col:28
-  partition_name: compute # <CONFIGS_PATH>/machines/levante.yaml,line:54,col:37
-  partition_cpn: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:55,col:36
-  python_version: python3/2023.01-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:207,col:37
-  mod_netcdf_c: netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:209,col:35
-  mod_netcdf_f: netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:210,col:35
-  mod_hdf5: hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:211,col:31
-  netcdf_cxx_root: /work/ab0995/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:212,col:38
-  libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:304,col:29
-  libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:305,col:26
-  tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:306,col:23
-  accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
+  lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:157,col:22
+  lib_tbbmalloc: '' # <CONFIGS_PATH>/machines/levante.yaml,line:167,col:28
+  partition_name: compute # <CONFIGS_PATH>/machines/levante.yaml,line:57,col:37
+  partition_cpn: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:58,col:36
+  python_version: python3/2023.01-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:210,col:37
+  mod_netcdf_c: netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:212,col:35
+  mod_netcdf_f: netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:213,col:35
+  mod_hdf5: hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:214,col:31
+  netcdf_cxx_root: /work/ab0995/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:215,col:38
+  libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:307,col:29
+  libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:26
+  tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:23
+  accounting_flag: --account=ab0995 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: cores # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:79,col:23
   srun_execution_command: srun -l --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:80,col:37
-  hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:33,col:58
+  hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:36,col:58
   execution_command: srun -l --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:85,col:40
   debugger_flags_prelauncher: '' # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:95,col:45
 dask:
@@ -1258,373 +1270,6 @@ fesom:
   restart_out_intermediate:
     oce_restart: <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/run_20010101-20010131/restart/fesom/fesom.2001.oce.restart.nc  # no provenance info
     ice_restart: <TEST_DIR>/run/fesom/fesom2.0-initial-monthly/run_20010101-20010131/restart/fesom/fesom.2001.ice.restart.nc # no provenance info
-  namelist_objs:
-    namelist.config:
-      modelname:
-        runid: fesom  # no provenance info
-      timestep:
-        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:305,col:43
-        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:306,col:41
-        run_length_unit: m # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:307,col:46
-      clockinit:
-        timenew: 0.0  # no provenance info
-        daynew: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:293,col:37
-        yearnew: 2001 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:294,col:38
-      paths:
-        meshpath: /pool/data/AWICM/FESOM2/MESHES/CORE2/  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:299,col:39
-        climatedatapath: /pool/data/AWICM/FESOM2/INITIAL/phc3.0/ # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:301,col:46
-        resultpath: <TEST_DIR>/run/fesom//fesom2.0-initial-monthly/run_20010101-20010131/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:303,col:41
-        forcingdatapath: /pool/data/AWICM/FESOM2//FORCING/ # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:298,col:46
-      initialization:
-        oceclimadataname: Winter_PHC3_ts.out  # no provenance info
-        use_prepared_init_ice: false # no provenance info
-      inout:
-        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:309,col:42
-        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:310,col:44
-        output_length_unit: m # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:311,col:49
-        output_offset: 64 # no provenance info
-        restart_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:312,col:45
-        restart_length_unit: m # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:313,col:50
-        restart_offset: 64 # no provenance info
-        logfile_outfreq: 100 # no provenance info
-        use_means: false # no provenance info
-      mesh_def:
-        grid_type: 1  # no provenance info
-        use_ale: true # no provenance info
-        which_ale: linfs # no provenance info
-        use_partial_cell: false # no provenance info
-        min_hnode: 0.25 # no provenance info
-        lzstar_lev: 3 # no provenance info
-      geometry:
-        cartesian: false  # no provenance info
-        fplane: false # no provenance info
-        betaplane: false # no provenance info
-        f_fplane: -0.00014 # no provenance info
-        beta_betaplane: 2e-11 # no provenance info
-        cyclic_length: 360.0 # no provenance info
-        rotated_grid: true # no provenance info
-        alphaeuler: 50.0 # no provenance info
-        betaeuler: 15.0 # no provenance info
-        gammaeuler: -90.0 # no provenance info
-        force_rotation: false # no provenance info
-      calendar:
-        include_fleapyear: false  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:296,col:48
-      run_config:
-        use_ice: true  # no provenance info
-        use_floatice: false # no provenance info
-        use_sw_pene: true # no provenance info
-        toy_ocean: false # no provenance info
-      machine:
-        n_levels: 3  # no provenance info
-        n_part:
-        - 2  # no provenance info
-        - 4 # no provenance info
-        - 36 # no provenance info
-    namelist.forcing:
-      forcing_exchange_coeff:
-        ce_atm_oce: 0.00175  # no provenance info
-        ch_atm_oce: 0.00175 # no provenance info
-        cd_atm_oce: 0.001 # no provenance info
-        ce_atm_ice: 0.00175 # no provenance info
-        ch_atm_ice: 0.00175 # no provenance info
-        cd_atm_ice: 0.0012 # no provenance info
-      forcing_source:
-        wind_data_source: CORE2  # no provenance info
-        rad_data_source: CORE2 # no provenance info
-        precip_data_source: CORE2 # no provenance info
-        runoff_data_source: CORE2 # no provenance info
-        sss_data_source: CORE2 # no provenance info
-        wind_ttp_ind: 1 # no provenance info
-        rad_ttp_ind: 2 # no provenance info
-        precip_ttp_ind: 3 # no provenance info
-        runoff_ttp_ind: 4 # no provenance info
-        sss_ttp_ind: 4 # no provenance info
-      forcing_bulk:
-        aomip_drag_coeff: false  # no provenance info
-        ncar_bulk_formulae: true # no provenance info
-      land_ice:
-        use_landice_water: false  # no provenance info
-        landice_start_mon: 5 # no provenance info
-        landice_end_mon: 10 # no provenance info
-      namsbc:
-        nm_xwind_file: /pool/data/AWICM/FESOM2//FORCING//u_10.  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:316,col:44
-        nm_ywind_file: /pool/data/AWICM/FESOM2//FORCING//v_10. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:317,col:44
-        nm_humi_file: /pool/data/AWICM/FESOM2//FORCING//q_10. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:318,col:43
-        nm_qsr_file: /pool/data/AWICM/FESOM2//FORCING//ncar_rad. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:319,col:42
-        nm_qlw_file: /pool/data/AWICM/FESOM2//FORCING//ncar_rad. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:320,col:42
-        nm_tair_file: /pool/data/AWICM/FESOM2//FORCING//t_10. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:321,col:43
-        nm_prec_file: /pool/data/AWICM/FESOM2//FORCING//ncar_precip. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:322,col:43
-        nm_snow_file: /pool/data/AWICM/FESOM2//FORCING//ncar_precip. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:323,col:43
-        nm_mslp_file: /pool/data/AWICM/FESOM2//FORCING//slp. # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:324,col:43
-        nm_runoff_file: /pool/data/AWICM/FESOM2//FORCING//runoff.nc # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:325,col:45
-        nm_sss_data_file: /pool/data/AWICM/FESOM2//FORCING//PHC2_salx.nc # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:326,col:47
-    namelist.oce:
-      oce_dyn:
-        c_d: 0.0025  # no provenance info
-        a_ver: 0.0001 # no provenance info
-        laplacian: false # no provenance info
-        a_hor: 0.0 # no provenance info
-        a_hor_max: 0.0 # no provenance info
-        div_c: 0.5 # no provenance info
-        leith_c: 0.05 # no provenance info
-        tau_c: 0.0 # no provenance info
-        smag_c: 0.0 # no provenance info
-        biharmonic: false # no provenance info
-        abh0: 0.0 # no provenance info
-        scale_area: 5800000000.0 # no provenance info
-        mom_adv: 2 # no provenance info
-        free_slip: false # no provenance info
-        i_vert_visc: true # no provenance info
-        w_split: false # no provenance info
-        w_exp_max: 0.001 # no provenance info
-        spp: false # no provenance info
-        fer_gm: true # no provenance info
-        k_gm: 3000.0 # no provenance info
-        scaling_ferreira: true # no provenance info
-        scaling_rossby: false # no provenance info
-        scaling_resolution: true # no provenance info
-        scaling_fesom14: true # no provenance info
-        redi: true # no provenance info
-        visc_sh_limit: 0.005 # no provenance info
-        mix_scheme: KPP # no provenance info
-        ricr: 0.3 # no provenance info
-        concv: 1.6 # no provenance info
-      oce_tra:
-        diff_sh_limit: 0.05  # no provenance info
-        kv0_const: false # no provenance info
-        double_diffusion: false # no provenance info
-        k_ver: 1e-05 # no provenance info
-        k_hor: 3000.0 # no provenance info
-        surf_relax_t: 0.0 # no provenance info
-        surf_relax_s: 0.0 # no provenance info
-        balance_salt_water: true # no provenance info
-        clim_relax: 0.0 # no provenance info
-        ref_sss_local: true # no provenance info
-        ref_sss: 34.0 # no provenance info
-        i_vert_diff: true # no provenance info
-        tracer_adv: 2 # no provenance info
-        num_tracers: 2 # no provenance info
-        tracer_id:
-        - 0  # no provenance info
-        - 1 # no provenance info
-      oce_init3d:
-        n_ic3d: 2  # no provenance info
-        idlist:
-        - 1  # no provenance info
-        - 0 # no provenance info
-        filelist:
-        - phc3.0_winter.nc  # no provenance info
-        - phc3.0_winter.nc # no provenance info
-        varlist:
-        - salt  # no provenance info
-        - temp # no provenance info
-    namelist.ice:
-      ice_dyn:
-        whichevp: 0  # no provenance info
-        pstar: 30000.0 # no provenance info
-        delta_min: 1e-11 # no provenance info
-        evp_rheol_steps: 150 # no provenance info
-        cd_oce_ice: 0.0055 # no provenance info
-        ice_gamma_fct: 0.5 # no provenance info
-        ice_diff: 0.0 # no provenance info
-        theta_io: 0.0 # no provenance info
-        ice_ave_steps: 1 # no provenance info
-      ice_therm:
-        sice: 4.0  # no provenance info
-        h0: 0.5 # no provenance info
-        emiss_ice: 0.97 # no provenance info
-        emiss_wat: 0.97 # no provenance info
-        albsn: 0.81 # no provenance info
-        albsnm: 0.77 # no provenance info
-        albi: 0.7 # no provenance info
-        albim: 0.68 # no provenance info
-        albw: 0.1 # no provenance info
-    namelist.io:
-      nml_listsize:
-        io_listsize: 100  # no provenance info
-      nml_list:
-        io_list:
-        - 'sst       '  # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'sss       ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'vve_5     ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'uice      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'vice      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'a_ice     ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'm_ice     ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'thdgr     ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'thdgrsn   ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'm_snow    ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'MLD1      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'MLD2      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'fh        ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'fw        ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'atmice_x  ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'atmice_y  ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'atmoce_x  ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'atmoce_y  ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'alpha     ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'beta      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'runoff    ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'evap      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'prec      ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'hbl       ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'Bo        ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'tx_sur    ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'ty_sur    ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'curl_surf ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'fer_C     ' # no provenance info
-        - 1 # no provenance info
-        - m # no provenance info
-        - 4 # no provenance info
-        - 'temp      ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'salt      ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'otracers  ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'slope_x   ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'slope_y   ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'slope_z   ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'N2        ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'Kv        ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'u         ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'v         ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'w         ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'Av        ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'bolus_u   ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'bolus_v   ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'bolus_w   ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-        - 'fer_K     ' # no provenance info
-        - 1 # no provenance info
-        - y # no provenance info
-        - 4 # no provenance info
-    namelist.cvmix: {}
 defaults:
   clean_command: rm -rf build CMakeCache.txt  # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:1,col:16
   comp_command: mkdir -p build; cd build; cmake ..;   make install -j `nproc --all` # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:2,col:15

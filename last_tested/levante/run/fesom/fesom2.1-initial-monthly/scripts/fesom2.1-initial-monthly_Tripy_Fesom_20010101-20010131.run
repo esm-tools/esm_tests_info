@@ -4,7 +4,7 @@
 #SBATCH --ntasks=1
 #SBATCH --output=<TEST_DIR>/run/fesom//fesom2.1-initial-monthly/log/fesom2.1-initial-monthly_fesom_Tripy_Fesom_20010101-20010131_%j.log --error=<TEST_DIR>/run/fesom//fesom2.1-initial-monthly/log/fesom2.1-initial-monthly_fesom_Tripy_Fesom_20010101-20010131_%j.log
 #SBATCH --job-name=fesom2.1-initial-monthly
-#SBATCH --account=ab0246
+#SBATCH --account=ab0995
 #SBATCH --mail-type=NONE
 #SBATCH --ntasks-per-core=1
 #SBATCH --exclusive
@@ -84,7 +84,7 @@ export LD_LIBRARY_PATH=$HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRAR
 export LD_LIBRARY_PATH=/sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=/sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH
 export USER=<USER_ACCOUNT>
-export ACCOUNT=ab0246
+export ACCOUNT=ab0995
 export ESM_TESTING_DIR=<TEST_DIR>/run/fesom/
 export MODEL_DIR=<TEST_DIR>/comp/fesom/fesom-2.1
 export ENVIRONMENT_SET_BY_ESMTOOLS=TRUE
@@ -94,9 +94,9 @@ export ENVIRONMENT_SET_BY_ESMTOOLS=TRUE
 ulimit -s unlimited
 # 3...2...1...Liftoff!
 
-echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 2001-01-01T00:00:00 29273168 - start" >> <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/log//fesom2.1-initial-monthly_fesom.log
+echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 2001-01-01T00:00:00 29747518 - start" >> <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/log//fesom2.1-initial-monthly_fesom.log
 
 cd <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/run_20010101-20010131/work/
-time srun -l <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/outdata/fesom/ 2001-01-01T00:00:00 2001-02-01T00:00:00 2001-01-01T00:00:00 2001-03-31T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/fesom/ fesom2.1-initial-monthly python3 True modvis.dkrz.de /var/www/projects/ab0246/<USER_ACCOUNT>/fesom2.1-initial-monthly 2>&1 &
+time srun -l <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/fesom//fesom2.1-initial-monthly/outdata/fesom/ 2001-01-01T00:00:00 2001-02-01T00:00:00 2001-01-01T00:00:00 2001-03-31T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/fesom/ fesom2.1-initial-monthly python3 True modvis.dkrz.de /var/www/projects/ab0995/<USER_ACCOUNT>/fesom2.1-initial-monthly 2>&1 &
 
 wait

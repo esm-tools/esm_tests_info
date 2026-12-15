@@ -4,7 +4,7 @@
 #SBATCH --nodes=1
 #SBATCH --output=<TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/log/awicm3-v3.2-TCO95L91-CORE2_initial_awicm3_Tripy_Fesom_20000101-20000101_%j.log --error=<TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/log/awicm3-v3.2-TCO95L91-CORE2_initial_awicm3_Tripy_Fesom_20000101-20000101_%j.log
 #SBATCH --job-name=awicm3-v3.2-TCO95L91-CORE2_initial
-#SBATCH --account=ab0246
+#SBATCH --account=ab0995
 #SBATCH --mail-type=NONE
 #SBATCH --exclusive
 
@@ -96,7 +96,7 @@ export ECE_CPL_NEMO_LIM="false"
 export ECE_CPL_FESOM_FESIM="true"
 export ECE_AWI_CPL_FESOM="true"
 export USER=<USER_ACCOUNT>
-export ACCOUNT=ab0246
+export ACCOUNT=ab0995
 export ESM_TESTING_DIR=<TEST_DIR>/run/awicm3/
 export MODEL_DIR=<TEST_DIR>/comp/awicm3/awicm3-v3.2
 export ENVIRONMENT_SET_BY_ESMTOOLS=TRUE
@@ -110,9 +110,9 @@ unset SLURM_ARBITRARY_NODELIST
 ulimit -s unlimited
 # 3...2...1...Liftoff!
 
-echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 2000-01-01T00:00:00 29272795 - start" >> <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/log//awicm3-v3.2-TCO95L91-CORE2_initial_awicm3.log
+echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 2000-01-01T00:00:00 29747284 - start" >> <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/log//awicm3-v3.2-TCO95L91-CORE2_initial_awicm3.log
 
 cd <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/run_20000101-20000101/work/
-time srun -l <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/outdata/fesom/ 2000-01-01T00:00:00 2000-01-02T00:00:00 2000-01-01T00:00:00 2000-01-04T00:00:00 /work/ab0246/a270092/input/fesom2//core2/ <TEST_DIR>/run/awicm3/ awicm3-v3.2-TCO95L91-CORE2_initial python3 True modvis.dkrz.de /var/www/projects/ab0246/<USER_ACCOUNT>/awicm3-v3.2-TCO95L91-CORE2_initial 2>&1 &
+time srun -l <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/awicm3//awicm3-v3.2-TCO95L91-CORE2_initial/outdata/fesom/ 2000-01-01T00:00:00 2000-01-02T00:00:00 2000-01-01T00:00:00 2000-01-04T00:00:00 /work/ab0246/a270092/input/fesom2//core2/ <TEST_DIR>/run/awicm3/ awicm3-v3.2-TCO95L91-CORE2_initial python3 True modvis.dkrz.de /var/www/projects/ab0995/<USER_ACCOUNT>/awicm3-v3.2-TCO95L91-CORE2_initial 2>&1 &
 
 wait

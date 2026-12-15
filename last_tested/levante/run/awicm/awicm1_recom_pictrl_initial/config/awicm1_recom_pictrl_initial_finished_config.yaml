@@ -1339,257 +1339,60 @@ echam:
     glim_codes: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/echam/awicm1_recom_pictrl_initial_185002.01_glim.codes # no provenance info
     spim_codes: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/echam/awicm1_recom_pictrl_initial_185002.01_spim.codes # no provenance info
     ism_codes: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/echam/awicm1_recom_pictrl_initial_185002.01_ism.codes # no provenance info
-  namelist_objs:
-    namelist.echam:
-      runctl:
-        dt_start:
-        - 1850  # <CONFIGS_PATH>/components/echam/echam.yaml,line:967,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:968,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:969,col:39
-        dt_stop:
-        - 1850  # <CONFIGS_PATH>/components/echam/echam.yaml,line:971,col:39
-        - 2 # <CONFIGS_PATH>/components/echam/echam.yaml,line:972,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:973,col:39
-        putrerun:
-        - 1  # <CONFIGS_PATH>/components/echam/echam.yaml,line:982,col:39
-        - months # <CONFIGS_PATH>/components/echam/echam.yaml,line:983,col:39
-        - first # <CONFIGS_PATH>/components/echam/echam.yaml,line:984,col:39
-        - 0 # <CONFIGS_PATH>/components/echam/echam.yaml,line:985,col:39
-        lfractional_mask: false  # no provenance info
-        lresume: false # <CONFIGS_PATH>/components/echam/echam.yaml,line:978,col:38
-        out_datapath: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/work/ # <CONFIGS_PATH>/components/echam/echam.yaml,line:986,col:43
-        out_expname: awicm1_recom_pictrl_initial # <CONFIGS_PATH>/components/echam/echam.yaml,line:965,col:42
-        rerun_filetype: 4 # no provenance info
-        delta_time: 450 # <CONFIGS_PATH>/components/echam/echam.yaml,line:980,col:41
-        putdata:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        nproma: 8  # no provenance info
-        lcouple: true # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:61,col:42
-        getocean:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        putocean:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        lcouple_co2: true  # no provenance info
-        default_output: false # no provenance info
-        dt_resume:
-        - 1850  # <CONFIGS_PATH>/components/echam/echam.yaml,line:975,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:976,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:977,col:39
-      parctl:
-        nproca: 24  # <CONFIGS_PATH>/components/echam/echam.yaml,line:988,col:37
-        nprocb: 24 # <CONFIGS_PATH>/components/echam/echam.yaml,line:989,col:37
-      submodelctl:
-        lmethox: true  # no provenance info
-      submdiagctl:
-        vphysc_lpost: false  # no provenance info
-      _grp_mvstreamctl_0:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: spim  # no provenance info
-        source: sp # no provenance info
-        variables:
-        - st:mean  # no provenance info
-        - svo:mean # no provenance info
-        - lsp:mean # no provenance info
-        - sd:mean # no provenance info
-      _grp_mvstreamctl_1:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: glim  # no provenance info
-        source: gl # no provenance info
-        variables:
-        - xl:mean  # no provenance info
-        - xi:mean # no provenance info
-      _grp_mvstreamctl_2:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: aclcim  # no provenance info
-        source: g3b # no provenance info
-        variables: aclc:mean # no provenance info
-      _grp_mvstreamctl_3:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: g3bim  # no provenance info
-        source: g3b # no provenance info
-        variables:
-        - t2min:min  # no provenance info
-        - t2max:max # no provenance info
-        - topmax:mean # no provenance info
-      _grp_mvstreamctl_4:
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: glday  # no provenance info
-        source: gl # no provenance info
-        variables: q:mean # no provenance info
-      _grp_mvstreamctl_5:
-        target: g3bday  # no provenance info
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        source: g3b  # no provenance info
-        meannam:
-        - tslm1  # no provenance info
-        - tsi # no provenance info
-      _grp_mvstreamctl_6:
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: g3bid  # no provenance info
-        source: g3b # no provenance info
-        variables:
-        - u10:mean  # no provenance info
-        - v10:mean # no provenance info
-        - temp2:mean # no provenance info
-        - relhum:mean # no provenance info
-        - albedo:mean # no provenance info
-        - dew2:mean # no provenance info
-        - ws:mean # no provenance info
-        - sn:mean # no provenance info
-        - wimax:max # no provenance info
-        - t2min:min # no provenance info
-        - t2max:max # no provenance info
-      _grp_mvstreamctl_7:
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: jsbid  # no provenance info
-        source: jsbach # no provenance info
-        variables: layer_moisture:mean # no provenance info
-      _grp_mvstreamctl_8:
-        interval:
-        - 6  # no provenance info
-        - hours # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: sp6h  # no provenance info
-        source: sp # no provenance info
-        variables:
-        - st:mean  # no provenance info
-        - svo:mean # no provenance info
-        - lsp:mean # no provenance info
-        - sd:mean # no provenance info
-      _grp_mvstreamctl_9:
-        interval:
-        - 1  # no provenance info
-        - hours # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: g3b1hi  # no provenance info
-        source: g3b # no provenance info
-        variables:
-        - u10:inst  # no provenance info
-        - v10:inst # no provenance info
-        - wimax:max # no provenance info
-      set_stream_element:
-        stream: aclcim  # no provenance info
-        name: aclc # no provenance info
-        code: 162 # no provenance info
-        lpost: 1 # no provenance info
-      _grp_set_stream_0:
-        stream: jsbach  # no provenance info
-        lpost: 0 # no provenance info
-      _grp_set_stream_1:
-        stream: land  # no provenance info
-        lpost: 0 # no provenance info
-      _grp_set_stream_2:
-        stream: veg  # no provenance info
-        lpost: 0 # no provenance info
-      _grp_set_stream_3:
-        stream: yasso  # no provenance info
-        lpost: 0 # no provenance info
-      radctl:
-        iaero: 3  # no provenance info
-        io3: 4 # no provenance info
-        isolrad: 6 # no provenance info
-        ich4: 3 # no provenance info
-        in2o: 3 # no provenance info
-        co2vmr: 0.000284316986084 # no provenance info
-        ch4vmr: 8.082490234375e-07 # no provenance info
-        n2ovmr: 2.730210571289e-07 # no provenance info
-        yr_perp: 1850 # no provenance info
 computer:
   name: levante  # <CONFIGS_PATH>/machines/levante.yaml,line:4,col:11
-  account: None # <CONFIGS_PATH>/machines/levante.yaml,line:7,col:14
-  use_hyperthreading: false # <CONFIGS_PATH>/machines/levante.yaml,line:9,col:25
-  accounting: true # <CONFIGS_PATH>/machines/levante.yaml,line:44,col:17
-  batch_system: slurm # <CONFIGS_PATH>/machines/levante.yaml,line:46,col:19
-  hetjob_flag: hetjob # <CONFIGS_PATH>/machines/levante.yaml,line:47,col:18
+  hosted_by: https://esgvoc.ipsl.fr/resource/universe/organisation/dkrz # <CONFIGS_PATH>/machines/levante.yaml,line:7,col:16
+  account: None # <CONFIGS_PATH>/machines/levante.yaml,line:10,col:14
+  use_hyperthreading: false # <CONFIGS_PATH>/machines/levante.yaml,line:12,col:25
+  accounting: true # <CONFIGS_PATH>/machines/levante.yaml,line:47,col:17
+  batch_system: slurm # <CONFIGS_PATH>/machines/levante.yaml,line:49,col:19
+  hetjob_flag: hetjob # <CONFIGS_PATH>/machines/levante.yaml,line:50,col:18
   jobtype: prepcompute # no provenance info
-  sh_interpreter: /bin/bash # <CONFIGS_PATH>/machines/levante.yaml,line:49,col:21
-  partition: compute # <CONFIGS_PATH>/machines/levante.yaml,line:50,col:16
+  sh_interpreter: /bin/bash # <CONFIGS_PATH>/machines/levante.yaml,line:52,col:21
+  partition: compute # <CONFIGS_PATH>/machines/levante.yaml,line:53,col:16
   partitions:
     compute:
-      name: compute  # <CONFIGS_PATH>/machines/levante.yaml,line:62,col:27
-      cores_per_node: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:63,col:37
-    pp:
       name: compute  # <CONFIGS_PATH>/machines/levante.yaml,line:65,col:27
       cores_per_node: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:66,col:37
-  logical_cpus_per_core: 2  # <CONFIGS_PATH>/machines/levante.yaml,line:68,col:28
-  threads_per_core: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:69,col:23
+    pp:
+      name: compute  # <CONFIGS_PATH>/machines/levante.yaml,line:68,col:27
+      cores_per_node: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:69,col:37
+  logical_cpus_per_core: 2  # <CONFIGS_PATH>/machines/levante.yaml,line:71,col:28
+  threads_per_core: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:72,col:23
   pool_directories:
-    pool: /pool/data  # <CONFIGS_PATH>/machines/levante.yaml,line:72,col:19
-    focipool: /work/bb0519/foci_input2 # <CONFIGS_PATH>/machines/levante.yaml,line:73,col:23
-  pool_dir: /pool/data # <CONFIGS_PATH>/machines/levante.yaml,line:75,col:16
-  compiler_mpi: intel2022_openmpi # <CONFIGS_PATH>/machines/levante.yaml,line:78,col:19
-  iolibraries: system_libs # <CONFIGS_PATH>/machines/levante.yaml,line:81,col:18
+    pool: /pool/data  # <CONFIGS_PATH>/machines/levante.yaml,line:75,col:19
+    focipool: /work/bb0519/foci_input2 # <CONFIGS_PATH>/machines/levante.yaml,line:76,col:23
+  pool_dir: /pool/data # <CONFIGS_PATH>/machines/levante.yaml,line:78,col:16
+  compiler_mpi: intel2022_openmpi # <CONFIGS_PATH>/machines/levante.yaml,line:81,col:19
+  iolibraries: system_libs # <CONFIGS_PATH>/machines/levante.yaml,line:84,col:18
   module_actions:
-  - purge  # <CONFIGS_PATH>/machines/levante.yaml,line:84,col:15
-  - load git/2.31.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:86,col:15
-  - load cdo/2.0.5-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:87,col:15
-  - load nco/5.0.6-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:88,col:15
-  - load intel-oneapi-compilers/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:214,col:31
-  - load intel-oneapi-mkl/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:215,col:31
-  - load openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:216,col:31
-  - load netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:19
-  - load netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:19
-  - load hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:310,col:19
+  - purge  # <CONFIGS_PATH>/machines/levante.yaml,line:87,col:15
+  - load git/2.31.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:89,col:15
+  - load cdo/2.0.5-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:90,col:15
+  - load nco/5.0.6-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:91,col:15
+  - load intel-oneapi-compilers/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:217,col:31
+  - load intel-oneapi-mkl/2022.0.1-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:218,col:31
+  - load openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:219,col:31
+  - load netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:311,col:19
+  - load netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:312,col:19
+  - load hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:313,col:19
   export_vars:
-    LC_ALL: en_US.UTF-8  # <CONFIGS_PATH>/machines/levante.yaml,line:97,col:21
-    CPU_MODEL: AMD_EPYC_ZEN3 # <CONFIGS_PATH>/machines/levante.yaml,line:100,col:24
-    FESOM_PLATFORM_STRATEGY: levante.dkrz.de # <CONFIGS_PATH>/machines/levante.yaml,line:101,col:38
-    I_MPI_PMI_LIBRARY: /usr/lib64/libpmi2.so # <CONFIGS_PATH>/machines/levante.yaml,line:104,col:32
-    I_MPI_PMI: pmi2 # <CONFIGS_PATH>/machines/levante.yaml,line:105,col:24
-    FI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:106,col:26
-    I_MPI_OFI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:107,col:33
-    I_MPI_FABRICS: shm:ofi # <CONFIGS_PATH>/machines/levante.yaml,line:108,col:28
-    HCOLL_ENABLE_MCAST_ALL: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:114,col:37
-    HCOLL_MAIN_IB: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:115,col:28
-    UCX_IB_ADDR_TYPE: ib_global # <CONFIGS_PATH>/machines/levante.yaml,line:116,col:31
-    UCX_NET_DEVICES: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:117,col:30
-    UCX_TLS: mm,knem,cma,dc_mlx5,dc_x,self # <CONFIGS_PATH>/machines/levante.yaml,line:118,col:22
-    UCX_UNIFIED_MODE: y # <CONFIGS_PATH>/machines/levante.yaml,line:119,col:31
-    KMP_LIBRARY: turnaround # <CONFIGS_PATH>/machines/levante.yaml,line:122,col:26
-    KMP_AFFINITY: granularity=fine,scatter # <CONFIGS_PATH>/machines/levante.yaml,line:123,col:27
+    LC_ALL: en_US.UTF-8  # <CONFIGS_PATH>/machines/levante.yaml,line:100,col:21
+    CPU_MODEL: AMD_EPYC_ZEN3 # <CONFIGS_PATH>/machines/levante.yaml,line:103,col:24
+    FESOM_PLATFORM_STRATEGY: levante.dkrz.de # <CONFIGS_PATH>/machines/levante.yaml,line:104,col:38
+    I_MPI_PMI_LIBRARY: /usr/lib64/libpmi2.so # <CONFIGS_PATH>/machines/levante.yaml,line:107,col:32
+    I_MPI_PMI: pmi2 # <CONFIGS_PATH>/machines/levante.yaml,line:108,col:24
+    FI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:109,col:26
+    I_MPI_OFI_PROVIDER: mlx # <CONFIGS_PATH>/machines/levante.yaml,line:110,col:33
+    I_MPI_FABRICS: shm:ofi # <CONFIGS_PATH>/machines/levante.yaml,line:111,col:28
+    HCOLL_ENABLE_MCAST_ALL: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:117,col:37
+    HCOLL_MAIN_IB: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:118,col:28
+    UCX_IB_ADDR_TYPE: ib_global # <CONFIGS_PATH>/machines/levante.yaml,line:119,col:31
+    UCX_NET_DEVICES: mlx5_0:1 # <CONFIGS_PATH>/machines/levante.yaml,line:120,col:30
+    UCX_TLS: mm,knem,cma,dc_mlx5,dc_x,self # <CONFIGS_PATH>/machines/levante.yaml,line:121,col:22
+    UCX_UNIFIED_MODE: y # <CONFIGS_PATH>/machines/levante.yaml,line:122,col:31
+    KMP_LIBRARY: turnaround # <CONFIGS_PATH>/machines/levante.yaml,line:125,col:26
+    KMP_AFFINITY: granularity=fine,scatter # <CONFIGS_PATH>/machines/levante.yaml,line:126,col:27
     AWI_FESOM_YAML:
       output_schedules:
       - vars:
@@ -1640,22 +1443,22 @@ computer:
         - wso # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:333,col:11
         - wto # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:334,col:11
         - zossq # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:335,col:11
-        - alphaCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
-        - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
-        - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
-        - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
-        - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
-        - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
-        - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
-        - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
-        - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
-        - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
-        - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
-        - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
-        - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
-        - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
-        - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
-        - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:280,col:11
+        - alphaCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:264,col:11
+        - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
+        - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
+        - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
+        - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
+        - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
+        - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
+        - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
+        - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
+        - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
+        - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
+        - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
+        - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
+        - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
+        - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
+        - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
         unit: y  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:420,col:35
         first: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:421,col:36
         rate: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:422,col:35
@@ -1703,51 +1506,51 @@ computer:
         - wnet # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:377,col:11
         - wo # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:378,col:11
         - zos # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:379,col:11
-        - aCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
-        - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
-        - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
-        - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
-        - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
-        - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
-        - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
-        - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
-        - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
-        - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
-        - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
-        - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
-        - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
-        - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
-        - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
-        - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
-        - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
-        - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
-        - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
-        - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
-        - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
-        - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
-        - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
-        - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
-        - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
-        - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
-        - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
-        - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
-        - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
-        - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
-        - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
-        - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
-        - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
-        - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
-        - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
-        - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
-        - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
-        - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
-        - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
-        - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
-        - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
-        - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
-        - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
-        - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
-        - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:326,col:11
+        - aCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:281,col:11
+        - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
+        - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
+        - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
+        - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
+        - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
+        - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
+        - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
+        - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
+        - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
+        - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
+        - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
+        - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
+        - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
+        - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
+        - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
+        - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
+        - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
+        - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
+        - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
+        - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
+        - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
+        - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
+        - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
+        - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
+        - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
+        - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
+        - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
+        - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
+        - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
+        - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
+        - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
+        - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
+        - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
+        - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
+        - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
+        - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
+        - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
+        - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
+        - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
+        - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
+        - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
+        - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
+        - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
+        - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
         unit: m  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:425,col:35
         rate: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:426,col:35
       - vars: []
@@ -1757,62 +1560,62 @@ computer:
         unit: s  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:433,col:35
         rate: 12 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:434,col:35
     LD_LIBRARY_PATH[(100)]: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/work//lib/oasis/:$LD_LIBRARY_PATH # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:33,col:41
-    OMPI_MCA_btl: self # <CONFIGS_PATH>/machines/levante.yaml,line:130,col:31
-    OMPI_MCA_coll: ^ml # <CONFIGS_PATH>/machines/levante.yaml,line:131,col:32
-    OMPI_MCA_coll_hcoll_enable: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:132,col:45
-    OMPI_MCA_io: romio321 # <CONFIGS_PATH>/machines/levante.yaml,line:133,col:30
-    OMPI_MCA_osc: pt2pt # <CONFIGS_PATH>/machines/levante.yaml,line:134,col:31
-    OMPI_MCA_pml: ucx # <CONFIGS_PATH>/machines/levante.yaml,line:135,col:31
-    FC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:219,col:33
-    F77: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:220,col:34
-    MPICC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:221,col:36
-    MPIFC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:222,col:36
-    CC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:223,col:33
-    CXX: mpicxx # <CONFIGS_PATH>/machines/levante.yaml,line:224,col:34
-    MPIROOT: "\"$(mpif90 -show | perl -lne 'm{ -I(.*?)/include } and print $1')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:225,col:38
-    MPI_LIB: "\"$(mpif90 -show |sed -e 's/^[^ ]*//' -e 's/-[I][^ ]*//g')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:226,col:38
-    MPI_HOME: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:228,col:39
-    MPI_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:229,col:39
-    mpi_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:230,col:39
-    MPI_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:231,col:38
-    mpi_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:232,col:38
-    IO_LIB_ROOT: /work/ab0246/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:313,col:30
-    HDF5ROOT: /sw/spack-levante/hdf5-1.12.1-tvymb5 # <CONFIGS_PATH>/machines/levante.yaml,line:316,col:27
-    HDF5_C_INCLUDE_DIRECTORIES: $HDF5ROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:317,col:45
-    HDF5_ROOT: $HDF5ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:318,col:28
-    NETCDFFROOT: /sw/spack-levante/netcdf-fortran-4.5.3-k6xq5g # <CONFIGS_PATH>/machines/levante.yaml,line:320,col:30
-    NETCDF_Fortran_INCLUDE_DIRECTORIES: $NETCDFFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:321,col:53
-    NetCDF_Fortran_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:322,col:38
-    NETCDF_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:323,col:30
-    NETCDFROOT: /sw/spack-levante/netcdf-c-4.8.1-2k3cmu # <CONFIGS_PATH>/machines/levante.yaml,line:325,col:29
-    NETCDF_C_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:326,col:47
-    NETCDF_CXX_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:327,col:49
-    NETCDF_CXX_LIBRARIES: $NETCDFROOT/lib # <CONFIGS_PATH>/machines/levante.yaml,line:328,col:39
-    NetCDF_C_ROOT: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:329,col:32
-    NETCDF_PATH: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:330,col:30
-    ECCODESROOT: $IO_LIB_ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:332,col:30
-    OASIS_NETCDF: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:334,col:31
-    OASIS_NETCDFF: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:335,col:32
-    PSMPIFLAGS: '"-lrt -lm -ldl"' # <CONFIGS_PATH>/machines/levante.yaml,line:339,col:29
-    LAPACK_LIB: "'-mkl=sequential'" # <CONFIGS_PATH>/machines/levante.yaml,line:342,col:29
-    ZLIBROOT: /usr # <CONFIGS_PATH>/machines/levante.yaml,line:345,col:27
-    OASIS3MCT_FC_LIB: '"-L$NETCDFFROOT/lib -lnetcdff"' # <CONFIGS_PATH>/machines/levante.yaml,line:349,col:35
-    PERL5LIB: /usr/lib64/perl5 # <CONFIGS_PATH>/machines/levante.yaml,line:352,col:27
-    LD_LIBRARY_PATH[(0)]: $HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:354,col:39
-    LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:357,col:39
-    LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
-    ACCOUNT: None # no provenance info
+    OMPI_MCA_btl: self # <CONFIGS_PATH>/machines/levante.yaml,line:133,col:31
+    OMPI_MCA_coll: ^ml # <CONFIGS_PATH>/machines/levante.yaml,line:134,col:32
+    OMPI_MCA_coll_hcoll_enable: 1 # <CONFIGS_PATH>/machines/levante.yaml,line:135,col:45
+    OMPI_MCA_io: romio321 # <CONFIGS_PATH>/machines/levante.yaml,line:136,col:30
+    OMPI_MCA_osc: pt2pt # <CONFIGS_PATH>/machines/levante.yaml,line:137,col:31
+    OMPI_MCA_pml: ucx # <CONFIGS_PATH>/machines/levante.yaml,line:138,col:31
+    FC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:222,col:33
+    F77: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:223,col:34
+    MPICC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:224,col:36
+    MPIFC: mpif90 # <CONFIGS_PATH>/machines/levante.yaml,line:225,col:36
+    CC: mpicc # <CONFIGS_PATH>/machines/levante.yaml,line:226,col:33
+    CXX: mpicxx # <CONFIGS_PATH>/machines/levante.yaml,line:227,col:34
+    MPIROOT: "\"$(mpif90 -show | perl -lne 'm{ -I(.*?)/include } and print $1')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:228,col:38
+    MPI_LIB: "\"$(mpif90 -show |sed -e 's/^[^ ]*//' -e 's/-[I][^ ]*//g')\"" # <CONFIGS_PATH>/machines/levante.yaml,line:229,col:38
+    MPI_HOME: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:231,col:39
+    MPI_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:232,col:39
+    mpi_ROOT: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:233,col:39
+    MPI_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:234,col:38
+    mpi_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:235,col:38
+    IO_LIB_ROOT: /work/ab0246/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:316,col:30
+    HDF5ROOT: /sw/spack-levante/hdf5-1.12.1-tvymb5 # <CONFIGS_PATH>/machines/levante.yaml,line:319,col:27
+    HDF5_C_INCLUDE_DIRECTORIES: $HDF5ROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:320,col:45
+    HDF5_ROOT: $HDF5ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:321,col:28
+    NETCDFFROOT: /sw/spack-levante/netcdf-fortran-4.5.3-k6xq5g # <CONFIGS_PATH>/machines/levante.yaml,line:323,col:30
+    NETCDF_Fortran_INCLUDE_DIRECTORIES: $NETCDFFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:324,col:53
+    NetCDF_Fortran_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:325,col:38
+    NETCDF_ROOT: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:326,col:30
+    NETCDFROOT: /sw/spack-levante/netcdf-c-4.8.1-2k3cmu # <CONFIGS_PATH>/machines/levante.yaml,line:328,col:29
+    NETCDF_C_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:329,col:47
+    NETCDF_CXX_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/levante.yaml,line:330,col:49
+    NETCDF_CXX_LIBRARIES: $NETCDFROOT/lib # <CONFIGS_PATH>/machines/levante.yaml,line:331,col:39
+    NetCDF_C_ROOT: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:332,col:32
+    NETCDF_PATH: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:333,col:30
+    ECCODESROOT: $IO_LIB_ROOT # <CONFIGS_PATH>/machines/levante.yaml,line:335,col:30
+    OASIS_NETCDF: $NETCDFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:337,col:31
+    OASIS_NETCDFF: $NETCDFFROOT # <CONFIGS_PATH>/machines/levante.yaml,line:338,col:32
+    PSMPIFLAGS: '"-lrt -lm -ldl"' # <CONFIGS_PATH>/machines/levante.yaml,line:342,col:29
+    LAPACK_LIB: "'-mkl=sequential'" # <CONFIGS_PATH>/machines/levante.yaml,line:345,col:29
+    ZLIBROOT: /usr # <CONFIGS_PATH>/machines/levante.yaml,line:348,col:27
+    OASIS3MCT_FC_LIB: '"-L$NETCDFFROOT/lib -lnetcdff"' # <CONFIGS_PATH>/machines/levante.yaml,line:352,col:35
+    PERL5LIB: /usr/lib64/perl5 # <CONFIGS_PATH>/machines/levante.yaml,line:355,col:27
+    LD_LIBRARY_PATH[(0)]: $HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:357,col:39
+    LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
+    LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:363,col:39
+    ACCOUNT: ab0995 # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/awicm/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/awicm/awicm-1.0-recom # no provenance info
-  load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:137,col:18
-  load_libaec: false # <CONFIGS_PATH>/machines/levante.yaml,line:144,col:18
-  load_tbb: false # <CONFIGS_PATH>/machines/levante.yaml,line:156,col:15
-  fc: $FC # <CONFIGS_PATH>/machines/levante.yaml,line:529,col:9
-  cc: $CC # <CONFIGS_PATH>/machines/levante.yaml,line:530,col:9
-  mpifc: $MPIFC # <CONFIGS_PATH>/machines/levante.yaml,line:531,col:12
-  mpicc: $MPICC # <CONFIGS_PATH>/machines/levante.yaml,line:532,col:12
-  cxx: $CXX # <CONFIGS_PATH>/machines/levante.yaml,line:533,col:10
-  launcher_flags: -l # <CONFIGS_PATH>/machines/levante.yaml,line:540,col:21
+  load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:140,col:18
+  load_libaec: false # <CONFIGS_PATH>/machines/levante.yaml,line:147,col:18
+  load_tbb: false # <CONFIGS_PATH>/machines/levante.yaml,line:159,col:15
+  fc: $FC # <CONFIGS_PATH>/machines/levante.yaml,line:532,col:9
+  cc: $CC # <CONFIGS_PATH>/machines/levante.yaml,line:533,col:9
+  mpifc: $MPIFC # <CONFIGS_PATH>/machines/levante.yaml,line:534,col:12
+  mpicc: $MPICC # <CONFIGS_PATH>/machines/levante.yaml,line:535,col:12
+  cxx: $CXX # <CONFIGS_PATH>/machines/levante.yaml,line:536,col:10
+  launcher_flags: -l # <CONFIGS_PATH>/machines/levante.yaml,line:543,col:21
   header_start: '#SBATCH' # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:6,col:19
   submit: sbatch # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:7,col:13
   launcher: srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:8,col:15
@@ -1834,7 +1637,7 @@ computer:
   output_flags: --output=<TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/log/awicm1_recom_pictrl_initial_awicm_@jobtype@_18500101-18500131_%j.log --error=<TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/log/awicm1_recom_pictrl_initial_awicm_@jobtype@_18500101-18500131_%j.log # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:51,col:19
   name_flag: --job-name=awicm1_recom_pictrl_initial # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:52,col:16
   taskset: false # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:54,col:14
-  mt_launcher_flag: --hint=nomultithread # <CONFIGS_PATH>/machines/levante.yaml,line:34,col:55
+  mt_launcher_flag: --hint=nomultithread # <CONFIGS_PATH>/machines/levante.yaml,line:37,col:55
   submitted: false # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:101,col:16
   script_name: <--methods.scriptname-- # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:102,col:18
   actual_script_dir: <--methods.script_dir-- # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:103,col:24
@@ -1859,30 +1662,30 @@ computer:
   nnodes: 1 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:152,col:13
   model: computer # no provenance info
   add_export_vars:
-    ACCOUNT: None  # no provenance info
+    ACCOUNT: ab0995  # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/awicm/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/awicm/awicm-1.0-recom # no provenance info
   post_run_commands:
   - '@conda_activate@'  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:55,col:11
-  launched_with_conda: false  # no provenance info
+  launched_with_conda: true  # no provenance info
   heterogeneous_parallelization: false # no provenance info
   load_python_command: []
-  lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:154,col:22
-  lib_tbbmalloc: '' # <CONFIGS_PATH>/machines/levante.yaml,line:164,col:28
-  partition_name: compute # <CONFIGS_PATH>/machines/levante.yaml,line:54,col:37
-  partition_cpn: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:55,col:36
-  python_version: python3/2023.01-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:207,col:37
-  mod_netcdf_c: netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:209,col:35
-  mod_netcdf_f: netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:210,col:35
-  mod_hdf5: hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:211,col:31
-  netcdf_cxx_root: /work/ab0995/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:212,col:38
-  libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:304,col:29
-  libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:305,col:26
-  tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:306,col:23
-  accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
+  lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:157,col:22
+  lib_tbbmalloc: '' # <CONFIGS_PATH>/machines/levante.yaml,line:167,col:28
+  partition_name: compute # <CONFIGS_PATH>/machines/levante.yaml,line:57,col:37
+  partition_cpn: 128 # <CONFIGS_PATH>/machines/levante.yaml,line:58,col:36
+  python_version: python3/2023.01-gcc-11.2.0 # <CONFIGS_PATH>/machines/levante.yaml,line:210,col:37
+  mod_netcdf_c: netcdf-c/4.8.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:212,col:35
+  mod_netcdf_f: netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:213,col:35
+  mod_hdf5: hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:214,col:31
+  netcdf_cxx_root: /work/ab0995/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:215,col:38
+  libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:307,col:29
+  libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:26
+  tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:23
+  accounting_flag: --account=ab0995 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: cores # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:79,col:23
   srun_execution_command: srun -l --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:80,col:37
-  hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:33,col:58
+  hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:36,col:58
   execution_command: srun -l --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:85,col:40
   debugger_flags_prelauncher: '' # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:95,col:45
 general:
@@ -1944,7 +1747,7 @@ general:
   - recom # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:45,col:15
   setup_name: awicm  # <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml,line:9,col:17
   post_processing: 0 # <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml,line:12,col:22
-  account: None # <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml,line:13,col:14
+  account: ab0995 # <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml,line:13,col:14
   compute_time: 02:00:00 # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:28,col:39
   use_venv: false # no provenance info
   base_dir: <TEST_DIR>/run/awicm/ # <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml,line:17,col:15
@@ -1966,7 +1769,7 @@ general:
   verbose: false # no provenance info
   contained_run: # no provenance info
   open_run: true # no provenance info
-  check: true # no provenance info
+  check: false # no provenance info
   modify_config_file: # no provenance info
   last_jobtype: prepcompute # no provenance info
   task: prepcompute # no provenance info
@@ -1982,7 +1785,7 @@ general:
   ignore_config_warnings: false # no provenance info
   computer_name: levante # no provenance info
   jobtype: prepcompute # no provenance info
-  original_command: awicm1_recom_pictrl_initial.yaml -e awicm1_recom_pictrl_initial --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+  original_command: awicm1_recom_pictrl_initial.yaml -e awicm1_recom_pictrl_initial --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
   started_from: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/ # no provenance info
   scriptname: awicm1_recom_pictrl_initial.yaml # no provenance info
   isinteractive: false # no provenance info
@@ -2017,7 +1820,7 @@ general:
     contained_run: # no provenance info
     open_run: true # no provenance info
     expid: awicm1_recom_pictrl_initial # no provenance info
-    check: true # no provenance info
+    check: false # no provenance info
     modify_config_file: # no provenance info
     last_jobtype: prepcompute # no provenance info
     task: prepcompute # no provenance info
@@ -2034,7 +1837,7 @@ general:
     computer_name: levante # no provenance info
     jobtype: prepcompute # no provenance info
     use_venv: false # no provenance info
-    original_command: awicm1_recom_pictrl_initial.yaml -e awicm1_recom_pictrl_initial --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+    original_command: awicm1_recom_pictrl_initial.yaml -e awicm1_recom_pictrl_initial --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
     started_from: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/ # no provenance info
     scriptname: awicm1_recom_pictrl_initial.yaml # no provenance info
     runscript_abspath: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml # no provenance info
@@ -2177,7 +1980,7 @@ general:
         - compute_general  # no provenance info
         submit_to_batch_system: true  # no provenance info
         batch_or_shell: batch # no provenance info
-        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:62,col:27
+        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:65,col:27
         run_before: tidy # no provenance info
         order_in_cluster: sequential # no provenance info
         nproc: 960 # no provenance info
@@ -2204,7 +2007,7 @@ general:
         nproc: 960  # no provenance info
         run_before: tidy # no provenance info
         submit_to_batch_system: true # no provenance info
-        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:62,col:27
+        run_on_queue: compute # <CONFIGS_PATH>/machines/levante.yaml,line:65,col:27
         subjob_cluster: compute # no provenance info
       tidy_general:
         nproc: 1  # no provenance info
@@ -2214,14 +2017,14 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 452 # no provenance info
+  jobid: 1171999 # no provenance info
   batch: slurm # no provenance info
   coupler_config_dir: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/config/oasis3mct/ # no provenance info
   coupler: oasis3mct # no provenance info
   experiment_log_file: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/log//awicm1_recom_pictrl_initial_awicm.log # no provenance info
-  esm_tools_version: 6.71.5 # no provenance info
-  logfile_path: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/log//awicm1_recom_pictrl_initial_awicm_prepcompute_18500101-18500131_452.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/log//awicm1_recom_pictrl_initial_awicm_prepcompute_18500101-18500131_452.log # no provenance info
+  esm_tools_version: 6.72.0 # no provenance info
+  logfile_path: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/log//awicm1_recom_pictrl_initial_awicm_prepcompute_18500101-18500131_1171999.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/log//awicm1_recom_pictrl_initial_awicm_prepcompute_18500101-18500131_1171999.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -2241,6 +2044,28 @@ general:
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:34,col:41
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
+  vcs_info:
+    echam:
+      path: <TEST_DIR>/comp/awicm/awicm-1.0-recom/echam-6.3.04p1  # no provenance info
+      hash: 5a24ff7 # no provenance info
+      branch_name: co2_coupling # no provenance info
+      diffs: '' # no provenance info
+    fesom: Not a git-controlled model!  # no provenance info
+    oasis3mct:
+      path: <TEST_DIR>/comp/awicm/awicm-1.0-recom/oasis  # no provenance info
+      hash: 1681c1a # no provenance info
+      branch_name: v2.8 # no provenance info
+      diffs: '' # no provenance info
+    recom:
+      path: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom  # no provenance info
+      hash: b1bee01 # no provenance info
+      branch_name: oxygen # no provenance info
+      diffs: '' # no provenance info
+    esm_tools:
+      path: <CONFIGS_PATH>/../  # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: v6.68.0-rc.4/dev # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..3e8819b59 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit 3e8819b59f468287b5448fa30ee7573f1f6e99ba" # no provenance info
 fesom:
   model: fesom  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:6,col:12
   type: ocean # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:7,col:11
@@ -2766,22 +2591,22 @@ fesom:
   - wso # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:333,col:11
   - wto # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:334,col:11
   - zossq # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:335,col:11
-  - alphaCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
-  - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
-  - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
-  - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
-  - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
-  - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
-  - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
-  - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
-  - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
-  - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
-  - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
-  - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
-  - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
-  - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
-  - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
-  - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:280,col:11
+  - alphaCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:264,col:11
+  - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
+  - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
+  - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
+  - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
+  - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
+  - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
+  - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
+  - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
+  - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
+  - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
+  - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
+  - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
+  - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
+  - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
+  - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
   monthly_outputs_for_AWI_FESOM_YAML:
   - evap  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:337,col:11
   - evs # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:338,col:11
@@ -2826,51 +2651,51 @@ fesom:
   - wnet # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:377,col:11
   - wo # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:378,col:11
   - zos # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:379,col:11
-  - aCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
-  - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
-  - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
-  - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
-  - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
-  - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
-  - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
-  - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
-  - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
-  - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
-  - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
-  - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
-  - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
-  - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
-  - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
-  - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
-  - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
-  - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
-  - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
-  - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
-  - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
-  - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
-  - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
-  - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
-  - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
-  - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
-  - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
-  - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
-  - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
-  - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
-  - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
-  - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
-  - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
-  - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
-  - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
-  - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
-  - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
-  - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
-  - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
-  - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
-  - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
-  - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
-  - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
-  - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
-  - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:326,col:11
+  - aCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:281,col:11
+  - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
+  - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
+  - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
+  - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
+  - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
+  - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
+  - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
+  - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
+  - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
+  - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
+  - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
+  - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
+  - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
+  - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
+  - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
+  - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
+  - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
+  - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
+  - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
+  - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
+  - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
+  - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
+  - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
+  - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
+  - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
+  - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
+  - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
+  - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
+  - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
+  - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
+  - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
+  - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
+  - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
+  - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
+  - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
+  - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
+  - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
+  - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
+  - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
+  - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
+  - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
+  - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
+  - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
+  - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
   daily_outputs_for_AWI_FESOM_YAML: []
   12_step_outputs_for_AWI_FESOM_YAML: []
   AWI_FESOM_YAML:
@@ -2923,22 +2748,22 @@ fesom:
       - wso # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:333,col:11
       - wto # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:334,col:11
       - zossq # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:335,col:11
-      - alphaCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
-      - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
-      - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
-      - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
-      - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
-      - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
-      - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
-      - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
-      - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
-      - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
-      - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
-      - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
-      - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
-      - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
-      - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
-      - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:280,col:11
+      - alphaCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:264,col:11
+      - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
+      - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
+      - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
+      - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
+      - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
+      - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
+      - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
+      - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
+      - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
+      - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
+      - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
+      - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
+      - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
+      - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
+      - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
       unit: y  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:420,col:35
       first: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:421,col:36
       rate: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:422,col:35
@@ -2986,51 +2811,51 @@ fesom:
       - wnet # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:377,col:11
       - wo # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:378,col:11
       - zos # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:379,col:11
-      - aCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
-      - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
-      - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
-      - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
-      - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
-      - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
-      - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
-      - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
-      - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
-      - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
-      - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
-      - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
-      - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
-      - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
-      - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
-      - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
-      - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
-      - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
-      - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
-      - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
-      - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
-      - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
-      - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
-      - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
-      - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
-      - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
-      - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
-      - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
-      - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
-      - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
-      - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
-      - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
-      - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
-      - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
-      - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
-      - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
-      - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
-      - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
-      - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
-      - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
-      - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
-      - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
-      - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
-      - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
-      - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:326,col:11
+      - aCO2 # <CONFIGS_PATH>/components/recom/recom.yaml,line:281,col:11
+      - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
+      - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
+      - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
+      - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
+      - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
+      - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
+      - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
+      - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
+      - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
+      - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
+      - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
+      - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
+      - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
+      - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
+      - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
+      - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
+      - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
+      - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
+      - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
+      - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
+      - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
+      - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
+      - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
+      - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
+      - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
+      - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
+      - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
+      - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
+      - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
+      - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
+      - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
+      - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
+      - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
+      - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
+      - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
+      - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
+      - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
+      - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
+      - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
+      - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
+      - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
+      - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
+      - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
+      - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
       unit: m  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:425,col:35
       rate: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:426,col:35
     - vars: []
@@ -3434,205 +3259,6 @@ fesom:
   ignore_intermediate:
     gf: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/fesom/goodfile  # no provenance info
     chloro: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/fesom/Chl_Sweeney.dat # no provenance info
-  namelist_objs:
-    namelist.config:
-      modelname:
-        runid: fesom  # no provenance info
-      timestep:
-        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:215,col:43
-        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:216,col:41
-        run_length_unit: m # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:217,col:46
-      clockinit:
-        timenew: 0.0  # no provenance info
-        daynew: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:203,col:37
-        yearnew: 1850 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:204,col:38
-      paths:
-        meshpath: /pool/data/AWICM/FESOM1/MESHES/core/  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:209,col:39
-        opbndpath: '' # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:210,col:40
-        climatedatapath: /work/ab0995/from_Mistral/ab0995/a270046/iceberg-input//hydrography/ # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:211,col:46
-        forcingdatapath: '' # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:208,col:46
-        tideforcingpath: '' # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:212,col:46
-        resultpath: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/work/ # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:213,col:41
-      initialization:
-        use_prepared_init_ice: false  # no provenance info
-        oceclimadataname: Winter_PHC3_ts.out # no provenance info
-      inout:
-        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:219,col:42
-        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:220,col:44
-        output_length_unit: m # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:221,col:49
-        logfile_outfreq: 100 # no provenance info
-      mesh_def:
-        grid_type: 1  # no provenance info
-      geometry:
-        domain_length: 360.0  # no provenance info
-        cartesian: false # no provenance info
-        fplane: false # no provenance info
-        betaplane: false # no provenance info
-        f_fplane: -0.00014 # no provenance info
-        beta_betaplane: 2e-11 # no provenance info
-        rotated_grid: true # no provenance info
-        force_rotation: true # no provenance info
-        alphaeuler: 50.0 # no provenance info
-        betaeuler: 15.0 # no provenance info
-        gammaeuler: -90.0 # no provenance info
-      calendar:
-        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:206,col:48
-    namelist.forcing:
-      forcing_exchange_coeff:
-        ce_atm_oce: 0.00175  # no provenance info
-        ch_atm_oce: 0.00175 # no provenance info
-        cd_atm_oce: 0.001 # no provenance info
-        ce_atm_ice: 0.00175 # no provenance info
-        ch_atm_ice: 0.00175 # no provenance info
-        cd_atm_ice: 0.0012 # no provenance info
-      forcing_source:
-        wind_data_source: ECHAM5  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:228,col:47
-        rad_data_source: ECHAM5 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:229,col:46
-        precip_data_source: ECHAM5 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:230,col:49
-        runoff_data_source: ECHAM5 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:231,col:49
-        sss_data_source: ECHAM5 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:232,col:46
-        wind_ttp_ind: 1 # no provenance info
-        rad_ttp_ind: 2 # no provenance info
-        precip_ttp_ind: 3 # no provenance info
-        runoff_ttp_ind: 4 # no provenance info
-        sss_ttp_ind: 4 # no provenance info
-      forcing_reso: {}
-      forcing_bulk:
-        aomip_drag_coeff: false  # no provenance info
-        ncar_bulk_formulae: true # no provenance info
-      land_ice:
-        use_landice_water: false  # no provenance info
-        landice_start_mon: 5 # no provenance info
-        landice_end_mon: 10 # no provenance info
-    namelist.oce:
-      viscdiff:
-        ah0: 0.0  # no provenance info
-        ahb0: 30000000000000.0 # no provenance info
-        biharmonic_visc: true # no provenance info
-        smagorinsky_visc: true # no provenance info
-        increase_equ_zonal_visc: true # no provenance info
-        fac_visc_increase: 2.0 # no provenance info
-        kh0: 800 # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:122,col:42
-        kh_flow_depend: true # no provenance info
-        scale_mixing_h: true # no provenance info
-        scale_mixing_type: 2 # no provenance info
-        scalevol: 5800000000.0 # no provenance info
-        redi_gm: true # no provenance info
-        s_neutral_max: 0.01 # no provenance info
-        av0: 0.0001 # no provenance info
-        kv0: 1e-05 # no provenance info
-        kv0_const: false # no provenance info
-        mix_scheme: KPP # no provenance info
-        visc_sh_limit: 0.01 # no provenance info
-        diff_sh_limit: 0.01 # no provenance info
-        double_diffusion: false # no provenance info
-        smooth_blmc: true # no provenance info
-        pp_max_mix_coeff: 0.01 # no provenance info
-        wndmix: 0.0 # no provenance info
-        allow_convect_global: true # no provenance info
-        add_tb04_to_pp: true # no provenance info
-        modiff: 0.01 # no provenance info
-        tidal_mixing: false # no provenance info
-        use_drag_dissipation: true # no provenance info
-        use_wave_dissipation: false # no provenance info
-        read_tide_speed: true # no provenance info
-        default_tide_speed: 0.01 # no provenance info
-        max_drag_diffusivity: 0.005 # no provenance info
-        max_wave_diffusivity: 0.005 # no provenance info
-        tmix_tidalconstituent: M2 # no provenance info
-        tmix_tidalmodelname: tpxo71 # no provenance info
-        brine_rejection_param: true # no provenance info
-        visc_conv_limit: 1.0 # no provenance info
-        diff_conv_limit: 1.0 # no provenance info
-        c_d: 0.0025 # no provenance info
-      boundary:
-        ts_surfbd: true  # no provenance info
-        ref_sss_local: true # no provenance info
-        ref_sss: 34.0 # no provenance info
-        restore_s_surf: 0 # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:142,col:49
-        restore_t_surf: 0.0 # no provenance info
-        balance_salt_water: true # no provenance info
-        buffer_zone: false # no provenance info
-        restore_ts_buff: 2.3148e-06 # no provenance info
-      oce_scheme:
-        gamma_stab: 0.99  # no provenance info
-        gamma_stab_nh: 0.5 # no provenance info
-        gamma_fct: 0.5 # no provenance info
-        alpha_ab: 1.55 # no provenance info
-        alpha_trapez: 0.55 # no provenance info
-        theta_ssh: 0.5 # no provenance info
-        theta_vel: 0.5 # no provenance info
-        use_cori_semi: true # no provenance info
-      denspress:
-        density_linear: false  # no provenance info
-        use_ref_density: true # no provenance info
-      param_freesurf:
-        max_ice_loading: 0.0  # no provenance info
-      tide_obc:
-        nmbr_tidal_cons: 4  # no provenance info
-        tidal_constituent: M2S2K1O1 # no provenance info
-        tidemodelname: tpxo71 # no provenance info
-        tide_opbnd_type: vel # no provenance info
-        tide_amplify_coeff: 0.0 # no provenance info
-      passive_tracer:
-        use_passive_tracer: false  # no provenance info
-        num_passive_tracer: 3 # no provenance info
-        ptr_start_year: 1968 # no provenance info
-        passive_tracer_flux: false # no provenance info
-        passive_tracer_restore: true # no provenance info
-        ptr_restore_in_volume: true # no provenance info
-        ptr_background_value: 0.0 # no provenance info
-        ptr_restore_value: 1.0 # no provenance info
-      age_tracer:
-        use_age_tracer: false  # no provenance info
-        num_age_tracer: 1 # no provenance info
-        age_tracer_start_year: 1947 # no provenance info
-        age_tracer_global_surf: true # no provenance info
-        age_release_in_volume: false # no provenance info
-        zero_age_at_release: true # no provenance info
-        age_tracer_restore_time: 86400.0 # no provenance info
-      tracer_cutoff:
-        limit_salinity: true  # no provenance info
-        salinity_min: 0.5 # no provenance info
-        coeff_limit_salinity: 0.0019 # no provenance info
-    namelist.ice:
-      ice_stress:
-        pstar: 30000.0  # no provenance info
-        c_pressure: 20.0 # no provenance info
-      ice_fric:
-        cd_oce_ice: 0.0055  # no provenance info
-        kh_ice: 0.0 # no provenance info
-      ice_rheology:
-        evp_rheology: true  # no provenance info
-        evp_rheol_steps: 120 # no provenance info
-        evp_tdamp_ratio: 3 # no provenance info
-        vp_rheol_steps: 500 # no provenance info
-      ice_scheme:
-        ice_gamma_fct: 0.1  # no provenance info
-      ice_therm:
-        sice: 4.0  # no provenance info
-        h0: 0.5 # no provenance info
-        emiss_ice: 0.97 # no provenance info
-        emiss_wat: 0.97 # no provenance info
-        albsn: 0.81 # no provenance info
-        albsnm: 0.77 # no provenance info
-        albi: 0.7 # no provenance info
-        albim: 0.68 # no provenance info
-        albw: 0.1 # no provenance info
-    namelist.diag:
-      diag_flag:
-        check_run_state: true  # no provenance info
-        diag_oce: true # no provenance info
-        diag_oce_ke: true # no provenance info
-        diag_oce_energy_conv: false # no provenance info
-        diag_oce_mix_layer: true # no provenance info
-        diag_oce_transp: true # no provenance info
-        diag_oce_gm_vel: false # no provenance info
-        diag_oce_sgs_transp: false # no provenance info
-        diag_oce_kv: false # no provenance info
-        diag_ice: true # no provenance info
-        diag_forcing: true # no provenance info
-        diag_mesh: false # no provenance info
 oasis3mct:
   model: oasis3mct  # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:2,col:12
   cf_name_dir: <TEST_DIR>/comp/awicm/awicm-1.0-recom/oasis # <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/scripts/awicm1_recom_pictrl_initial.yaml,line:75,col:18
@@ -3654,6 +3280,7 @@ oasis3mct:
   bin_sources: {}
   config_sources:
     namcouple: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/config/oasis3mct//namcouple  # no provenance info
+    cf_glob_0: <TEST_DIR>/comp/awicm/awicm-1.0-recom/oasis/cf_name_table.txt # no provenance info
   version: 2.8 # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:44,col:14
   available_versions:
   - foci  # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:47,col:7
@@ -3943,6 +3570,7 @@ oasis3mct:
   bin_targets: {}
   config_targets:
     namcouple: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/work/namcouple  # no provenance info
+    cf_glob_0: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/work/cf_name_table.txt # no provenance info
   log_targets:
     nout: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/log/oasis3mct/nout.000000  # no provenance info
     debug_r1: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/log/oasis3mct/debug.root.01 # no provenance info
@@ -4013,6 +3641,7 @@ oasis3mct:
   bin_intermediate: {}
   config_intermediate:
     namcouple: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/config/oasis3mct/namcouple  # no provenance info
+    cf_glob_0: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/config/oasis3mct/cf_name_table.txt # no provenance info
   log_intermediate:
     nout: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/log/oasis3mct/nout.000000  # no provenance info
     debug_r1: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/log/oasis3mct/debug.root.01 # no provenance info
@@ -4072,7 +3701,6 @@ oasis3mct:
   ignore_intermediate:
     nout: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/oasis3mct/nout.000000  # no provenance info
   namelists: {}
-  namelist_objs: {}
 recom:
   model: recom  # <CONFIGS_PATH>/components/recom/recom.yaml,line:6,col:12
   git-repository: https://gitlab.dkrz.de/modular_esm/recom.git # <CONFIGS_PATH>/components/recom/recom.yaml,line:7,col:21
@@ -4096,22 +3724,21 @@ recom:
   install_libs:
   - build/librecom.a  # <CONFIGS_PATH>/components/recom/recom.yaml,line:92,col:9
   contact: miguel.andres-martinez(at)awi.de, ozgur.gurses(at)awi.de  # <CONFIGS_PATH>/components/recom/recom.yaml,line:93,col:14
-  model_dir: NONE # <CONFIGS_PATH>/components/recom/recom.yaml,line:95,col:16
-  setup_dir: NONE # <CONFIGS_PATH>/components/recom/recom.yaml,line:96,col:16
-  bin_dir: NONE/bin # <CONFIGS_PATH>/components/recom/recom.yaml,line:97,col:14
-  data_path: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:259,col:32
+  setup_dir: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom # <CONFIGS_PATH>/components/recom/recom.yaml,line:95,col:16
+  bin_dir: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom/bin # <CONFIGS_PATH>/components/recom/recom.yaml,line:96,col:14
+  data_path: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:258,col:32
   scenario: PI-CTRL # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:155,col:23
-  time_step: 1800 # <CONFIGS_PATH>/components/recom/recom.yaml,line:102,col:16
-  use_ciso: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:104,col:15
+  time_step: 1800 # <CONFIGS_PATH>/components/recom/recom.yaml,line:101,col:16
+  use_ciso: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:103,col:15
   use_medusa: without_medusa # <CONFIGS_PATH>/components/recom/recom.yaml,line:87,col:25
-  namelist_sce: '' # <CONFIGS_PATH>/components/recom/recom.yaml,line:196,col:19
-  namelist_dir: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:197,col:19
-  fesom2_standalone: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:200,col:24
+  namelist_sce: '' # <CONFIGS_PATH>/components/recom/recom.yaml,line:195,col:19
+  namelist_dir: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:196,col:19
+  fesom2_standalone: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:199,col:24
   namelists:
     namelist.recom:
       pavariables:
         use_recom: true  # no provenance info
-        recom_restart: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:222,col:44
+        recom_restart: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:221,col:44
         recom_binary_write: false # no provenance info
         recom_binary_init: false # no provenance info
         bgc_num: 22 # no provenance info
@@ -4132,22 +3759,22 @@ recom:
         diatom_mucus: false # no provenance info
         graz_pref_new: false # no provenance info
         diagnostics: true # no provenance info
-        constant_co2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:216,col:43
+        constant_co2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:215,col:43
         usefedust: true # no provenance info
         usedustclim: true # no provenance info
         usedustclimalbani: true # no provenance info
         use_fe2n: true # no provenance info
         use_photodamage: true # no provenance info
         hetrespflux_plus: true # no provenance info
-        recomdatapath: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:215,col:44
+        recomdatapath: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:214,col:44
         restore_alkalinity: true # no provenance info
         nitrogenss: false # no provenance info
         useaeoliann: false # no provenance info
-        firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:217,col:52
-        lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:218,col:51
-        numofco2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:219,col:45
-        currentco2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:220,col:46
-        recom_pi: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:221,col:39
+        firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:216,col:52
+        lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:217,col:51
+        numofco2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:218,col:45
+        currentco2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:219,col:46
+        recom_pi: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:220,col:39
         nmocsy: 1 # no provenance info
       pasinking:
         vdet_a: 0.0288  # no provenance info
@@ -4287,91 +3914,91 @@ recom:
         permil: 9.76e-07  # no provenance info
         permeg: 1e-06 # no provenance info
         xacc: 1e-12 # no provenance info
-        co2_for_spinup: 278 # <CONFIGS_PATH>/components/recom/recom.yaml,line:225,col:45
+        co2_for_spinup: 278 # <CONFIGS_PATH>/components/recom/recom.yaml,line:224,col:45
       paalkalinity_restoring:
         restore_alk_surf: 3.2e-07  # no provenance info
-  use_atbox: remove_from_namelist # <CONFIGS_PATH>/components/recom/recom.yaml,line:211,col:16
+  use_atbox: remove_from_namelist # <CONFIGS_PATH>/components/recom/recom.yaml,line:210,col:16
   namelist_changes:
     namelist.recom:
       pavariables:
-        REcoMDataPath: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/  # <CONFIGS_PATH>/components/recom/recom.yaml,line:215,col:44
-        constant_CO2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:216,col:43
-        firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:217,col:52
-        lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:218,col:51
-        numofCO2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:219,col:45
-        currentCO2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:220,col:46
-        REcoM_PI: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:221,col:39
-        recom_restart: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:222,col:44
+        REcoMDataPath: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/  # <CONFIGS_PATH>/components/recom/recom.yaml,line:214,col:44
+        constant_CO2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:215,col:43
+        firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:216,col:52
+        lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:217,col:51
+        numofCO2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:218,col:45
+        currentCO2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:219,col:46
+        REcoM_PI: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:220,col:39
+        recom_restart: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:221,col:44
       paco2_flux_param:
-        CO2_for_spinup: 278  # <CONFIGS_PATH>/components/recom/recom.yaml,line:225,col:45
+        CO2_for_spinup: 278  # <CONFIGS_PATH>/components/recom/recom.yaml,line:224,col:45
   config_sources:
     recom: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom//namelist.recom_co2_coupling  # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:159,col:24
-  restart_name: '' # <CONFIGS_PATH>/components/recom/recom.yaml,line:237,col:19
+  restart_name: '' # <CONFIGS_PATH>/components/recom/recom.yaml,line:236,col:19
   restart_out_sources:
     bio_restart: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/work//fesom.1850.bio.nc  # no provenance info
   yearly_outputs:
-  - alphaCO2  # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
-  - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
-  - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
-  - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
-  - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
-  - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
-  - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
-  - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
-  - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
-  - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
-  - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
-  - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
-  - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
-  - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
-  - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
-  - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:280,col:11
+  - alphaCO2  # <CONFIGS_PATH>/components/recom/recom.yaml,line:264,col:11
+  - benC # <CONFIGS_PATH>/components/recom/recom.yaml,line:265,col:11
+  - benCalc # <CONFIGS_PATH>/components/recom/recom.yaml,line:266,col:11
+  - benN # <CONFIGS_PATH>/components/recom/recom.yaml,line:267,col:11
+  - benSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:268,col:11
+  - denb # <CONFIGS_PATH>/components/recom/recom.yaml,line:269,col:11
+  - GNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:270,col:11
+  - GNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:271,col:11
+  - Hp # <CONFIGS_PATH>/components/recom/recom.yaml,line:272,col:11
+  - Kw # <CONFIGS_PATH>/components/recom/recom.yaml,line:273,col:11
+  - NNAd # <CONFIGS_PATH>/components/recom/recom.yaml,line:274,col:11
+  - NNAn # <CONFIGS_PATH>/components/recom/recom.yaml,line:275,col:11
+  - rDIN # <CONFIGS_PATH>/components/recom/recom.yaml,line:276,col:11
+  - rDOC # <CONFIGS_PATH>/components/recom/recom.yaml,line:277,col:11
+  - rDON # <CONFIGS_PATH>/components/recom/recom.yaml,line:278,col:11
+  - rDSi # <CONFIGS_PATH>/components/recom/recom.yaml,line:279,col:11
   monthly_outputs:
-  - aCO2  # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
-  - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
-  - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
-  - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
-  - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
-  - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
-  - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
-  - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
-  - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
-  - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
-  - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
-  - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
-  - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
-  - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
-  - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
-  - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
-  - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
-  - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
-  - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
-  - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
-  - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
-  - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
-  - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
-  - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
-  - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
-  - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
-  - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
-  - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
-  - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
-  - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
-  - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
-  - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
-  - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
-  - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
-  - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
-  - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
-  - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
-  - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
-  - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
-  - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
-  - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
-  - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
-  - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
-  - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
-  - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:326,col:11
+  - aCO2  # <CONFIGS_PATH>/components/recom/recom.yaml,line:281,col:11
+  - aFe # <CONFIGS_PATH>/components/recom/recom.yaml,line:282,col:11
+  - aN # <CONFIGS_PATH>/components/recom/recom.yaml,line:283,col:11
+  - bgc01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:284,col:11
+  - bgc02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:285,col:11
+  - bgc03 # <CONFIGS_PATH>/components/recom/recom.yaml,line:286,col:11
+  - bgc04 # <CONFIGS_PATH>/components/recom/recom.yaml,line:287,col:11
+  - bgc05 # <CONFIGS_PATH>/components/recom/recom.yaml,line:288,col:11
+  - bgc06 # <CONFIGS_PATH>/components/recom/recom.yaml,line:289,col:11
+  - bgc07 # <CONFIGS_PATH>/components/recom/recom.yaml,line:290,col:11
+  - bgc08 # <CONFIGS_PATH>/components/recom/recom.yaml,line:291,col:11
+  - bgc09 # <CONFIGS_PATH>/components/recom/recom.yaml,line:292,col:11
+  - bgc10 # <CONFIGS_PATH>/components/recom/recom.yaml,line:293,col:11
+  - bgc11 # <CONFIGS_PATH>/components/recom/recom.yaml,line:294,col:11
+  - bgc12 # <CONFIGS_PATH>/components/recom/recom.yaml,line:295,col:11
+  - bgc13 # <CONFIGS_PATH>/components/recom/recom.yaml,line:296,col:11
+  - bgc14 # <CONFIGS_PATH>/components/recom/recom.yaml,line:297,col:11
+  - bgc15 # <CONFIGS_PATH>/components/recom/recom.yaml,line:298,col:11
+  - bgc16 # <CONFIGS_PATH>/components/recom/recom.yaml,line:299,col:11
+  - bgc17 # <CONFIGS_PATH>/components/recom/recom.yaml,line:300,col:11
+  - bgc18 # <CONFIGS_PATH>/components/recom/recom.yaml,line:301,col:11
+  - bgc19 # <CONFIGS_PATH>/components/recom/recom.yaml,line:302,col:11
+  - bgc20 # <CONFIGS_PATH>/components/recom/recom.yaml,line:303,col:11
+  - bgc21 # <CONFIGS_PATH>/components/recom/recom.yaml,line:304,col:11
+  - bgc22 # <CONFIGS_PATH>/components/recom/recom.yaml,line:305,col:11
+  - CO2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:306,col:11
+  - CO2y # <CONFIGS_PATH>/components/recom/recom.yaml,line:307,col:11
+  - diags3d01 # <CONFIGS_PATH>/components/recom/recom.yaml,line:308,col:11
+  - diags3d02 # <CONFIGS_PATH>/components/recom/recom.yaml,line:309,col:11
+  - dpCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:310,col:11
+  - GPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:311,col:11
+  - GPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:312,col:11
+  - NPPd # <CONFIGS_PATH>/components/recom/recom.yaml,line:313,col:11
+  - NPPn # <CONFIGS_PATH>/components/recom/recom.yaml,line:314,col:11
+  - O2f # <CONFIGS_PATH>/components/recom/recom.yaml,line:315,col:11
+  - PAR # <CONFIGS_PATH>/components/recom/recom.yaml,line:316,col:11
+  - pCO2s # <CONFIGS_PATH>/components/recom/recom.yaml,line:317,col:11
+  - slp # <CONFIGS_PATH>/components/recom/recom.yaml,line:318,col:11
+  - virtual_alk # <CONFIGS_PATH>/components/recom/recom.yaml,line:319,col:11
+  - virtual_dfe # <CONFIGS_PATH>/components/recom/recom.yaml,line:320,col:11
+  - virtual_dic # <CONFIGS_PATH>/components/recom/recom.yaml,line:321,col:11
+  - virtual_din # <CONFIGS_PATH>/components/recom/recom.yaml,line:322,col:11
+  - virtual_dsi # <CONFIGS_PATH>/components/recom/recom.yaml,line:323,col:11
+  - virtual_oxy # <CONFIGS_PATH>/components/recom/recom.yaml,line:324,col:11
+  - w10w # <CONFIGS_PATH>/components/recom/recom.yaml,line:325,col:11
   daily_outputs: []
   12_step_outputs: []
   outdata_sources:
@@ -4438,19 +4065,20 @@ recom:
     w10w: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/work//w10w_fesom_18500101.nc # no provenance info
   check_error:
     'ERROR: CANNOT READ runoff FILE CORRECTLY':
-      frequency: 30  # <CONFIGS_PATH>/components/recom/recom.yaml,line:345,col:32
-      method: kill # <CONFIGS_PATH>/components/recom/recom.yaml,line:346,col:29
-      message: 'REcoM ERROR: CANNOT READ runoff FILE CORRECTLY' # <CONFIGS_PATH>/components/recom/recom.yaml,line:347,col:30
-      file: stdout # <CONFIGS_PATH>/components/recom/recom.yaml,line:348,col:27
-  lresume: false  # no provenance info
-  recom_namelist: namelist.recom # <CONFIGS_PATH>/components/recom/recom.yaml,line:115,col:38
-  constant_CO2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:150,col:35
-  REcoM_PI: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:151,col:31
-  CO2_for_spinup: 278 # <CONFIGS_PATH>/components/recom/recom.yaml,line:152,col:37
-  firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:153,col:44
-  lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:154,col:43
-  numofCO2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:155,col:37
-  currentCO2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:156,col:38
+      frequency: 30  # <CONFIGS_PATH>/components/recom/recom.yaml,line:344,col:32
+      method: kill # <CONFIGS_PATH>/components/recom/recom.yaml,line:345,col:29
+      message: 'REcoM ERROR: CANNOT READ runoff FILE CORRECTLY' # <CONFIGS_PATH>/components/recom/recom.yaml,line:346,col:30
+      file: stdout # <CONFIGS_PATH>/components/recom/recom.yaml,line:347,col:27
+  model_dir: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom # no provenance info
+  lresume: false # no provenance info
+  recom_namelist: namelist.recom # <CONFIGS_PATH>/components/recom/recom.yaml,line:114,col:38
+  constant_CO2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:149,col:35
+  REcoM_PI: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:150,col:31
+  CO2_for_spinup: 278 # <CONFIGS_PATH>/components/recom/recom.yaml,line:151,col:37
+  firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:152,col:44
+  lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:153,col:43
+  numofCO2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:154,col:37
+  currentCO2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:155,col:38
   leapyear: true # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:144,col:19
   experiment_analysis_dir: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/analysis/recom/ # no provenance info
   thisrun_analysis_dir: <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/analysis/recom/ # no provenance info
@@ -4705,189 +4333,6 @@ recom:
     w10w: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/outdata/recom/w10w_fesom_18500101.nc # no provenance info
   restart_out_intermediate:
     bio_restart: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/restart/recom/fesom.1850.bio.nc  # no provenance info
-  namelist_objs:
-    namelist.recom:
-      pavariables:
-        use_recom: true  # no provenance info
-        recom_restart: false # <CONFIGS_PATH>/components/recom/recom.yaml,line:222,col:44
-        recom_binary_write: false # no provenance info
-        recom_binary_init: false # no provenance info
-        bgc_num: 22 # no provenance info
-        diags3d_num: 2 # no provenance info
-        vdet: 20.0 # no provenance info
-        vdet_zoo2: 200.0 # no provenance info
-        vphy: 0.0 # no provenance info
-        vdia: 0.0 # no provenance info
-        allow_var_sinking: true # no provenance info
-        biostep: 1 # no provenance info
-        recom_geider_limiter: false # no provenance info
-        recom_grazing_variable_preference: false # no provenance info
-        recom_second_zoo: false # no provenance info
-        grazing_detritus: false # no provenance info
-        zoo2_fecal_loss: false # no provenance info
-        zoo2_initial_field: false # no provenance info
-        het_resp_noredfield: false # no provenance info
-        diatom_mucus: false # no provenance info
-        graz_pref_new: false # no provenance info
-        diagnostics: true # no provenance info
-        constant_co2: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:216,col:43
-        usefedust: true # no provenance info
-        usedustclim: true # no provenance info
-        usedustclimalbani: true # no provenance info
-        use_fe2n: true # no provenance info
-        use_photodamage: true # no provenance info
-        hetrespflux_plus: true # no provenance info
-        recomdatapath: /work/ba1103/a270094/MarESys/forcing/CORE2mesh/ # <CONFIGS_PATH>/components/recom/recom.yaml,line:215,col:44
-        restore_alkalinity: true # no provenance info
-        nitrogenss: false # no provenance info
-        useaeoliann: false # no provenance info
-        firstyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:217,col:52
-        lastyearoffesomcycle: 1850 # <CONFIGS_PATH>/components/recom/recom.yaml,line:218,col:51
-        numofco2cycles: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:219,col:45
-        currentco2cycle: 1 # <CONFIGS_PATH>/components/recom/recom.yaml,line:220,col:46
-        recom_pi: true # <CONFIGS_PATH>/components/recom/recom.yaml,line:221,col:39
-        nmocsy: 1 # no provenance info
-      pasinking:
-        vdet_a: 0.0288  # no provenance info
-      painitialization_n:
-        cphyn: 0.2  # no provenance info
-        chetn: 0.2 # no provenance info
-        czoo2n: 0.2 # no provenance info
-      paarrhenius:
-        recom_tref: 288.15  # no provenance info
-        c2k: 273.15 # no provenance info
-        ae: 4500.0 # no provenance info
-        reminsi: 0.02 # no provenance info
-      palimiter_function:
-        nminslope: 50.0  # no provenance info
-        siminslope: 1000.0 # no provenance info
-        ncmin: 0.04 # no provenance info
-        ncmin_d: 0.04 # no provenance info
-        sicmin: 0.04 # no provenance info
-        k_fe: 0.04 # no provenance info
-        k_fe_d: 0.12 # no provenance info
-        k_si: 4.0 # no provenance info
-        p_cm: 3.0 # no provenance info
-        p_cm_d: 3.5 # no provenance info
-      palight_calculations:
-        k_w: 0.04  # no provenance info
-        a_chl: 0.03 # no provenance info
-      paphotosynthesis:
-        alfa: 0.14  # no provenance info
-        alfa_d: 0.19 # no provenance info
-        parfrac: 0.43 # no provenance info
-      paassimilation:
-        v_cm_fact: 0.7  # no provenance info
-        v_cm_fact_d: 0.7 # no provenance info
-        nmaxslope: 1000.0 # no provenance info
-        simaxslope: 1000.0 # no provenance info
-        ncmax: 0.2 # no provenance info
-        ncmax_d: 0.2 # no provenance info
-        sicmax: 0.8 # no provenance info
-        ncuptakeratio: 0.2 # no provenance info
-        ncuptakeratio_d: 0.2 # no provenance info
-        sicuptakeratio: 0.2 # no provenance info
-        k_din: 0.55 # no provenance info
-        k_din_d: 1.0 # no provenance info
-        chl2n_max: 3.15 # no provenance info
-        chl2n_max_d: 4.2 # no provenance info
-        res_phy: 0.01 # no provenance info
-        res_phy_d: 0.01 # no provenance info
-        biosynth: 2.33 # no provenance info
-        biosynthsi: 0.0 # no provenance info
-      pairon_chem:
-        totalligand: 1.0  # no provenance info
-        ligandstabconst: 100.0 # no provenance info
-      pazooplankton:
-        graz_max: 2.4  # no provenance info
-        epsilon: 0.35 # no provenance info
-        res_het: 0.01 # no provenance info
-        redfield: 6.625 # no provenance info
-        loss_het: 0.05 # no provenance info
-        pzdia: 0.5 # no provenance info
-        sdiansq: 0.0 # no provenance info
-        pzphy: 1.0 # no provenance info
-        sphynsq: 0.0 # no provenance info
-        tiny_het: 1e-05 # no provenance info
-      pasecondzooplankton:
-        graz_max2: 0.1  # no provenance info
-        epsilon2: 0.0144 # no provenance info
-        res_zoo2: 0.0107 # no provenance info
-        loss_zoo2: 0.003 # no provenance info
-        fecal_rate_n: 0.104 # no provenance info
-        fecal_rate_c: 0.236 # no provenance info
-        pzdia2: 1.0 # no provenance info
-        sdiansq2: 0.0 # no provenance info
-        pzphy2: 0.5 # no provenance info
-        sphynsq2: 0.0 # no provenance info
-        pzhet: 0.8 # no provenance info
-        shetnsq: 0.0 # no provenance info
-        t1_zoo2: 28145.0 # no provenance info
-        t2_zoo2: 272.5 # no provenance info
-        t3_zoo2: 105234.0 # no provenance info
-        t4_zoo2: 274.15 # no provenance info
-      pagrazingdetritus:
-        pzdet: 0.5  # no provenance info
-        sdetnsq: 0.0 # no provenance info
-        pzdetz2: 0.5 # no provenance info
-        sdetz2nsq: 0.0 # no provenance info
-        pzdet2: 0.5 # no provenance info
-        sdetnsq2: 0.0 # no provenance info
-        pzdetz22: 0.5 # no provenance info
-        sdetz2nsq2: 0.0 # no provenance info
-      paaggregation:
-        agg_pd: 0.165  # no provenance info
-        agg_pp: 0.015 # no provenance info
-      padin_rho_n:
-        rho_n: 0.11  # no provenance info
-      padic_rho_c1:
-        rho_c1: 0.1  # no provenance info
-      paphytoplankton_n:
-        lossn: 0.05  # no provenance info
-        lossn_d: 0.05 # no provenance info
-      paphytoplankton_c:
-        lossc: 0.1  # no provenance info
-        lossc_d: 0.1 # no provenance info
-      paphytoplankton_chla:
-        deg_chl: 0.25  # no provenance info
-        deg_chl_d: 0.15 # no provenance info
-      padetritus_n:
-        grazeff: 0.4  # no provenance info
-        grazeff2: 0.8 # no provenance info
-        reminn: 0.165 # no provenance info
-      padetritus_c:
-        reminc: 0.15  # no provenance info
-        rho_c2: 0.1 # no provenance info
-      paheterotrophs:
-        lossn_z: 0.15  # no provenance info
-        lossc_z: 0.15 # no provenance info
-      paseczooloss:
-        lossn_z2: 0.02  # no provenance info
-        lossc_z2: 0.02 # no provenance info
-      pairon:
-        fe2n: 0.033  # no provenance info
-        fe2n_benthos: 0.15 # no provenance info
-        fe2c: 0.005 # no provenance info
-        fe2c_benthos: 0.02125 # no provenance info
-        kscavfe: 0.07 # no provenance info
-        dust_sol: 0.02 # no provenance info
-      pacalc:
-        calc_prod_ratio: 0.02  # no provenance info
-        calc_diss_guts: 0.0 # no provenance info
-        calc_diss_rate: 0.005714 # no provenance info
-        calc_diss_rate2: 0.005714 # no provenance info
-      pabenthos_decay_rate:
-        decayratebenn: 0.005  # no provenance info
-        decayratebenc: 0.005 # no provenance info
-        decayratebensi: 0.005 # no provenance info
-        q_nc_denit: 0.86 # no provenance info
-      paco2_flux_param:
-        permil: 9.76e-07  # no provenance info
-        permeg: 1e-06 # no provenance info
-        xacc: 1e-12 # no provenance info
-        co2_for_spinup: 278 # <CONFIGS_PATH>/components/recom/recom.yaml,line:225,col:45
-      paalkalinity_restoring:
-        restore_alk_surf: 3.2e-07  # no provenance info
 jsbach:
   model: jsbach  # <CONFIGS_PATH>/components/jsbach/jsbach.yaml,line:4,col:12
   repository: https://gitlab.dkrz.de/modular_esm/echam6 # <CONFIGS_PATH>/components/jsbach/jsbach.yaml,line:5,col:17
@@ -5278,45 +4723,6 @@ jsbach:
     nitro_codes: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/jsbach/awicm1_recom_pictrl_initial_185002.01_nitro.codes # no provenance info
     veg_codes: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/jsbach/awicm1_recom_pictrl_initial_185002.01_veg.codes # no provenance info
     land_codes: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/ignore/jsbach/awicm1_recom_pictrl_initial_185002.01_land.codes # no provenance info
-  namelist_objs:
-    namelist.jsbach:
-      jsbach_ctl:
-        standalone: false  # no provenance info
-        ntiles: 11 # no provenance info
-        use_bethy: true # no provenance info
-        use_phenology: true # no provenance info
-        use_albedo: true # no provenance info
-        with_yasso: true # no provenance info
-        with_hd: true # no provenance info
-        use_roughness_lai: true # no provenance info
-        use_roughness_oro: false # no provenance info
-        veg_at_1200: false # no provenance info
-        use_dynveg: true # no provenance info
-        use_disturbance: true # no provenance info
-        with_nitrogen: true # no provenance info
-        lcc_forcing_type: transitions # no provenance info
-        lcc_scheme: 2 # no provenance info
-        test_cconservation: true # no provenance info
-        test_nconservation: true # no provenance info
-      soil_ctl:
-        nsoil: 5  # no provenance info
-      hydrology_ctl:
-        diag_water_budget: true  # no provenance info
-      cbalance_ctl:
-        read_ndepo: true  # no provenance info
-      disturbance_ctl:
-        fire_name: thonicke  # no provenance info
-        fuel_name: thonicke # no provenance info
-        lburn_pasture: true # no provenance info
-      _grp_input_ctl_0:
-        var_name: lightning_frq  # no provenance info
-        var_file_name: HRMC_COM_FR # no provenance info
-        file_name: lightning.nc # no provenance info
-        action_cycle: all # no provenance info
-      _grp_input_ctl_1:
-        var_name: population_density  # no provenance info
-        dt_update: 0 # no provenance info
-        init_rec: 1 # no provenance info
 hdmodel:
   model: hdmodel  # <CONFIGS_PATH>/components/hdmodel/hdmodel.yaml,line:4,col:12
   repository: https://gitlab.dkrz.de/modular_esm/echam6 # <CONFIGS_PATH>/components/hdmodel/hdmodel.yaml,line:5,col:17
@@ -5475,7 +4881,6 @@ hdmodel:
   restart_out_intermediate:
     hdrestart: <TEST_DIR>/run/awicm/awicm1_recom_pictrl_initial/run_18500101-18500131/restart/hdmodel/restart_awicm1_recom_pictrl_initial_18500131_hdrestart.nc  # no provenance info
   namelists: {}
-  namelist_objs: {}
 dask:
   ntasks: 32  # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:155,col:13
   init_scheduler_cmd: srun --ntasks=1 --nodes=1 --cpus-per-task=1 dask scheduler --scheduler-file <TEST_DIR>/run/awicm//awicm1_recom_pictrl_initial/run_18500101-18500131/work//dask_scheduler.json --interface ib0 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:156,col:25

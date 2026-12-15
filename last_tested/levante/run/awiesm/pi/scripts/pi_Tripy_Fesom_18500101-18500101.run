@@ -4,7 +4,7 @@
 #SBATCH --ntasks=1
 #SBATCH --output=<TEST_DIR>/run/awiesm//pi/log/pi_awiesm_Tripy_Fesom_18500101-18500101_%j.log --error=<TEST_DIR>/run/awiesm//pi/log/pi_awiesm_Tripy_Fesom_18500101-18500101_%j.log
 #SBATCH --job-name=pi
-#SBATCH --account=ab0246
+#SBATCH --account=ab0995
 #SBATCH --mail-type=NONE
 #SBATCH --ntasks-per-core=1
 #SBATCH --exclusive
@@ -84,7 +84,7 @@ export LD_LIBRARY_PATH=$HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRAR
 export LD_LIBRARY_PATH=/sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=/sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH
 export USER=<USER_ACCOUNT>
-export ACCOUNT=ab0246
+export ACCOUNT=ab0995
 export ESM_TESTING_DIR=<TEST_DIR>/run/awiesm/
 export MODEL_DIR=<TEST_DIR>/comp/awiesm/awiesm-2.1
 export ENVIRONMENT_SET_BY_ESMTOOLS=TRUE
@@ -94,9 +94,9 @@ export ENVIRONMENT_SET_BY_ESMTOOLS=TRUE
 ulimit -s unlimited
 # 3...2...1...Liftoff!
 
-echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 1850-01-01T00:00:00 29273100 - start" >> <TEST_DIR>/run/awiesm//pi/log//pi_awiesm.log
+echo " $(date +"%Y-%m-%d %H:%M:%S.%3N") | PROGRESS | Tripy_Fesom_fesom 1 1850-01-01T00:00:00 29747459 - start" >> <TEST_DIR>/run/awiesm//pi/log//pi_awiesm.log
 
 cd <TEST_DIR>/run/awiesm//pi/run_18500101-18500101/work/
-time srun -l <TEST_DIR>/run/awiesm//pi/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/awiesm//pi/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-04T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/awiesm/ pi python3 True modvis.dkrz.de /var/www/projects/ab0246/<USER_ACCOUNT>/pi 2>&1 &
+time srun -l <TEST_DIR>/run/awiesm//pi/scripts/fesom/Subjob_tripy.sh <TEST_DIR>/run/awiesm//pi/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-04T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/awiesm/ pi python3 True modvis.dkrz.de /var/www/projects/ab0995/<USER_ACCOUNT>/pi 2>&1 &
 
 wait
