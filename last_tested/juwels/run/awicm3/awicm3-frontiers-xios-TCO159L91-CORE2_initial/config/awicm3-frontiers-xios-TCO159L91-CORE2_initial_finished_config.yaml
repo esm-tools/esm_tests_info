@@ -37,12 +37,239 @@ fesom:
   steps_per_day: 36 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:106,col:20
   asforcing: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:108,col:16
   namelists:
-  - namelist.config  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:111,col:15
-  - namelist.forcing # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:112,col:15
-  - namelist.oce # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:113,col:15
-  - namelist.ice # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:114,col:15
-  - namelist.io # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:115,col:15
-  - namelist.cvmix # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:120,col:15
+    namelist.config:
+      modelname:
+        runid: fesom  # no provenance info
+      timestep:
+        step_per_day: 36  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:305,col:43
+        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:306,col:41
+        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:307,col:46
+      clockinit:
+        timenew: 0.0  # no provenance info
+        daynew: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:293,col:37
+        yearnew: 2000 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:294,col:38
+      paths:
+        meshpath: /p/project/chhb19/streffing1/input/fesom2//core2/  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:299,col:39
+        climatedatapath: /p/project/chhb19/streffing1/input/fesom2//hydrography/ # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:301,col:46
+        resultpath: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:303,col:41
+      restart_log:
+        restart_length: 1  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:405,col:49
+        restart_length_unit: d # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:404,col:54
+        logfile_outfreq: 960 # no provenance info
+      ale_def:
+        which_ale: zstar  # no provenance info
+        use_partial_cell: true # no provenance info
+      geometry:
+        cartesian: false  # no provenance info
+        fplane: false # no provenance info
+        cyclic_length: 360 # no provenance info
+        rotated_grid: true # no provenance info
+        force_rotation: true # no provenance info
+        alphaeuler: 50.0 # no provenance info
+        betaeuler: 15.0 # no provenance info
+        gammaeuler: -90.0 # no provenance info
+      calendar:
+        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:296,col:48
+      run_config:
+        use_ice: true  # no provenance info
+        use_cavity: false # no provenance info
+        use_cavity_partial_cell: false # no provenance info
+        use_floatice: false # no provenance info
+        use_sw_pene: true # no provenance info
+      machine:
+        n_levels: 2  # no provenance info
+        n_part:
+        - 12  # no provenance info
+        - 36 # no provenance info
+      inout:
+        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:309,col:42
+        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:310,col:44
+        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.0.yaml,line:311,col:49
+    namelist.forcing:
+      forcing_exchange_coeff:
+        ce_atm_oce: 0.00175  # no provenance info
+        ch_atm_oce: 0.00175 # no provenance info
+        cd_atm_oce: 0.001 # no provenance info
+        ce_atm_ice: 0.00175 # no provenance info
+        ch_atm_ice: 0.00175 # no provenance info
+        cd_atm_ice: 0.0012 # no provenance info
+        swind: 0.0 # no provenance info
+      forcing_bulk:
+        aomip_drag_coeff: false  # no provenance info
+        ncar_bulk_formulae: true # no provenance info
+        ncar_bulk_z_wind: 10.0 # no provenance info
+        ncar_bulk_z_tair: 10.0 # no provenance info
+        ncar_bulk_z_shum: 10.0 # no provenance info
+      land_ice:
+        use_landice_water: false  # no provenance info
+        landice_start_mon: 5 # no provenance info
+        landice_end_mon: 10 # no provenance info
+      nam_sbc:
+        nm_xwind_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/uas.  # no provenance info
+        nm_ywind_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/vas. # no provenance info
+        nm_humi_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/huss. # no provenance info
+        nm_qsr_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/rsds. # no provenance info
+        nm_qlw_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/rlds. # no provenance info
+        nm_tair_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/tas. # no provenance info
+        nm_prec_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/prra. # no provenance info
+        nm_snow_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/prsn. # no provenance info
+        nm_mslp_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/psl. # no provenance info
+        nm_xwind_var: uas # no provenance info
+        nm_ywind_var: vas # no provenance info
+        nm_humi_var: huss # no provenance info
+        nm_qsr_var: rsds # no provenance info
+        nm_qlw_var: rlds # no provenance info
+        nm_tair_var: tas # no provenance info
+        nm_prec_var: prra # no provenance info
+        nm_snow_var: prsn # no provenance info
+        nm_mslp_var: psl # no provenance info
+        nm_nc_iyear: 1900 # no provenance info
+        nm_nc_imm: 1 # no provenance info
+        nm_nc_idd: 1 # no provenance info
+        nm_nc_freq: 1 # no provenance info
+        nm_nc_tmid: 0 # no provenance info
+        l_xwind: true # no provenance info
+        l_ywind: true # no provenance info
+        l_humi: true # no provenance info
+        l_qsr: true # no provenance info
+        l_qlw: true # no provenance info
+        l_tair: true # no provenance info
+        l_prec: true # no provenance info
+        l_mslp: false # no provenance info
+        l_cloud: false # no provenance info
+        l_snow: true # no provenance info
+        nm_runoff_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/CORE2_runoff.nc # no provenance info
+        runoff_data_source: CORE2 # no provenance info
+        nm_sss_data_file: /work/ollie/clidyn/forcing/JRA55-do-v1.4.0/PHC2_salx.nc # no provenance info
+        sss_data_source: CORE2 # no provenance info
+    namelist.oce:
+      oce_dyn:
+        c_d: 0.0025  # no provenance info
+        gamma0: 0.003 # no provenance info
+        gamma1: 0.1 # no provenance info
+        gamma2: 0.285 # no provenance info
+        div_c: 0.5 # no provenance info
+        leith_c: 0.5 # no provenance info
+        visc_option: 5 # no provenance info
+        easy_bs_return: 1.5 # no provenance info
+        a_ver: 0.0001 # no provenance info
+        scale_area: 5800000000.0 # no provenance info
+        mom_adv: 2 # no provenance info
+        free_slip: false # no provenance info
+        i_vert_visc: true # no provenance info
+        w_split: false # no provenance info
+        w_max_cfl: 1.0 # no provenance info
+        spp: false # no provenance info
+        fer_gm: true # no provenance info
+        k_gm_max: 3000.0 # no provenance info
+        k_gm_min: 2.0 # no provenance info
+        k_gm_bvref: 2 # no provenance info
+        k_gm_rampmax: 40.0 # no provenance info
+        k_gm_rampmin: 30.0 # no provenance info
+        scaling_ferreira: true # no provenance info
+        scaling_rossby: false # no provenance info
+        scaling_resolution: true # no provenance info
+        scaling_fesom14: true # no provenance info
+        redi: true # no provenance info
+        visc_sh_limit: 0.005 # no provenance info
+        mix_scheme: KPP # no provenance info
+        ricr: 0.3 # no provenance info
+        concv: 1.6 # no provenance info
+      oce_tra:
+        use_momix: true  # no provenance info
+        momix_lat: -50.0 # no provenance info
+        momix_kv: 0.01 # no provenance info
+        use_instabmix: true # no provenance info
+        instabmix_kv: 0.1 # no provenance info
+        use_windmix: false # no provenance info
+        windmix_kv: 0.001 # no provenance info
+        windmix_nl: 2 # no provenance info
+        smooth_bh_tra: false # no provenance info
+        gamma0_tra: 0.0005 # no provenance info
+        gamma1_tra: 0.0125 # no provenance info
+        gamma2_tra: 0.0 # no provenance info
+        diff_sh_limit: 0.005 # no provenance info
+        kv0_const: false # no provenance info
+        double_diffusion: false # no provenance info
+        k_ver: 1e-05 # no provenance info
+        k_hor: 3000.0 # no provenance info
+        surf_relax_t: 0.0 # no provenance info
+        surf_relax_s: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:502,col:63
+        balance_salt_water: true # no provenance info
+        clim_relax: 0.0 # no provenance info
+        ref_sss_local: true # no provenance info
+        ref_sss: 34.0 # no provenance info
+        i_vert_diff: true # no provenance info
+        tra_adv_hor: MFCT # no provenance info
+        tra_adv_ver: QR4C # no provenance info
+        tra_adv_lim: FCT # no provenance info
+        tra_adv_ph: 1.0 # no provenance info
+        tra_adv_pv: 1.0 # no provenance info
+        num_tracers: 2 # no provenance info
+        tracer_id:
+        - 0  # no provenance info
+        - 1 # no provenance info
+      oce_init3d:
+        n_ic3d: 2  # no provenance info
+        idlist:
+        - 1  # no provenance info
+        - 0 # no provenance info
+        filelist:
+        - phc3.0_winter.nc  # no provenance info
+        - phc3.0_winter.nc # no provenance info
+        varlist:
+        - salt  # no provenance info
+        - temp # no provenance info
+        t_insitu: true # no provenance info
+    namelist.ice:
+      ice_dyn:
+        whichevp: 0  # no provenance info
+        pstar: 30000.0 # no provenance info
+        ellipse: 2.0 # no provenance info
+        c_pressure: 20.0 # no provenance info
+        delta_min: 1e-11 # no provenance info
+        evp_rheol_steps: 120 # no provenance info
+        alpha_evp: 250 # no provenance info
+        beta_evp: 250 # no provenance info
+        c_aevp: 0.15 # no provenance info
+        cd_oce_ice: 0.0055 # no provenance info
+        ice_gamma_fct: 0.5 # no provenance info
+        ice_diff: 0.0 # no provenance info
+        theta_io: 0.0 # no provenance info
+        ice_ave_steps: 1 # no provenance info
+      ice_therm:
+        sice: 4.0  # no provenance info
+        h0: 0.5 # no provenance info
+        emiss_ice: 0.97 # no provenance info
+        emiss_wat: 0.97 # no provenance info
+        albsn: 0.81 # no provenance info
+        albsnm: 0.77 # no provenance info
+        albi: 0.7 # no provenance info
+        albim: 0.68 # no provenance info
+        albw: 0.066 # no provenance info
+        con: 2.1656 # no provenance info
+        consn: 0.31 # no provenance info
+    namelist.io:
+      diag_list:
+        ldiag_solver: false  # no provenance info
+        lcurt_stress_surf: false # no provenance info
+        ldiag_curl_vel3: false # no provenance info
+        ldiag_energy: false # no provenance info
+        ldiag_salt3d: false # no provenance info
+        ldiag_dmoc: false # no provenance info
+        ldiag_dvd: false # no provenance info
+        ldiag_forc: true # no provenance info
+      nml_output_settings:
+        keep_nth_level: 1  # no provenance info
+      nml_listsize:
+        io_listsize: 100  # no provenance info
+      nml_list:
+        io_list:
+        - sst  # <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/scripts/awicm3-frontiers-xios-TCO159L91-CORE2_initial.yaml,line:47,col:27
+        - 1 # <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/scripts/awicm3-frontiers-xios-TCO159L91-CORE2_initial.yaml,line:47,col:34
+        - d # <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/scripts/awicm3-frontiers-xios-TCO159L91-CORE2_initial.yaml,line:47,col:39
+        - 4 # <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/scripts/awicm3-frontiers-xios-TCO159L91-CORE2_initial.yaml,line:47,col:44
+    namelist.cvmix: {}
   mesh_dir: /p/project/chhb19/streffing1/input/fesom2//core2/  # <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/scripts/awicm3-frontiers-xios-TCO159L91-CORE2_initial.yaml,line:25,col:23
   restart_out_sources:
     oce_restart: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/work//fesom.2000.oce.restart.nc  # no provenance info
@@ -440,13 +667,13 @@ general:
   - src # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:134,col:42
   prepcompute_recipe:
   - compile_model  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1562,col:10
-  - _show_simulation_info # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1563,col:10
-  - create_new_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1564,col:10
-  - create_empty_folders # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1565,col:10
-  - prepare_coupler_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1566,col:10
-  - assemble # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1567,col:10
-  - log_used_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1568,col:10
-  - _write_finalized_config # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1569,col:10
+  - snapshot_model_dir # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1563,col:10
+  - _show_simulation_info # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1564,col:10
+  - create_new_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1565,col:10
+  - create_empty_folders # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1566,col:10
+  - prepare_coupler_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1567,col:10
+  - assemble # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1568,col:10
+  - log_used_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1569,col:10
   - wait_for_iterative_coupling # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1570,col:10
   - copy_files_to_thisrun # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1571,col:10
   - write_env # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1572,col:10
@@ -456,6 +683,9 @@ general:
   - copy_files_to_work # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1576,col:10
   - report_missing_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1577,col:10
   - compute_and_log_file_checksums # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1578,col:10
+  - add_vcs_info # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1579,col:10
+  - check_vcs_info_against_last_run # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1580,col:10
+  - _write_finalized_config # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1581,col:10
   - database_entry # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1582,col:10
   - oasis_rmp_rst_to_input # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:166,col:34
   tidy_recipe:
@@ -723,7 +953,7 @@ general:
         - compute_general  # no provenance info
         submit_to_batch_system: true  # no provenance info
         batch_or_shell: batch # no provenance info
-        run_on_queue: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:75,col:27
+        run_on_queue: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:79,col:27
         run_before: tidy # no provenance info
         order_in_cluster: sequential # no provenance info
         nproc: 170 # no provenance info
@@ -750,7 +980,7 @@ general:
         nproc: 170  # no provenance info
         run_before: tidy # no provenance info
         submit_to_batch_system: true # no provenance info
-        run_on_queue: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:75,col:27
+        run_on_queue: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:79,col:27
         subjob_cluster: compute # no provenance info
       tidy_general:
         nproc: 1  # no provenance info
@@ -760,14 +990,14 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 884 # no provenance info
+  jobid: 930 # no provenance info
   batch: slurm # no provenance info
   coupler_config_dir: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/config/oasis3mct/ # no provenance info
   coupler: oasis3mct # no provenance info
   experiment_log_file: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/log//awicm3-frontiers-xios-TCO159L91-CORE2_initial_awicm3.log # no provenance info
-  esm_tools_version: 6.71.5 # no provenance info
-  logfile_path: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/log//awicm3-frontiers-xios-TCO159L91-CORE2_initial_awicm3_prepcompute_20000101-20000101_884.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/log//awicm3-frontiers-xios-TCO159L91-CORE2_initial_awicm3_prepcompute_20000101-20000101_884.log # no provenance info
+  esm_tools_version: 6.72.0 # no provenance info
+  logfile_path: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/log//awicm3-frontiers-xios-TCO159L91-CORE2_initial_awicm3_prepcompute_20000101-20000101_930.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/log//awicm3-frontiers-xios-TCO159L91-CORE2_initial_awicm3_prepcompute_20000101-20000101_930.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -785,6 +1015,19 @@ general:
       exp_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:32,col:41
       run_to_work: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:33,col:41
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:34,col:41
+  files_source: thisrun  # no provenance info
+  files_target: work # no provenance info
+  vcs_info:
+    fesom: Not a git-controlled model!  # no provenance info
+    oifs: Not a git-controlled model! # no provenance info
+    rnfmap: Not a git-controlled model! # no provenance info
+    oasis3mct: Not a git-controlled model! # no provenance info
+    xios: Not a git-controlled model! # no provenance info
+    esm_tools:
+      path: <CONFIGS_PATH>/../  # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 oifs:
   model: oifs  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:5,col:12
   executable: oifs # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:6,col:17
@@ -904,8 +1147,724 @@ oifs:
   ny: 1 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:425,col:9
   hours: 0 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:427,col:12
   namelists:
-  - fort.4  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:430,col:15
-  - wam_namelist # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:431,col:15
+    fort.4:
+      namececfg:
+        ece_cpl_nemo_lim: false  # no provenance info
+        ece_cpl_fesom_fesim: true # no provenance info
+      namawicfg:
+        ece_awi_cpl_fesom: true  # no provenance info
+      namfocicfg: {}
+      namios:
+        cfrcf: ./rcf  # no provenance info
+        ciosprf: ./srf # no provenance info
+      namfpg:
+        nfplev: 91  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:590,col:37
+        nfpmax: 159 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:591,col:37
+      namcver:
+        lvertfe: true  # no provenance info
+        nvsch: 3 # no provenance info
+        lrnhc1: false # no provenance info
+        lvfe_gwmpa: true # no provenance info
+        lvfe_gw: true # no provenance info
+        lvfe_z_term: true # no provenance info
+        lvfe_x_term: true # no provenance info
+        lvfe_lapl_bc: true # no provenance info
+        lvfe_lapl: true # no provenance info
+      nammcc:
+        lmcciec: false  # no provenance info
+        lmccec: true # no provenance info
+        lmcc04: false # no provenance info
+        lmccdynseaice: true # no provenance info
+      namtrans:
+        lfftw: false  # no provenance info
+      namres:
+        nfrres: 1  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1108,col:53
+        nrests:
+        - -1  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1231,col:31
+        - -24 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1232,col:31
+      naerad:
+        nrproma: -8  # no provenance info
+        lcmip6: true # <CONFIGS_PATH>/components/oifs/oifs43.cmip.yaml,line:12,col:33
+        sspname: historical # no provenance info
+        cmip6datadir: /p/project/chhb19/streffing1/input//oifs-43r3/cmip6-data # <CONFIGS_PATH>/components/oifs/oifs43.cmip.yaml,line:13,col:39
+        la4xco2: false # no provenance info
+        l1pctco2: false # no provenance info
+        lcmip5: false # no provenance info
+        cmip5datadir: /work/ollie/jstreffi/input/oifs-43r3/TL159L60//../cmip5-data/ # no provenance info
+        ncmipfixyr: 1990 # no provenance info
+        nrcp: 0 # no provenance info
+        lhvolca: false # no provenance info
+        crtabledir: /p/project/chhb19/streffing1/input//oifs-43r3/rtables/ # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:587,col:41
+        lecompgrid: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:588,col:41
+        nghgrad: 21 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1196,col:54
+      namarg:
+        lslag: true  # no provenance info
+        nconf: 1 # no provenance info
+        utstep: 3600 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1113,col:53
+        custop: t24 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1115,col:53
+        cnmexp: awi3 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1114,col:53
+      namcmip:
+        lghgcmip5: true  # no provenance info
+        lghgpi: true # no provenance info
+      naephy:
+        lephys: true  # no provenance info
+        levdif: true # no provenance info
+        lesurf: true # no provenance info
+        lecond: true # no provenance info
+        lecumf: true # no provenance info
+        lepcld: true # no provenance info
+        leevap: true # no provenance info
+        levgen: true # no provenance info
+        lessro: true # no provenance info
+        lecurr: false # no provenance info
+        leocwa: true # no provenance info
+        legwdg: true # no provenance info
+        legwwms: true # no provenance info
+        leozoc: true # no provenance info
+        leqngt: true # no provenance info
+        leradi: true # no provenance info
+        lerads: true # no provenance info
+        lesice: true # no provenance info
+        leo3ch: true # no provenance info
+        ledcld: true # no provenance info
+        lductdia: false # no provenance info
+        lelight: false # no provenance info
+        rdegrew: 0.5 # no provenance info
+        rsoutw: -81.0 # no provenance info
+        rnortw: 81.0 # no provenance info
+        lbud23: false # no provenance info
+        lwcou: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:932,col:52
+        lwcou2w: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:933,col:54
+        nstpw: 1 # no provenance info
+      nampar1:
+        nouttype: 1  # no provenance info
+        lsplit: true # no provenance info
+        nwrtout: 4 # no provenance info
+        nfldin: 0 # no provenance info
+        nstrin: 1 # no provenance info
+      nampar0:
+        lstats: true  # no provenance info
+        ldetailed_stats: false # no provenance info
+        lsyncstats: false # no provenance info
+        lstatscpu: false # no provenance info
+        nprnt_stats: 70 # no provenance info
+        lbarrier_stats: false # no provenance info
+        lbarrier_stats2: false # no provenance info
+        nproc: 24 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1111,col:52
+        nspecresmin: 160 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:596,col:42
+        noutput: 1 # no provenance info
+        mp_type: 2 # no provenance info
+        mbx_size: 3200000 # no provenance info
+      namdyna:
+        lgradsp: false  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:598,col:38
+        lrfric: true # no provenance info
+      namdyncore:
+        laqua: false  # no provenance info
+      namdyn:
+        lmascor: true  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:997,col:54
+        lmasdry: false # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:998,col:54
+        nitmp: 5 # no provenance info
+      namcldp:
+        sclct_switch: 2  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1051,col:59
+      namct0:
+        lnhdyn: false  # no provenance info
+        ctype: fc # no provenance info
+        cfclass: rd # no provenance info
+        larpegef: false # no provenance info
+        lfdbop: false # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:602,col:37
+        lsmssig: false # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:603,col:38
+        lsprt: true # no provenance info
+        ltwotl: true # no provenance info
+        lslphy: true # no provenance info
+        n3dini: 0 # no provenance info
+        nfrdhp: 12 # no provenance info
+        nfrdhfd: 1 # no provenance info
+        nfrsdi: 1 # no provenance info
+        nfrhis: 6 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:605,col:37
+        nfrpos: 6 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:604,col:37
+        nfrmasscon: 1 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1000,col:57
+        nfpos: 2 # no provenance info
+        nposts: 0 # no provenance info
+        nhists: 0 # no provenance info
+        nmasscons: 0 # no provenance info
+        nfrco: 0 # no provenance info
+        nfrdhfz: 48 # no provenance info
+        ndhfzts: 0 # no provenance info
+        ndhfdts: 0 # no provenance info
+        nundefld: 1 # no provenance info
+        lxios: true # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:273,col:56
+      namddh:
+        bdeddh:
+        - - 4.0  # no provenance info
+          - 1.0 # no provenance info
+          - 0.0 # no provenance info
+          - 50.0 # no provenance info
+          - 0.0 # no provenance info
+          - 49.0 # no provenance info
+        ndhkd: 120  # no provenance info
+        lhdzon: false # no provenance info
+        lhdefz: false # no provenance info
+        lhddop: false # no provenance info
+        lhdefd: false # no provenance info
+        lhdglb: true # no provenance info
+        lhdprg: true # no provenance info
+        lhdhks: true # no provenance info
+      namgfl:
+        nera40: 14  # no provenance info
+        ys_nl:
+          lmassfix: true  # no provenance info
+        yr_nl:
+          lmassfix: true  # no provenance info
+        yi_nl:
+          lmassfix: true  # no provenance info
+        yl_nl:
+          lmassfix: true  # no provenance info
+        yq_nl:
+          lmassfix: true  # no provenance info
+        ltrcmfmg: true  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1003,col:55
+        yo3_nl:
+          lgp: true  # no provenance info
+        ys_nl%lmassfix: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1004,col:61
+        yr_nl%lmassfix: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1005,col:61
+        yi_nl%lmassfix: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1006,col:61
+        yl_nl%lmassfix: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1007,col:61
+        yq_nl%lmassfix: true # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1008,col:61
+      namfpc:
+        cfpfmt: MODEL  # no provenance info
+        nfp3dfs: 0 # no provenance info
+        nfp3dfp: 8 # no provenance info
+        nfp3dft: 0 # no provenance info
+        nfp3dfv: 0 # no provenance info
+        nfp2df: 3 # no provenance info
+        nfpphy: 52 # no provenance info
+        mfp3dfs:
+        -   # no provenance info
+        mfp3dfp:
+        - 129  # no provenance info
+        - 130 # no provenance info
+        - 131 # no provenance info
+        - 132 # no provenance info
+        - 133 # no provenance info
+        - 135 # no provenance info
+        - 138 # no provenance info
+        - 157 # no provenance info
+        mfp3dft:
+        -   # no provenance info
+        mfp3dfv: # no provenance info
+        mfp2df:
+        - 129  # no provenance info
+        - 134 # no provenance info
+        - 152 # no provenance info
+        mfpphy:
+        - 31  # no provenance info
+        - 32 # no provenance info
+        - 33 # no provenance info
+        - 34 # no provenance info
+        - 35 # no provenance info
+        - 39 # no provenance info
+        - 40 # no provenance info
+        - 41 # no provenance info
+        - 42 # no provenance info
+        - 78 # no provenance info
+        - 79 # no provenance info
+        - 136 # no provenance info
+        - 137 # no provenance info
+        - 139 # no provenance info
+        - 170 # no provenance info
+        - 183 # no provenance info
+        - 236 # no provenance info
+        - 141 # no provenance info
+        - 142 # no provenance info
+        - 143 # no provenance info
+        - 144 # no provenance info
+        - 146 # no provenance info
+        - 147 # no provenance info
+        - 151 # no provenance info
+        - 164 # no provenance info
+        - 165 # no provenance info
+        - 166 # no provenance info
+        - 167 # no provenance info
+        - 168 # no provenance info
+        - 169 # no provenance info
+        - 175 # no provenance info
+        - 176 # no provenance info
+        - 177 # no provenance info
+        - 178 # no provenance info
+        - 179 # no provenance info
+        - 180 # no provenance info
+        - 181 # no provenance info
+        - 182 # no provenance info
+        - 186 # no provenance info
+        - 187 # no provenance info
+        - 188 # no provenance info
+        - 201 # no provenance info
+        - 202 # no provenance info
+        - 205 # no provenance info
+        - 208 # no provenance info
+        - 209 # no provenance info
+        - 210 # no provenance info
+        - 211 # no provenance info
+        - 212 # no provenance info
+        - 235 # no provenance info
+        - 238 # no provenance info
+        - 243 # no provenance info
+        nrfp3s:
+        - 1  # no provenance info
+        - 2 # no provenance info
+        - 3 # no provenance info
+        - 4 # no provenance info
+        - 5 # no provenance info
+        - 6 # no provenance info
+        - 7 # no provenance info
+        - 8 # no provenance info
+        - 9 # no provenance info
+        - 10 # no provenance info
+        - 11 # no provenance info
+        - 12 # no provenance info
+        - 13 # no provenance info
+        - 14 # no provenance info
+        - 15 # no provenance info
+        - 16 # no provenance info
+        - 17 # no provenance info
+        - 18 # no provenance info
+        - 19 # no provenance info
+        - 20 # no provenance info
+        - 21 # no provenance info
+        - 22 # no provenance info
+        - 23 # no provenance info
+        - 24 # no provenance info
+        - 25 # no provenance info
+        - 26 # no provenance info
+        - 27 # no provenance info
+        - 28 # no provenance info
+        - 29 # no provenance info
+        - 30 # no provenance info
+        - 31 # no provenance info
+        - 32 # no provenance info
+        - 33 # no provenance info
+        - 34 # no provenance info
+        - 35 # no provenance info
+        - 36 # no provenance info
+        - 37 # no provenance info
+        - 38 # no provenance info
+        - 39 # no provenance info
+        - 40 # no provenance info
+        - 41 # no provenance info
+        - 42 # no provenance info
+        - 43 # no provenance info
+        - 44 # no provenance info
+        - 45 # no provenance info
+        - 46 # no provenance info
+        - 47 # no provenance info
+        - 48 # no provenance info
+        - 49 # no provenance info
+        - 50 # no provenance info
+        - 51 # no provenance info
+        - 52 # no provenance info
+        - 53 # no provenance info
+        - 54 # no provenance info
+        - 55 # no provenance info
+        - 56 # no provenance info
+        - 57 # no provenance info
+        - 58 # no provenance info
+        - 59 # no provenance info
+        - 60 # no provenance info
+        rfp3p:
+        - 100000  # no provenance info
+        - 92500 # no provenance info
+        - 85000 # no provenance info
+        - 70000 # no provenance info
+        - 60000 # no provenance info
+        - 50000 # no provenance info
+        - 40000 # no provenance info
+        - 30000 # no provenance info
+        - 25000 # no provenance info
+        - 20000 # no provenance info
+        - 15000 # no provenance info
+        - 10000 # no provenance info
+        - 7000 # no provenance info
+        - 5000 # no provenance info
+        - 3000 # no provenance info
+        - 2000 # no provenance info
+        - 1000 # no provenance info
+        - 500 # no provenance info
+        - 100 # no provenance info
+        rfp3th:
+        -   # no provenance info
+        nfpcli: 0 # no provenance info
+        lfpq: false # no provenance info
+        ltracefp: false # no provenance info
+        rfpcorr: 60000.0 # no provenance info
+      namppc:
+        lrsacc: true  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1117,col:53
+      namfpd:
+        nlat: 320  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:593,col:35
+        nlon: 640 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:594,col:35
+      namdim:
+        nproma: -16  # no provenance info
+      namrlx: {}
+      namvar:
+        lmoderr: false  # no provenance info
+        ljcdfi: false # no provenance info
+        lusejcdfi: false # no provenance info
+      namvv0:
+        llforce_read: false  # no provenance info
+      namnmi:
+        lassi: false  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:600,col:36
+      naeaer: {}
+      nalbar: {}
+      nalori: {}
+      nam_distributed_vectors: {}
+      nam926: {}
+      namafn: {}
+      namana: {}
+      namarphy: {}
+      namca: {}
+      namcape: {}
+      namcfu: {}
+      namchk: {}
+      namchet: {}
+      namcltc: {}
+      namcom: {}
+      namcos: {}
+      namctan: {}
+      namcumf: {}
+      namcumfs: {}
+      namct1: {}
+      namcva: {}
+      namdfhd: {}
+      namdfi: {}
+      namdif: {}
+      namdimo: {}
+      namdmsp: {}
+      namdphy: {}
+      namemis_conf: {}
+      namenkf: {}
+      namfa: {}
+      namfft: {}
+      namfpdy2: {}
+      namfpdyh: {}
+      namfpdyp: {}
+      namfpdys: {}
+      namfpdyt: {}
+      namfpdyv: {}
+      namfpezo: {}
+      namfpf: {}
+      namfpios: {}
+      namfpphy: {}
+      namfpsc2: {}
+      namfpsc2_dep: {}
+      namfy2: {}
+      namgem: {}
+      namgms: {}
+      namgoes: {}
+      namgom: {}
+      namgrib: {}
+      namgwd: {}
+      namgwwms: {}
+      namhlopt: {}
+      namini: {}
+      namiomi: {}
+      namjbcodes: {}
+      namjfh: {}
+      namjg: {}
+      namjo: {}
+      namkap: {}
+      namlcz: {}
+      namleg: {}
+      namlfi: {}
+      nammcuf: {}
+      nammeteosat: {}
+      nammts: {}
+      nammtsat: {}
+      nammtt: {}
+      nammul: {}
+      namnasa: {}
+      namnn: {}
+      namnprof: {}
+      namnud: {}
+      namobs: {}
+      namonedvar: {}
+      namoph: {}
+      namoptcmem: {}
+      namparar: {}
+      namphy: {}
+      namphy0: {}
+      namphy1: {}
+      namphy2: {}
+      namphy3: {}
+      namphyds: {}
+      nampong: {}
+      namrad15: {}
+      namradcmem: {}
+      namrcoef: {}
+      namrinc: {}
+      namrip: {}
+      namsats: {}
+      namscc: {}
+      namscen: {}
+      namscm: {}
+      namsens: {}
+      namsimphl: {}
+      namskf: {}
+      namspsdt: {}
+      namspp: {}
+      namssmi: {}
+      namsta: {}
+      namstoph: {}
+      namtcwv: {}
+      namtestvar: {}
+      namtoph: {}
+      namtovs: {}
+      namtrajp: {}
+      namtrm: {}
+      namvarbc: {}
+      namvarbc_airep: {}
+      namvarbc_allsky: {}
+      namvarbc_gbrad: {}
+      namvarbc_rad: {}
+      namvarbc_sfcobs: {}
+      namvarbc_tcwv: {}
+      namvarbc_to3: {}
+      namvareps: {}
+      namvdoz: {}
+      namvfp: {}
+      namvrtl: {}
+      namvv1: {}
+      namvv2: {}
+      namvwrk: {}
+      namwaveletjb: {}
+      namxfu: {}
+      namzdi: {}
+      naphlc: {}
+      nav1is: {}
+      naephli: {}
+      namppvi: {}
+      namspng: {}
+      namthlim: {}
+      namoops: {}
+      namintflex: {}
+      namiau: {}
+      namdim_traj: {}
+      namvdf: {}
+      namgwdiag: {}
+      namtrans0: {}
+      nammethox: {}
+      nam_atlas_ifs: {}
+      naetldiag: {}
+      namio_serv:
+        nproc_io: 2  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:275,col:59
+        nprocess_level: 5 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:276,col:65
+        nio_serv_method: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:277,col:66
+        nmsg_level_client: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:278,col:68
+        nmsg_level_server: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:279,col:68
+      namorb:
+        lcorbmd: false  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1119,col:55
+        orbmode: variable_year # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1120,col:54
+        orbiy: 2000 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1121,col:52
+    wam_namelist:
+      naline:
+        clheader: ' WAVE MODEL '  # no provenance info
+        cbpltdt: '20000101000000' # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:936,col:54
+        cepltdt: '00000000000000' # no provenance info
+        cdatef: '20000101000000' # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:938,col:53
+        idelpro: 900 # no provenance info
+        idelt: 900 # no provenance info
+        idelwo: 900 # no provenance info
+        idelwi: 900 # no provenance info
+        idelalt: 0 # no provenance info
+        cdatecura: '20000101000000' # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:937,col:56
+        idelcur: 0 # no provenance info
+        clotsu:
+        - H  # no provenance info
+        - H # no provenance info
+        - H # no provenance info
+        - H # no provenance info
+        - H # no provenance info
+        - H # no provenance info
+        - H # no provenance info
+        idelint: 6 # no provenance info
+        idelins: 6 # no provenance info
+        idelspt: 6 # no provenance info
+        idelres: 240 # no provenance info
+        cdater: '00000000000000' # no provenance info
+        cdates: '00000000000000' # no provenance info
+        lsecondorder: true # no provenance info
+        fflag:
+        - false  # no provenance info
+        pflag:
+        - false  # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        lfdbioout: true # no provenance info
+        lfdb: true # no provenance info
+        nwrtoutwam: 12 # no provenance info
+        ishallo: 0 # no provenance info
+        alphapmax: 0.03 # no provenance info
+        isnonlin: 0 # no provenance info
+        idamping: 1 # no provenance info
+        lbiwbk: true # no provenance info
+        ipropags: 2 # no provenance info
+        lsubgrid: true # no provenance info
+        irefra: 0 # no provenance info
+        licerun: true # no provenance info
+        lmaskice: true # no provenance info
+        liceth: false # no provenance info
+        llunstr: false # no provenance info
+        itest: 0 # no provenance info
+        itestb: 1 # no provenance info
+        irest: 0 # no provenance info
+        iassi: 0 # no provenance info
+        yclass: rd # no provenance info
+        nlocgrb: 1 # no provenance info
+        istream: 1045 # no provenance info
+        yexpver: h6mv # no provenance info
+        nensfnb: 0 # no provenance info
+        ntotens: 0 # no provenance info
+        nconsensus: 0 # no provenance info
+        nncep: 0 # no provenance info
+        nmfr: 0 # no provenance info
+        ndwd: 0 # no provenance info
+        nukm: 0 # no provenance info
+        lmesspass: true # no provenance info
+        lwcou: true # no provenance info
+        lwnemocou: false # no provenance info
+        lwnemocoudebug: false # no provenance info
+        lrstinfdat: false # no provenance info
+        lsmssig_wam: true # no provenance info
+        cpath: ./ # no provenance info
+        cfdbsf: ./ # no provenance info
+        cfdb2dsp: ./ # no provenance info
+        lgribin: true # no provenance info
+        lgribout: true # no provenance info
+        lnocdin: false # no provenance info
+        ibufrsat:
+        - 1  # no provenance info
+        - 2 # no provenance info
+        - 60 # no provenance info
+        - 260 # no provenance info
+        - 261 # no provenance info
+        - 47 # no provenance info
+        - 441 # no provenance info
+        csatname:
+        - ERS-1  # no provenance info
+        - ERS-2 # no provenance info
+        - ENVISAT # no provenance info
+        - JASON-1 # no provenance info
+        - JASON-2 # no provenance info
+        - CRYOSAT-2 # no provenance info
+        - ALTIKA # no provenance info
+        laltpas:
+        - false  # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        - false # no provenance info
+        laltcor:
+        - true  # no provenance info
+        - true # no provenance info
+        -  # no provenance info
+        - false # no provenance info
+        xkappa2:
+        - 0.084  # no provenance info
+        - 0.09 # no provenance info
+        -  # no provenance info
+        - 0.09 # no provenance info
+        laltgrdout:
+        - true  # no provenance info
+        - true # no provenance info
+        - true # no provenance info
+        - true # no provenance info
+        - true # no provenance info
+        - true # no provenance info
+        - true # no provenance info
+        altsdthrsh:
+        - 1.0  # no provenance info
+        - 1.0 # no provenance info
+        hsaltcut:
+        - 0.1  # no provenance info
+        - 0.1 # no provenance info
+        - 0.1 # no provenance info
+        - 0.1 # no provenance info
+        - 0.1 # no provenance info
+        - 0.1 # no provenance info
+        - 0.1 # no provenance info
+        altbgthrsh:
+        - 2.0  # no provenance info
+        l4vtype: false # no provenance info
+        lwamanout: true # no provenance info
+        lfrstfld: false # no provenance info
+        laltas: false # no provenance info
+        lsaras: false # no provenance info
+        lsarinv: false # no provenance info
+        irefdate: 0 # no provenance info
+        nsysnb: -1 # no provenance info
+        lgust: true # no provenance info
+        laden: true # no provenance info
+        llwswave: false # no provenance info
+        llwdwave: false # no provenance info
+        llsource: true # no provenance info
+        lnsestart: false # no provenance info
+        lrelwind: true # no provenance info
+        nmetnb: -1 # no provenance info
+        ll1d: false # no provenance info
+        nproma_wam: 24 # no provenance info
+        lwcounorms: false # no provenance info
+        swampwind: 18.45 # no provenance info
+        swampwind2: 0.0 # no provenance info
+        dtnewwind: 0.0 # no provenance info
+        lturn90: false # no provenance info
+        swampcifr: 0.0 # no provenance info
+        lgrhdifs: true # no provenance info
+        lnewlvtp: false # no provenance info
+        lodbralt: false # no provenance info
+        gflag:
+        - false  # no provenance info
   sclct_switch: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:307,col:23
   nlon: 640 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:565,col:11
   nspecresmin: 160 # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:566,col:18
@@ -1167,13 +2126,13 @@ oifs:
       type: shell # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1527,col:27
   prepcompute_recipe:
   - compile_model  # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1562,col:10
-  - _show_simulation_info # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1563,col:10
-  - create_new_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1564,col:10
-  - create_empty_folders # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1565,col:10
-  - prepare_coupler_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1566,col:10
-  - assemble # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1567,col:10
-  - log_used_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1568,col:10
-  - _write_finalized_config # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1569,col:10
+  - snapshot_model_dir # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1563,col:10
+  - _show_simulation_info # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1564,col:10
+  - create_new_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1565,col:10
+  - create_empty_folders # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1566,col:10
+  - prepare_coupler_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1567,col:10
+  - assemble # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1568,col:10
+  - log_used_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1569,col:10
   - wait_for_iterative_coupling # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1570,col:10
   - copy_files_to_thisrun # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1571,col:10
   - write_env # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1572,col:10
@@ -1183,6 +2142,9 @@ oifs:
   - copy_files_to_work # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1576,col:10
   - report_missing_files # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1577,col:10
   - compute_and_log_file_checksums # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1578,col:10
+  - add_vcs_info # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1579,col:10
+  - check_vcs_info_against_last_run # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1580,col:10
+  - _write_finalized_config # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1581,col:10
   - database_entry # <CONFIGS_PATH>/components/oifs/oifs.yaml,line:1582,col:10
   - oasis_rmp_rst_to_input # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:166,col:34
   models:
@@ -1431,12 +2393,12 @@ rnfmap:
   git-repository: https://gitlab.dkrz.de/ec-earth/runoff-mapper.git # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:79,col:21
   contact: jan.streffing(at)awi.de, miguel.andres-martinez(at)awi.de # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:80,col:14
   install_bins: bin/rnfma # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:81,col:19
-  model_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:85,col:16
+  model_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/rnfmap # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:574,col:20
   bin_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/bin # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:86,col:14
-  pool_dir: /p/project/chhb19/streffing1/input/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:573,col:19
+  pool_dir: /p/project/chhb19/streffing1/input/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:575,col:19
   input_dir: /p/project/chhb19/streffing1/input//runoff-mapper # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:88,col:16
   namelist_dir: <NAMELIST_PATH>/rnfmap/ # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:89,col:19
-  runoff_maps_name: _CORE2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:574,col:27
+  runoff_maps_name: _CORE2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:576,col:27
   parent_expid: awicm3-frontiers-xios-TCO159L91-CORE2_initial # no provenance info
   parent_dir: /p/project/chhb19/streffing1/input//RUNOFF_MAPPER/restart/awicm3-frontiers-xios-TCO159L91-CORE2_initial # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:93,col:17
   resolution: 512x256 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:95,col:17
@@ -1445,10 +2407,13 @@ rnfmap:
   restart_rate: 1 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:100,col:19
   restart_unit: months # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:101,col:19
   namelists:
-  - namelist.runoffmapper  # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:104,col:15
+    namelist.runoffmapper:
+      namrnfmap:
+        runlengthsec: 86400  # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:191,col:43
+        timestepsec: 7200 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:192,col:42
   nproca: 1 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:112,col:13
   nprocb: 1 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:113,col:13
-  runoff_method: awicm3-default # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:595,col:24
+  runoff_method: awicm3-default # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:597,col:24
   with_agrif: false # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:116,col:17
   runtime_seconds: 86400 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:118,col:22
   lresume: false # no provenance info
@@ -1474,22 +2439,22 @@ rnfmap:
         TimeStepSec: 7200 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:192,col:42
   grids:
     rnfa:
-      name: RnfA  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:603,col:31
-      nx: 512 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:604,col:29
-      ny: 256 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:605,col:29
-      oasis_grid_type: LR # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:606,col:42
-      oyac_grid_type: LL # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:607,col:41
-      oyac_io_per_node: 4 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:608,col:43
+      name: RnfA  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:605,col:31
+      nx: 512 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:606,col:29
+      ny: 256 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:607,col:29
+      oasis_grid_type: LR # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:608,col:42
+      oyac_grid_type: LL # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:609,col:41
+      oyac_io_per_node: 4 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:610,col:43
     rnfo:
-      name: RnfO  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:610,col:31
-      nx: 512 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:611,col:29
-      ny: 256 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:612,col:29
-      oasis_grid_type: LR # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:613,col:42
-      oyac_grid_type: LL # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:614,col:41
-      oyac_io_per_node: 4 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:615,col:43
-  nproc: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:591,col:16
-  omp_num_threads: 48 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:592,col:26
-  time_step: 7200 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:593,col:20
+      name: RnfO  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:612,col:31
+      nx: 512 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:613,col:29
+      ny: 256 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:614,col:29
+      oasis_grid_type: LR # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:615,col:42
+      oyac_grid_type: LL # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:616,col:41
+      oyac_io_per_node: 4 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:617,col:43
+  nproc: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:593,col:16
+  omp_num_threads: 48 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:594,col:26
+  time_step: 7200 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:595,col:20
   branch: esm-tools-focioifs # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:51,col:17
   nx: 512 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:108,col:25
   ny: 256 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:109,col:25
@@ -1640,93 +2605,94 @@ computer:
   OpenMP_flag: '' # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:643,col:16
   OpenMP_CCDEFS: '' # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:644,col:18
   name: juwels # <CONFIGS_PATH>/machines/juwels.yaml,line:5,col:11
-  account: esmtst # <CONFIGS_PATH>/machines/juwels.yaml,line:6,col:14
+  hosted_by: https://esgvoc.ipsl.fr/resource/universe/organisation/fzj # <CONFIGS_PATH>/machines/juwels.yaml,line:9,col:16
+  account: esmtst # <CONFIGS_PATH>/machines/juwels.yaml,line:10,col:14
   jobtype: prepcompute # no provenance info
-  accounting: true # <CONFIGS_PATH>/machines/juwels.yaml,line:8,col:17
-  compiler_mpi: intel2025_psmpi # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1013,col:39
-  iolibraries: system_libs # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1012,col:38
-  batch_system: slurm # <CONFIGS_PATH>/machines/juwels.yaml,line:15,col:19
-  logical_cpus_per_core: 2 # <CONFIGS_PATH>/machines/juwels.yaml,line:16,col:28
-  threads_per_core: 1 # <CONFIGS_PATH>/machines/juwels.yaml,line:17,col:23
-  launcher_flags: -l # <CONFIGS_PATH>/machines/juwels.yaml,line:18,col:21
-  hetjob_flag: packjob # <CONFIGS_PATH>/machines/juwels.yaml,line:19,col:18
-  hyperthreading_flag: '' # <CONFIGS_PATH>/machines/juwels.yaml,line:22,col:26
-  use_hyperthreading: false # <CONFIGS_PATH>/machines/juwels.yaml,line:24,col:25
-  taskset: false # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1011,col:34
-  sh_interpreter: /usr/bin/bash # <CONFIGS_PATH>/machines/juwels.yaml,line:54,col:21
-  pool_dir: /pool/data/not/available/on/juwels # <CONFIGS_PATH>/machines/juwels.yaml,line:58,col:16
+  accounting: true # <CONFIGS_PATH>/machines/juwels.yaml,line:12,col:17
+  compiler_mpi: intel2025_psmpi # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1015,col:39
+  iolibraries: system_libs # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1014,col:38
+  batch_system: slurm # <CONFIGS_PATH>/machines/juwels.yaml,line:19,col:19
+  logical_cpus_per_core: 2 # <CONFIGS_PATH>/machines/juwels.yaml,line:20,col:28
+  threads_per_core: 1 # <CONFIGS_PATH>/machines/juwels.yaml,line:21,col:23
+  launcher_flags: -l # <CONFIGS_PATH>/machines/juwels.yaml,line:22,col:21
+  hetjob_flag: packjob # <CONFIGS_PATH>/machines/juwels.yaml,line:23,col:18
+  hyperthreading_flag: '' # <CONFIGS_PATH>/machines/juwels.yaml,line:26,col:26
+  use_hyperthreading: false # <CONFIGS_PATH>/machines/juwels.yaml,line:28,col:25
+  taskset: false # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1013,col:34
+  sh_interpreter: /usr/bin/bash # <CONFIGS_PATH>/machines/juwels.yaml,line:58,col:21
+  pool_dir: /pool/data/not/available/on/juwels # <CONFIGS_PATH>/machines/juwels.yaml,line:62,col:16
   pool_directories:
-    pool: /pool/data/not/available/on/juwels  # <CONFIGS_PATH>/machines/juwels.yaml,line:60,col:19
-    focipool: /p/project/hirace/foci_input2 # <CONFIGS_PATH>/machines/juwels.yaml,line:61,col:23
-  partition: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:63,col:16
+    pool: /pool/data/not/available/on/juwels  # <CONFIGS_PATH>/machines/juwels.yaml,line:64,col:19
+    focipool: /p/project/hirace/foci_input2 # <CONFIGS_PATH>/machines/juwels.yaml,line:65,col:23
+  partition: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:67,col:16
   partitions:
     compute:
-      name: batch  # <CONFIGS_PATH>/machines/juwels.yaml,line:75,col:27
-      cores_per_node: 48 # <CONFIGS_PATH>/machines/juwels.yaml,line:76,col:37
+      name: batch  # <CONFIGS_PATH>/machines/juwels.yaml,line:79,col:27
+      cores_per_node: 48 # <CONFIGS_PATH>/machines/juwels.yaml,line:80,col:37
     pp:
-      name: batch  # <CONFIGS_PATH>/machines/juwels.yaml,line:78,col:27
-      cores_per_node: 48 # <CONFIGS_PATH>/machines/juwels.yaml,line:79,col:37
+      name: batch  # <CONFIGS_PATH>/machines/juwels.yaml,line:82,col:27
+      cores_per_node: 48 # <CONFIGS_PATH>/machines/juwels.yaml,line:83,col:37
   module_actions:
-  - use $OTHERSTAGES  # <CONFIGS_PATH>/machines/juwels.yaml,line:84,col:15
-  - purge # <CONFIGS_PATH>/machines/juwels.yaml,line:95,col:15
-  - load Stages/2025 # <CONFIGS_PATH>/machines/juwels.yaml,line:96,col:15
-  - load Intel/2024.2.0 # <CONFIGS_PATH>/machines/juwels.yaml,line:97,col:15
-  - load ParaStationMPI/5.10.0-1 # <CONFIGS_PATH>/machines/juwels.yaml,line:98,col:15
-  - load CMake/3.29.3 # <CONFIGS_PATH>/machines/juwels.yaml,line:99,col:15
-  - load Python/3.12.3 # <CONFIGS_PATH>/machines/juwels.yaml,line:100,col:15
-  - load imkl/2024.2.0 # <CONFIGS_PATH>/machines/juwels.yaml,line:101,col:15
-  - load Perl/5.38.2 # <CONFIGS_PATH>/machines/juwels.yaml,line:102,col:15
-  - load Perl-bundle-CPAN/5.38.2 # <CONFIGS_PATH>/machines/juwels.yaml,line:103,col:15
-  - load git/2.45.1 # <CONFIGS_PATH>/machines/juwels.yaml,line:104,col:15
-  - load libaec FFTW cURL netCDF netCDF-Fortran ecCodes CDO NCO # <CONFIGS_PATH>/machines/juwels.yaml,line:161,col:16
-  - list # <CONFIGS_PATH>/machines/juwels.yaml,line:162,col:16
+  - use $OTHERSTAGES  # <CONFIGS_PATH>/machines/juwels.yaml,line:88,col:15
+  - purge # <CONFIGS_PATH>/machines/juwels.yaml,line:99,col:15
+  - load Stages/2025 # <CONFIGS_PATH>/machines/juwels.yaml,line:100,col:15
+  - load Intel/2024.2.0 # <CONFIGS_PATH>/machines/juwels.yaml,line:101,col:15
+  - load ParaStationMPI/5.10.0-1 # <CONFIGS_PATH>/machines/juwels.yaml,line:102,col:15
+  - load CMake/3.29.3 # <CONFIGS_PATH>/machines/juwels.yaml,line:103,col:15
+  - load Python/3.12.3 # <CONFIGS_PATH>/machines/juwels.yaml,line:104,col:15
+  - load imkl/2024.2.0 # <CONFIGS_PATH>/machines/juwels.yaml,line:105,col:15
+  - load Perl/5.38.2 # <CONFIGS_PATH>/machines/juwels.yaml,line:106,col:15
+  - load Perl-bundle-CPAN/5.38.2 # <CONFIGS_PATH>/machines/juwels.yaml,line:107,col:15
+  - load git/2.45.1 # <CONFIGS_PATH>/machines/juwels.yaml,line:108,col:15
+  - load libaec FFTW cURL netCDF netCDF-Fortran ecCodes CDO NCO # <CONFIGS_PATH>/machines/juwels.yaml,line:165,col:16
+  - list # <CONFIGS_PATH>/machines/juwels.yaml,line:166,col:16
   export_vars:
-    LC_ALL: en_US.UTF-8  # <CONFIGS_PATH>/machines/juwels.yaml,line:87,col:21
-    TMPDIR: /tmp # <CONFIGS_PATH>/machines/juwels.yaml,line:88,col:21
+    LC_ALL: en_US.UTF-8  # <CONFIGS_PATH>/machines/juwels.yaml,line:91,col:21
+    TMPDIR: /tmp # <CONFIGS_PATH>/machines/juwels.yaml,line:92,col:21
     LD_LIBRARY_PATH[(100)]: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/work//lib/oasis/:$LD_LIBRARY_PATH # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:33,col:41
-    FESOM_USE_CPLNG: '"active"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1030,col:38
-    ECE_CPL_NEMO_LIM: '"false"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1031,col:39
-    ECE_CPL_FESOM_FESIM: '"true"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1032,col:42
-    ECE_AWI_CPL_FESOM: '"true"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1033,col:40
+    FESOM_USE_CPLNG: '"active"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1032,col:38
+    ECE_CPL_NEMO_LIM: '"false"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1033,col:39
+    ECE_CPL_FESOM_FESIM: '"true"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1034,col:42
+    ECE_AWI_CPL_FESOM: '"true"' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:1035,col:40
     OIFS_FFIXED: '""' # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:48,col:26
     GRIB_SAMPLES_PATH: '"$ECCODESROOT/share/eccodes/ifs_samples/grib1_mlgrib2/"' # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:49,col:32
     DR_HOOK_IGNORE_SIGNALS: -1 # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:50,col:37
     OMP_SCHEDULE: STATIC # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:51,col:27
     OMP_STACKSIZE: 128M # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:52,col:28
     MAIN_LDFLAGS: -openmp # <CONFIGS_PATH>/components/oifs/oifs43.env.yaml,line:53,col:27
-    FC: mpifort # <CONFIGS_PATH>/machines/juwels.yaml,line:106,col:17
-    F77: mpifort # <CONFIGS_PATH>/machines/juwels.yaml,line:107,col:18
-    MPIFC: mpifort # <CONFIGS_PATH>/machines/juwels.yaml,line:108,col:20
-    FCFLAGS: -free # <CONFIGS_PATH>/machines/juwels.yaml,line:109,col:22
-    CC: mpicc # <CONFIGS_PATH>/machines/juwels.yaml,line:110,col:17
-    CXX: mpic++ # <CONFIGS_PATH>/machines/juwels.yaml,line:111,col:18
-    MPIROOT: "\"$($FC -show | perl -lne 'm{ -I(.*?)/include } and print $1')\"" # <CONFIGS_PATH>/machines/juwels.yaml,line:112,col:22
-    MPI_LIB: "\"$($FC -show |sed -e 's/^[^ ]*//' -e 's/-[I][^ ]*//g')\"" # <CONFIGS_PATH>/machines/juwels.yaml,line:113,col:22
-    AEC_ROOT: $EBROOTLIBAEC # <CONFIGS_PATH>/machines/juwels.yaml,line:164,col:27
-    SZIPROOT: $EBROOTLIBAEC # <CONFIGS_PATH>/machines/juwels.yaml,line:165,col:27
-    HDF5ROOT: $EBROOTHDF5 # <CONFIGS_PATH>/machines/juwels.yaml,line:166,col:27
-    HDF5_ROOT: $EBROOTHDF5 # <CONFIGS_PATH>/machines/juwels.yaml,line:167,col:28
-    NETCDFROOT: $EBROOTNETCDF # <CONFIGS_PATH>/machines/juwels.yaml,line:168,col:29
-    NETCDFFROOT: $EBROOTNETCDFMINFORTRAN # <CONFIGS_PATH>/machines/juwels.yaml,line:169,col:30
-    ECCODESROOT: $EBROOTECCODES # <CONFIGS_PATH>/machines/juwels.yaml,line:170,col:30
-    HDF5_C_INCLUDE_DIRECTORIES: $HDF5_ROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:172,col:45
-    NETCDF_Fortran_INCLUDE_DIRECTORIES: $NETCDFFROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:173,col:53
-    NETCDF_C_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:174,col:47
-    NETCDF_CXX_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:175,col:49
-    OASIS3MCT_FC_LIB: '"-L$NETCDFFROOT/lib -lnetcdff"' # <CONFIGS_PATH>/machines/juwels.yaml,line:176,col:35
-    PERL5LIB: /p/project/chhb19/HPC_libraries/perl5/lib/perl5 # <CONFIGS_PATH>/machines/juwels.yaml,line:177,col:27
-    PERL5_PATH: $PERL5LIB # <CONFIGS_PATH>/machines/juwels.yaml,line:178,col:29
-    PERL5OPT: -Mwarnings=FATAL,uninitialized # <CONFIGS_PATH>/machines/juwels.yaml,line:179,col:27
-    MKL_CBWR: AUTO,STRICT # <CONFIGS_PATH>/machines/juwels.yaml,line:180,col:27
-    LD_RUN_PATH: $LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/juwels.yaml,line:181,col:30
+    FC: mpifort # <CONFIGS_PATH>/machines/juwels.yaml,line:110,col:17
+    F77: mpifort # <CONFIGS_PATH>/machines/juwels.yaml,line:111,col:18
+    MPIFC: mpifort # <CONFIGS_PATH>/machines/juwels.yaml,line:112,col:20
+    FCFLAGS: -free # <CONFIGS_PATH>/machines/juwels.yaml,line:113,col:22
+    CC: mpicc # <CONFIGS_PATH>/machines/juwels.yaml,line:114,col:17
+    CXX: mpic++ # <CONFIGS_PATH>/machines/juwels.yaml,line:115,col:18
+    MPIROOT: "\"$($FC -show | perl -lne 'm{ -I(.*?)/include } and print $1')\"" # <CONFIGS_PATH>/machines/juwels.yaml,line:116,col:22
+    MPI_LIB: "\"$($FC -show |sed -e 's/^[^ ]*//' -e 's/-[I][^ ]*//g')\"" # <CONFIGS_PATH>/machines/juwels.yaml,line:117,col:22
+    AEC_ROOT: $EBROOTLIBAEC # <CONFIGS_PATH>/machines/juwels.yaml,line:168,col:27
+    SZIPROOT: $EBROOTLIBAEC # <CONFIGS_PATH>/machines/juwels.yaml,line:169,col:27
+    HDF5ROOT: $EBROOTHDF5 # <CONFIGS_PATH>/machines/juwels.yaml,line:170,col:27
+    HDF5_ROOT: $EBROOTHDF5 # <CONFIGS_PATH>/machines/juwels.yaml,line:171,col:28
+    NETCDFROOT: $EBROOTNETCDF # <CONFIGS_PATH>/machines/juwels.yaml,line:172,col:29
+    NETCDFFROOT: $EBROOTNETCDFMINFORTRAN # <CONFIGS_PATH>/machines/juwels.yaml,line:173,col:30
+    ECCODESROOT: $EBROOTECCODES # <CONFIGS_PATH>/machines/juwels.yaml,line:174,col:30
+    HDF5_C_INCLUDE_DIRECTORIES: $HDF5_ROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:176,col:45
+    NETCDF_Fortran_INCLUDE_DIRECTORIES: $NETCDFFROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:177,col:53
+    NETCDF_C_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:178,col:47
+    NETCDF_CXX_INCLUDE_DIRECTORIES: $NETCDFROOT/include # <CONFIGS_PATH>/machines/juwels.yaml,line:179,col:49
+    OASIS3MCT_FC_LIB: '"-L$NETCDFFROOT/lib -lnetcdff"' # <CONFIGS_PATH>/machines/juwels.yaml,line:180,col:35
+    PERL5LIB: /p/project/chhb19/HPC_libraries/perl5/lib/perl5 # <CONFIGS_PATH>/machines/juwels.yaml,line:181,col:27
+    PERL5_PATH: $PERL5LIB # <CONFIGS_PATH>/machines/juwels.yaml,line:182,col:29
+    PERL5OPT: -Mwarnings=FATAL,uninitialized # <CONFIGS_PATH>/machines/juwels.yaml,line:183,col:27
+    MKL_CBWR: AUTO,STRICT # <CONFIGS_PATH>/machines/juwels.yaml,line:184,col:27
+    LD_RUN_PATH: $LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/juwels.yaml,line:185,col:30
     ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/awicm3/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios # no provenance info
-  fc: $FC # <CONFIGS_PATH>/machines/juwels.yaml,line:233,col:9
-  cc: $CC # <CONFIGS_PATH>/machines/juwels.yaml,line:234,col:9
-  mpifc: $MPIFC # <CONFIGS_PATH>/machines/juwels.yaml,line:235,col:12
-  mpicc: $MPICC # <CONFIGS_PATH>/machines/juwels.yaml,line:236,col:12
-  cxx: $CXX # <CONFIGS_PATH>/machines/juwels.yaml,line:237,col:10
+  fc: $FC # <CONFIGS_PATH>/machines/juwels.yaml,line:237,col:9
+  cc: $CC # <CONFIGS_PATH>/machines/juwels.yaml,line:238,col:9
+  mpifc: $MPIFC # <CONFIGS_PATH>/machines/juwels.yaml,line:239,col:12
+  mpicc: $MPICC # <CONFIGS_PATH>/machines/juwels.yaml,line:240,col:12
+  cxx: $CXX # <CONFIGS_PATH>/machines/juwels.yaml,line:241,col:10
   header_start: '#SBATCH' # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:6,col:19
   submit: sbatch # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:7,col:13
   launcher: srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:8,col:15
@@ -1772,7 +2738,7 @@ computer:
   nnodes: 1 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:152,col:13
   model: computer # no provenance info
   merge_component_envs:
-    compile: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:996,col:22
+    compile: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:998,col:22
   add_export_vars:
     ACCOUNT: None  # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/awicm3/ # no provenance info
@@ -1783,15 +2749,15 @@ computer:
   heterogeneous_parallelization: true # no provenance info
   fflags: -r8 -fp-model precise -align array32byte -O3 -xCORE_AVX2 -g -traceback -convert big_endian -fpe0 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:260,col:20
   cflags: -fp-model precise -O3 -xCORE_AVX2 -g -traceback -qopt-report=0 -fpe0 # <CONFIGS_PATH>/components/rnfmap/rnfmap.yaml,line:261,col:20
-  partition_name: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:67,col:37
-  partition_cpn: 48 # <CONFIGS_PATH>/machines/juwels.yaml,line:68,col:36
+  partition_name: batch # <CONFIGS_PATH>/machines/juwels.yaml,line:71,col:37
+  partition_cpn: 48 # <CONFIGS_PATH>/machines/juwels.yaml,line:72,col:36
   accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: none # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:59,col:23
   unset_vars:
-  - SLURM_DISTRIBUTION  # <CONFIGS_PATH>/machines/juwels.yaml,line:49,col:47
-  - SLURM_NTASKS # <CONFIGS_PATH>/machines/juwels.yaml,line:50,col:47
-  - SLURM_NPROCS # <CONFIGS_PATH>/machines/juwels.yaml,line:51,col:47
-  - SLURM_ARBITRARY_NODELIST # <CONFIGS_PATH>/machines/juwels.yaml,line:52,col:47
+  - SLURM_DISTRIBUTION  # <CONFIGS_PATH>/machines/juwels.yaml,line:53,col:47
+  - SLURM_NTASKS # <CONFIGS_PATH>/machines/juwels.yaml,line:54,col:47
+  - SLURM_NPROCS # <CONFIGS_PATH>/machines/juwels.yaml,line:55,col:47
+  - SLURM_ARBITRARY_NODELIST # <CONFIGS_PATH>/machines/juwels.yaml,line:56,col:47
   execution_command: "srun -l  \\\n@components@" # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:85,col:40
   debugger_flags_prelauncher: '' # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:95,col:45
   launcher_flags_per_component: --nodes=@nnodes@ --ntasks=@nproc@ --ntasks-per-node=@nproc_per_node@ --cpus-per-task=@cpus_per_proc@ --export=ALL,OMP_NUM_THREADS=@omp_num_threads@ # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:69,col:51
@@ -1801,9 +2767,9 @@ oasis3mct:
   model: oasis3mct  # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:2,col:12
   cf_name_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/oasis # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:4,col:18
   time_step: 7200 # <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/scripts/awicm3-frontiers-xios-TCO159L91-CORE2_initial.yaml,line:75,col:16
-  norestart: F # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:625,col:20
+  norestart: F # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:627,col:20
   use_lucia: false # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:7,col:16
-  mct_version: 4 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:659,col:38
+  mct_version: 4 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:661,col:38
   git-repository: https://gitlab.dkrz.de/modular_esm/oasis3-mct.git # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:9,col:21
   contact: miguel.andres-martinez(at)awi.de, paul.gierz(at)awi.de # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:10,col:14
   metadata:
@@ -1864,197 +2830,197 @@ oasis3mct:
     rstos.nc_recv: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/work//rstos.nc_recv # no provenance info
   ignore_sources:
     nout: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/work//nout.000000  # no provenance info
-  model_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/oasis # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:623,col:20
-  pool_dir: /p/project/chhb19/streffing1/input//oasis/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:624,col:19
+  model_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/oasis # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:625,col:20
+  pool_dir: /p/project/chhb19/streffing1/input//oasis/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:626,col:19
   process_ordering:
-  - fesom  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:627,col:19
-  - oifs # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:628,col:19
-  - rnfmap # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:629,col:19
-  - xios # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:662,col:35
+  - fesom  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:629,col:19
+  - oifs # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:630,col:19
+  - rnfmap # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:631,col:19
+  - xios # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:664,col:35
   required_plugins:
-  - git+https://github.com/esm-tools-plugins/oasis_rmp_rst_to_input  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:632,col:19
+  - git+https://github.com/esm-tools-plugins/oasis_rmp_rst_to_input  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:634,col:19
   lresume: false  # no provenance info
-  ini_parent_date: '19500101' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:638,col:26
-  ini_parent_exp_id: khw0030 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:639,col:28
-  ini_restart_dir: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:640,col:26
-  output_exchanged_vars: false # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:642,col:32
-  a2o_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:646,col:18
-  a2r_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:647,col:18
-  o2a_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:648,col:18
-  o2r_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:649,col:18
-  r2a_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:650,col:18
-  a2o_seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:651,col:18
-  o2a_seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:652,col:18
-  o2r_seq: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:653,col:18
-  r2a_seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:654,col:18
-  coupling_time_step: 7200 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:656,col:29
+  ini_parent_date: '19500101' # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:640,col:26
+  ini_parent_exp_id: khw0030 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:641,col:28
+  ini_restart_dir: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:642,col:26
+  output_exchanged_vars: false # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:644,col:32
+  a2o_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:648,col:18
+  a2r_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:649,col:18
+  o2a_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:650,col:18
+  o2r_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:651,col:18
+  r2a_lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:652,col:18
+  a2o_seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:653,col:18
+  o2a_seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:654,col:18
+  o2r_seq: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:655,col:18
+  r2a_seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:656,col:18
+  coupling_time_step: 7200 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:658,col:29
   coupling_directions:
     atma->feom:
-      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:776,col:30
-      seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:777,col:30
+      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:778,col:30
+      seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:779,col:30
     atmr->rnfa:
-      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:779,col:30
-      seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:780,col:30
+      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:781,col:30
+      seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:782,col:30
     rnfo->feom:
-      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:782,col:30
-      seq: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:783,col:30
+      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:784,col:30
+      seq: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:785,col:30
     feom->atma:
-      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:785,col:30
-      seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:786,col:30
+      lag: 0  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:787,col:30
+      seq: 2 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:788,col:30
   coupling_methods:
     bicubic:
-      time_transformation: average  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:791,col:46
+      time_transformation: average  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:793,col:46
       remapping:
         bicubic:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:794,col:53
-          nb_of_search_bins: 15 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:795,col:60
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:796,col:53
+          nb_of_search_bins: 15 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:797,col:60
     bicubic_glb:
-      time_transformation: average  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:798,col:46
+      time_transformation: average  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:800,col:46
       remapping:
         bicubic:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:801,col:53
-          nb_of_search_bins: 15 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:802,col:60
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:803,col:53
+          nb_of_search_bins: 15 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:804,col:60
       postprocessing:
         conserv:
-          method: glbpos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:805,col:49
-          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:806,col:52
+          method: glbpos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:807,col:49
+          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:808,col:52
     bicubic_gss:
-      time_transformation: average  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:808,col:46
+      time_transformation: average  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:810,col:46
       remapping:
         bicubic:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:811,col:53
-          nb_of_search_bins: 15 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:812,col:60
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:813,col:53
+          nb_of_search_bins: 15 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:814,col:60
       postprocessing:
         conserv:
-          method: gsspos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:815,col:49
-          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:816,col:52
+          method: gsspos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:817,col:49
+          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:818,col:52
     gauswgt_c:
-      time_transformation: conserv  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:818,col:46
+      time_transformation: conserv  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:820,col:46
       remapping:
         gauswgt:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:821,col:53
-          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:822,col:60
-          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:823,col:59
-          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:824,col:49
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:823,col:53
+          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:824,col:60
+          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:825,col:59
+          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:826,col:49
       postprocessing:
         conserv:
-          method: glbpos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:827,col:49
-          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:828,col:52
+          method: glbpos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:829,col:49
+          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:830,col:52
     gauswgt_gss:
-      time_transformation: conserv  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:830,col:46
+      time_transformation: conserv  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:832,col:46
       remapping:
         gauswgt:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:833,col:53
-          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:834,col:60
-          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:835,col:59
-          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:836,col:49
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:835,col:53
+          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:836,col:60
+          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:837,col:59
+          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:838,col:49
       postprocessing:
         conserv:
-          method: gsspos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:839,col:49
-          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:840,col:52
+          method: gsspos  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:841,col:49
+          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:842,col:52
     gauswgt_i:
-      time_transformation: instant  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:842,col:46
+      time_transformation: instant  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:844,col:46
       remapping:
         gauswgt:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:845,col:53
-          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:846,col:60
-          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:847,col:59
-          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:848,col:49
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:847,col:53
+          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:848,col:60
+          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:849,col:59
+          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:850,col:49
     gauswgt_glo:
-      time_transformation: conserv  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:850,col:46
+      time_transformation: conserv  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:852,col:46
       remapping:
         gauswgt:
-          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:853,col:53
-          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:854,col:60
-          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:855,col:59
-          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:856,col:49
+          search_bin: latitude  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:855,col:53
+          nb_of_search_bins: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:856,col:60
+          nb_of_neighbours: 25 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:857,col:59
+          weight: 0.1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:858,col:49
       postprocessing:
         conserv:
-          method: global  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:859,col:49
-          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:860,col:52
+          method: global  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:861,col:49
+          algorithm: opt # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:862,col:52
     oyac_1stcon_nnn_stocha:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:862,col:31
-      time_transformation: stocha # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:863,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:864,col:31
+      time_transformation: stocha # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:865,col:46
       remapping:
         conserv:
-          order: first  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:866,col:48
-          intersect_norm: fracarea # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:867,col:57
+          order: first  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:868,col:48
+          intersect_norm: fracarea # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:869,col:57
         nnn:
-          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:869,col:52
-          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:870,col:59
+          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:871,col:52
+          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:872,col:59
     oyac_1stcon_nnn_i:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:872,col:31
-      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:873,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:874,col:31
+      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:875,col:46
       remapping:
         conserv:
-          order: first  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:876,col:48
-          intersect_norm: fracarea # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:877,col:57
+          order: first  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:878,col:48
+          intersect_norm: fracarea # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:879,col:57
         nnn:
-          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:879,col:52
-          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:880,col:59
+          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:881,col:52
+          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:882,col:59
     oyac_gauswgt_c:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:882,col:31
-      time_transformation: conserv # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:883,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:884,col:31
+      time_transformation: conserv # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:885,col:46
       remapping:
         nnn:
-          weighting: gauss  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:886,col:52
-          nb_of_neighbours: 9 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:887,col:59
+          weighting: gauss  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:888,col:52
+          nb_of_neighbours: 9 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:889,col:59
     oyac_avg_c:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:889,col:31
-      time_transformation: conserv # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:890,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:891,col:31
+      time_transformation: conserv # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:892,col:46
       remapping:
         nnn:
-          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:893,col:52
-          nb_of_neighbours: 9 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:894,col:59
+          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:895,col:52
+          nb_of_neighbours: 9 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:896,col:59
     oyac_gauswgt_i:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:896,col:31
-      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:897,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:898,col:31
+      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:899,col:46
       remapping:
         nnn:
-          weighting: gauss  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:900,col:52
-          nb_of_neighbours: 9 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:901,col:59
+          weighting: gauss  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:902,col:52
+          nb_of_neighbours: 9 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:903,col:59
     oyac_hcsbb_nnn_i:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:903,col:31
-      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:904,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:905,col:31
+      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:906,col:46
       remapping:
         hcsbb:
-          lorem: ipsum  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:907,col:48
+          lorem: ipsum  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:909,col:48
         nnn:
-          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:909,col:52
-          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:910,col:59
+          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:911,col:52
+          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:912,col:59
     oyac_spmap_nnn_i:
-      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:912,col:31
-      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:913,col:46
+      oyac: true  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:914,col:31
+      time_transformation: instant # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:915,col:46
       remapping:
         spmap:
-          weighting: dist  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:916,col:52
-          spread_dist: 3 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:917,col:54
+          weighting: dist  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:918,col:52
+          spread_dist: 3 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:919,col:54
         nnn:
-          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:919,col:52
-          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:920,col:59
+          weighting: avg  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:921,col:52
+          nb_of_neighbours: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:922,col:59
   input_sources:
-    areas: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2//areas.nc  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:933,col:24
-    masks: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2//masks.nc # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:934,col:24
-    grids: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2//grids.nc # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:935,col:24
+    areas: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2//areas.nc  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:935,col:24
+    masks: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2//masks.nc # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:936,col:24
+    grids: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2//grids.nc # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:937,col:24
   branch: v2.8  # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:71,col:17
   yac_libs: '' # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:42,col:27
   yac_inc_path: '' # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:43,col:31
   yac_lib_path: '' # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:44,col:31
-  input_dir: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:660,col:36
-  rstos_file_name: rstos # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:663,col:42
-  rstas_file_name: rstas # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:664,col:42
+  input_dir: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:662,col:36
+  rstos_file_name: rstos # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:665,col:42
+  rstas_file_name: rstas # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:666,col:42
   coupling_target_fields:
     rstas.nc:
-    - heat_oce:heat_swo <--gauswgt_gss-- A_Qns_oce:A_Qs_all  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:667,col:43
-    - prec_oce:snow_oce:evap_oce:subl_oce <--gauswgt_gss-- A_Precip_liquid:A_Precip_solid:A_Evap:A_Subl # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:668,col:43
-    - heat_ico <--gauswgt_gss-- A_Q_ice # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:669,col:43
-    - taux_oce:tauy_oce:taux_ico:tauy_ico <--bicubic-- A_TauX_oce:A_TauY_oce:A_TauX_ice:A_TauY_ice # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:670,col:43
-    - R_Runoff_atm:R_Calving_atm <--gauswgt_gss-- A_Runoff:A_Calving # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:671,col:43
-    - hydr_oce:enth_oce <--gauswgt_gss-- R_Runoff_oce:R_Calving_oce # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:672,col:43
+    - heat_oce:heat_swo <--gauswgt_gss-- A_Qns_oce:A_Qs_all  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:669,col:43
+    - prec_oce:snow_oce:evap_oce:subl_oce <--gauswgt_gss-- A_Precip_liquid:A_Precip_solid:A_Evap:A_Subl # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:670,col:43
+    - heat_ico <--gauswgt_gss-- A_Q_ice # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:671,col:43
+    - taux_oce:tauy_oce:taux_ico:tauy_ico <--bicubic-- A_TauX_oce:A_TauY_oce:A_TauX_ice:A_TauY_ice # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:672,col:43
+    - R_Runoff_atm:R_Calving_atm <--gauswgt_gss-- A_Runoff:A_Calving # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:673,col:43
+    - hydr_oce:enth_oce <--gauswgt_gss-- R_Runoff_oce:R_Calving_oce # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:674,col:43
     rstos.nc:
-    - A_SST:A_Ice_frac:A_Snow_thickness:A_Ice_temp:A_Ice_albedo <--gauswgt_i-- sst_feom:sie_feom:snt_feom:ist_feom:sia_feom  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:674,col:43
-  calving_coupling_mode: hydr_oce:calv_oce <--gauswgt_c-- R_Runoff_oce:R_Calving_oce  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:772,col:48
-  lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:949,col:30
+    - A_SST:A_Ice_frac:A_Snow_thickness:A_Ice_temp:A_Ice_albedo <--gauswgt_i-- sst_feom:sie_feom:snt_feom:ist_feom:sia_feom  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:676,col:43
+  calving_coupling_mode: hydr_oce:calv_oce <--gauswgt_c-- R_Runoff_oce:R_Calving_oce  # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:774,col:48
+  lag: 0 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:951,col:30
   leapyear: true # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:393,col:19
   experiment_analysis_dir: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/analysis/oasis3mct/ # no provenance info
   thisrun_analysis_dir: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/analysis/oasis3mct/ # no provenance info
@@ -2098,7 +3064,7 @@ oasis3mct:
   thisrun_ignore_dir: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/ignore/oasis3mct/ # no provenance info
   prev_date: '1999-12-31T22:00:00' # no provenance info
   last_parent_date: '1999-12-31T20:00:00' # no provenance info
-  ini_parent_dir: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:640,col:26
+  ini_parent_dir: /p/project/chhb19/streffing1/input//oasis//cy43r3/TCO159-CORE2/ # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:642,col:26
   parent_expid: awicm3-frontiers-xios-TCO159L91-CORE2_initial # no provenance info
   parent_date: '1999-12-31T22:00:00' # no provenance info
   parent_restart_dir: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/restart/oasis3mct/ # no provenance info
@@ -2358,6 +3324,7 @@ oasis3mct:
     rstos.nc_recv: <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/restart/oasis3mct/rstos.nc_recv # no provenance info
   ignore_intermediate:
     nout: <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/ignore/oasis3mct/nout.000000  # no provenance info
+  namelists: {}
 xios:
   model: xios  # <CONFIGS_PATH>/components/xios/xios.yaml,line:6,col:12
   version: 2.5_r1910 # <CONFIGS_PATH>/components/xios/xios.yaml,line:7,col:14
@@ -2388,7 +3355,7 @@ xios:
   - 3.0_trunk # <CONFIGS_PATH>/components/xios/xios.yaml,line:39,col:7
   branch: 2.5_r1910  # <CONFIGS_PATH>/components/xios/xios.yaml,line:195,col:17
   clean_command: rm -rf bin lib obj ppsrc cfg done etc flags inc tmp # <CONFIGS_PATH>/components/xios/xios.yaml,line:284,col:20
-  comp_command: export XIOS_TOPLEVEL=<TEST_DIR>/comp/awicm3/awicm3-frontiers-xios; ./make_xios --arch ESMTOOLS_generic_oasis_intel --netcdf_lib netcdf4_par --full --use_oasis oasis3_mct --job 24; cp bin/xios_server.exe bin/xios.x # <CONFIGS_PATH>/components/xios/xios.yaml,line:285,col:19
+  comp_command: export XIOS_TOPLEVEL=<TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/xios; ./make_xios --arch ESMTOOLS_generic_oasis_intel --netcdf_lib netcdf4_par --full --use_oasis oasis3_mct --job 24; cp bin/xios_server.exe bin/xios.x # <CONFIGS_PATH>/components/xios/xios.yaml,line:285,col:19
   destination: xios # <CONFIGS_PATH>/components/xios/xios.yaml,line:287,col:18
   git-repository: https://git.geomar.de/foci/src/xios.git # <CONFIGS_PATH>/components/xios/xios.yaml,line:288,col:21
   contact: jan.streffing(at)awi.de, miguel.andres-martinez(at)awi.de # <CONFIGS_PATH>/components/xios/xios.yaml,line:289,col:14
@@ -2414,6 +3381,7 @@ xios:
   regular_res_lon: 400 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:548,col:26
   nproc: 1 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:569,col:16
   omp_num_threads: 48 # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:570,col:26
+  model_dir: <TEST_DIR>/comp/awicm3/awicm3-frontiers-xios/xios # no provenance info
   lresume: false # no provenance info
   leapyear: true # <CONFIGS_PATH>/setups/awicm3/awicm3.yaml,line:393,col:19
   experiment_analysis_dir: <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/analysis/xios/ # no provenance info
@@ -2566,6 +3534,7 @@ xios:
     context_ifs: <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/config/xios/context_ifs.xml # no provenance info
   ignore_intermediate:
     xios_registry: <TEST_DIR>/run/awicm3/awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/ignore/xios/xios_registry.bin  # no provenance info
+  namelists: {}
 dask:
   ntasks: 12  # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:155,col:13
   init_scheduler_cmd: srun --ntasks=1 --nodes=1 --cpus-per-task=1 dask scheduler --scheduler-file <TEST_DIR>/run/awicm3//awicm3-frontiers-xios-TCO159L91-CORE2_initial/run_20000101-20000101/work//dask_scheduler.json --interface ib0 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:156,col:25

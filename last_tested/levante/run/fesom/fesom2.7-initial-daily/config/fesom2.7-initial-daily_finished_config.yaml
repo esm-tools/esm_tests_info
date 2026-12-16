@@ -26,7 +26,7 @@ general:
   esm_runscript_dir: <RUNSCRIPT_PATH> # no provenance info
   esm_couplings_dir: <COUPLINGS_PATH> # no provenance info
   expid: fesom2.7-initial-daily # no provenance info
-  account: ab0995 # <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/fesom2.7-initial-daily.yaml,line:2,col:18
+  account: None # <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/fesom2.7-initial-daily.yaml,line:2,col:18
   setup_name: fesom # <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/fesom2.7-initial-daily.yaml,line:3,col:21
   comp_version: 2.7 # <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/fesom2.7-initial-daily.yaml,line:4,col:23
   version: 2.7 # <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/fesom2.7-initial-daily.yaml,line:5,col:18
@@ -47,7 +47,7 @@ general:
   verbose: false # no provenance info
   contained_run: # no provenance info
   open_run: true # no provenance info
-  check: false # no provenance info
+  check: true # no provenance info
   modify_config_file: # no provenance info
   last_jobtype: prepcompute # no provenance info
   task: prepcompute # no provenance info
@@ -63,7 +63,7 @@ general:
   ignore_config_warnings: false # no provenance info
   computer_name: levante # no provenance info
   jobtype: prepcompute # no provenance info
-  original_command: fesom2.7-initial-daily.yaml -e fesom2.7-initial-daily --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+  original_command: fesom2.7-initial-daily.yaml -e fesom2.7-initial-daily --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
   started_from: <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/ # no provenance info
   scriptname: fesom2.7-initial-daily.yaml # no provenance info
   isinteractive: false # no provenance info
@@ -97,7 +97,7 @@ general:
     contained_run: # no provenance info
     open_run: true # no provenance info
     expid: fesom2.7-initial-daily # no provenance info
-    check: false # no provenance info
+    check: true # no provenance info
     modify_config_file: # no provenance info
     last_jobtype: prepcompute # no provenance info
     task: prepcompute # no provenance info
@@ -114,7 +114,7 @@ general:
     computer_name: levante # no provenance info
     jobtype: prepcompute # no provenance info
     use_venv: false # no provenance info
-    original_command: fesom2.7-initial-daily.yaml -e fesom2.7-initial-daily --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+    original_command: fesom2.7-initial-daily.yaml -e fesom2.7-initial-daily --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
     started_from: <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/ # no provenance info
     scriptname: fesom2.7-initial-daily.yaml # no provenance info
     runscript_abspath: <TEST_DIR>/run/fesom/fesom2.7-initial-daily/scripts/fesom2.7-initial-daily.yaml # no provenance info
@@ -290,12 +290,12 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 1219332 # no provenance info
+  jobid: 608 # no provenance info
   batch: slurm # no provenance info
   experiment_log_file: <TEST_DIR>/run/fesom//fesom2.7-initial-daily/log//fesom2.7-initial-daily_fesom.log # no provenance info
   esm_tools_version: 6.72.0 # no provenance info
-  logfile_path: <TEST_DIR>/run/fesom//fesom2.7-initial-daily/log//fesom2.7-initial-daily_fesom_prepcompute_19580101-19580101_1219332.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom2.7-initial-daily/run_19580101-19580101/log//fesom2.7-initial-daily_fesom_prepcompute_19580101-19580101_1219332.log # no provenance info
+  logfile_path: <TEST_DIR>/run/fesom//fesom2.7-initial-daily/log//fesom2.7-initial-daily_fesom_prepcompute_19580101-19580101_608.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom2.7-initial-daily/run_19580101-19580101/log//fesom2.7-initial-daily_fesom_prepcompute_19580101-19580101_608.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -316,16 +316,12 @@ general:
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
   vcs_info:
-    fesom:
-      path: <TEST_DIR>/comp/fesom/fesom-2.7  # no provenance info
-      hash: c3455434 # no provenance info
-      branch_name: DETACHED HEAD at tag 2.7.0 # no provenance info
-      diffs: '' # no provenance info
+    fesom: Not a git-controlled model!  # no provenance info
     esm_tools:
       path: <CONFIGS_PATH>/../  # no provenance info
       hash: f7c0e490d # no provenance info
-      branch_name: v6.68.0-rc.4/dev # no provenance info
-      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..3e8819b59 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit 3e8819b59f468287b5448fa30ee7573f1f6e99ba" # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 computer:
   name: levante  # <CONFIGS_PATH>/machines/levante.yaml,line:4,col:11
   hosted_by: https://esgvoc.ipsl.fr/resource/universe/organisation/dkrz # <CONFIGS_PATH>/machines/levante.yaml,line:7,col:16
@@ -425,7 +421,7 @@ computer:
     LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
     LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:363,col:39
     LD_LIBRARY_PATH[(4)]: $LD_LIBRARY_PATH:<TEST_DIR>/run/fesom//fesom2.7-initial-daily/run_19580101-19580101/work//lib/fesom/ # <CONFIGS_PATH>/components/fesom/fesom.env.yaml,line:3,col:31
-    ACCOUNT: ab0995 # no provenance info
+    ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/fesom/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/fesom/fesom-2.7 # no provenance info
   load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:140,col:18
@@ -484,12 +480,12 @@ computer:
   model: computer # no provenance info
   add_export_vars:
     LD_LIBRARY_PATH[(4)]: $LD_LIBRARY_PATH:<TEST_DIR>/run/fesom//fesom2.7-initial-daily/run_19580101-19580101/work//lib/fesom/  # <CONFIGS_PATH>/components/fesom/fesom.env.yaml,line:3,col:31
-    ACCOUNT: ab0995 # no provenance info
+    ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/fesom/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/fesom/fesom-2.7 # no provenance info
   post_run_commands:
   - '@conda_activate@'  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:55,col:11
-  launched_with_conda: true  # no provenance info
+  launched_with_conda: false  # no provenance info
   heterogeneous_parallelization: false # no provenance info
   load_python_command: []
   lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:157,col:22
@@ -504,7 +500,7 @@ computer:
   libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:307,col:29
   libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:26
   tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:23
-  accounting_flag: --account=ab0995 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
+  accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: cores # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:79,col:23
   srun_execution_command: srun -l --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:80,col:37
   hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:36,col:58

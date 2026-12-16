@@ -290,12 +290,12 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 561 # no provenance info
+  jobid: 608 # no provenance info
   batch: slurm # no provenance info
   experiment_log_file: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/log//fesom2.6-initial-daily_fesom.log # no provenance info
-  esm_tools_version: 6.71.5 # no provenance info
-  logfile_path: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/log//fesom2.6-initial-daily_fesom_prepcompute_19580101-19580101_561.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/log//fesom2.6-initial-daily_fesom_prepcompute_19580101-19580101_561.log # no provenance info
+  esm_tools_version: 6.72.0 # no provenance info
+  logfile_path: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/log//fesom2.6-initial-daily_fesom_prepcompute_19580101-19580101_608.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/log//fesom2.6-initial-daily_fesom_prepcompute_19580101-19580101_608.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -315,6 +315,13 @@ general:
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:34,col:41
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
+  vcs_info:
+    fesom: Not a git-controlled model!  # no provenance info
+    esm_tools:
+      path: <CONFIGS_PATH>/../  # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 computer:
   name: ollie  # <CONFIGS_PATH>/machines/ollie.yaml,line:4,col:11
   accounting: false # <CONFIGS_PATH>/machines/ollie.yaml,line:6,col:17
@@ -523,91 +530,91 @@ fesom:
   namelists:
     namelist.config:
       clockinit:
-        daynew: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:463,col:37
-        yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:464,col:38
+        daynew: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:466,col:37
+        yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:467,col:38
       calendar:
-        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:466,col:48
+        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:469,col:48
       paths:
-        meshpath: /work/ab0246/a270092/input/fesom2/core2/  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:468,col:39
-        climatedatapath: /work/ab0246/a270092/input//FESOM2/hydrography/phc3.0/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:469,col:46
-        resultpath: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:470,col:41
+        meshpath: /work/ab0246/a270092/input/fesom2/core2/  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:471,col:39
+        climatedatapath: /work/ab0246/a270092/input//FESOM2/hydrography/phc3.0/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:472,col:46
+        resultpath: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:473,col:41
       timestep:
-        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:472,col:43
-        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:473,col:41
-        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:474,col:46
+        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:475,col:43
+        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:476,col:41
+        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:477,col:46
       restart_log:
-        restart_length: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:476,col:45
-        restart_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:477,col:50
+        restart_length: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:479,col:45
+        restart_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:480,col:50
       inout:
-        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:479,col:42
-        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:480,col:44
-        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:481,col:49
-        restart_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:482,col:45
+        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:482,col:42
+        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:483,col:44
+        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:484,col:49
+        restart_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:485,col:45
       run_config:
-        lwiso: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:484,col:36
+        lwiso: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:487,col:36
       icebergs:
-        use_icebergs: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:486,col:43
-        use_icesheet_coupling: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:487,col:52
-        steps_per_ib_step: 8 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:488,col:48
+        use_icebergs: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:489,col:43
+        use_icesheet_coupling: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:490,col:52
+        steps_per_ib_step: 8 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:491,col:48
     namelist.cvmix: {}
     namelist.dyn: {}
     namelist.forcing:
       forcing_exchange_coeff:
-        ce_atm_oce: 0.00175  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:494,col:41
-        ch_atm_oce: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:495,col:41
-        cd_atm_oce: 0.001 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:496,col:41
-        ce_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:497,col:41
-        ch_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:498,col:41
-        cd_atm_ice: 0.0012 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:499,col:41
+        ce_atm_oce: 0.00175  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:497,col:41
+        ch_atm_oce: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:498,col:41
+        cd_atm_oce: 0.001 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:499,col:41
+        ce_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:500,col:41
+        ch_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:501,col:41
+        cd_atm_ice: 0.0012 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:502,col:41
       forcing_bulk:
-        aomip_drag_coeff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:502,col:47
-        ncar_bulk_formulae: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:503,col:49
-        ncar_bulk_z_wind: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:504,col:47
-        ncar_bulk_z_tair: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:505,col:47
-        ncar_bulk_z_shum: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:506,col:47
+        aomip_drag_coeff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:505,col:47
+        ncar_bulk_formulae: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:506,col:49
+        ncar_bulk_z_wind: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:507,col:47
+        ncar_bulk_z_tair: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:508,col:47
+        ncar_bulk_z_shum: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:509,col:47
       nam_sbc:
-        nm_xwind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//uas.  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:509,col:44
-        nm_ywind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//vas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:510,col:44
-        nm_humi_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//huss. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:511,col:43
-        nm_qsr_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rsds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:512,col:42
-        nm_qlw_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rlds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:513,col:42
-        nm_tair_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//tas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:514,col:43
-        nm_prec_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prra. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:515,col:43
-        nm_snow_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prsn. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:516,col:43
-        nm_mslp_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//psl. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:517,col:43
-        nm_xwind_var: uas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:519,col:43
-        nm_ywind_var: vas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:520,col:43
-        nm_humi_var: huss # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:521,col:42
-        nm_qsr_var: rsds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:522,col:41
-        nm_qlw_var: rlds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:523,col:41
-        nm_tair_var: tas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:524,col:42
-        nm_prec_var: prra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:525,col:42
-        nm_snow_var: prsn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:526,col:42
-        nm_mslp_var: psl # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:527,col:42
-        nm_nc_iyear: 1900 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:529,col:42
-        nm_nc_imm: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:530,col:40
-        nm_nc_idd: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:531,col:40
-        nm_nc_freq: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:532,col:41
-        nm_nc_tmid: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:533,col:41
-        l_xwind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:534,col:38
-        l_ywind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:535,col:38
-        l_humi: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:536,col:37
-        l_qsr: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:537,col:36
-        l_qlw: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:538,col:36
-        l_tair: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:539,col:37
-        l_prec: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:540,col:37
-        l_mslp: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:541,col:37
-        l_cloud: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:542,col:38
-        l_snow: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:543,col:37
-        nm_runoff_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//CORE2_runoff.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:545,col:45
-        nm_sss_data_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//PHC2_salx.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:546,col:47
-        runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:548,col:49
-        sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:549,col:46
+        nm_xwind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//uas.  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:512,col:44
+        nm_ywind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//vas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:513,col:44
+        nm_humi_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//huss. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:514,col:43
+        nm_qsr_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rsds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:515,col:42
+        nm_qlw_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rlds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:516,col:42
+        nm_tair_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//tas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:517,col:43
+        nm_prec_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prra. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:518,col:43
+        nm_snow_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prsn. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:519,col:43
+        nm_mslp_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//psl. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:520,col:43
+        nm_xwind_var: uas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:522,col:43
+        nm_ywind_var: vas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:523,col:43
+        nm_humi_var: huss # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:524,col:42
+        nm_qsr_var: rsds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:525,col:41
+        nm_qlw_var: rlds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:526,col:41
+        nm_tair_var: tas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:527,col:42
+        nm_prec_var: prra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:528,col:42
+        nm_snow_var: prsn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:529,col:42
+        nm_mslp_var: psl # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:530,col:42
+        nm_nc_iyear: 1900 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:532,col:42
+        nm_nc_imm: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:533,col:40
+        nm_nc_idd: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:534,col:40
+        nm_nc_freq: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:535,col:41
+        nm_nc_tmid: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:536,col:41
+        l_xwind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:537,col:38
+        l_ywind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:538,col:38
+        l_humi: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:539,col:37
+        l_qsr: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:540,col:36
+        l_qlw: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:541,col:36
+        l_tair: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:542,col:37
+        l_prec: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:543,col:37
+        l_mslp: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:544,col:37
+        l_cloud: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:545,col:38
+        l_snow: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:546,col:37
+        nm_runoff_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//CORE2_runoff.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:548,col:45
+        nm_sss_data_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//PHC2_salx.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:549,col:47
+        runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:551,col:49
+        sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:552,col:46
     namelist.ice:
       ice_dyn:
-        whichevp: 0  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:552,col:39
-        alpha_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:553,col:40
-        beta_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:554,col:39
+        whichevp: 0  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:555,col:39
+        alpha_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:556,col:40
+        beta_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:557,col:39
     namelist.icepack: {}
     namelist.io: {}
     namelist.oce: {}
@@ -622,55 +629,55 @@ fesom:
     mesh_diag: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/work//fesom.mesh.diag.nc # no provenance info
   file_movements:
     fesom_raw_restart_in:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:416,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:416,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:416,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:416,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:419,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:419,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:419,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:419,col:37
     fesom_raw_restart_out:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:418,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:418,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:418,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:418,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:421,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:421,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:421,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:421,col:37
     fesom_raw_restart_info_in:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:420,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:420,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:420,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:420,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:423,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:423,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:423,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:423,col:37
     fesom_raw_restart_info_out:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:422,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:422,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:422,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:422,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:425,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:425,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:425,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:425,col:37
     fesom_raw_restart_tar_out:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:424,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:424,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:424,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:424,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:427,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:427,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:427,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:427,col:37
     fesom_bin_restart_in:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:426,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:426,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:426,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:426,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:429,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:429,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:429,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:429,col:37
     fesom_bin_restart_out:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:428,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:428,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:428,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:428,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:431,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:431,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:431,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:431,col:37
     fesom_bin_restart_info_in:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:430,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:430,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:430,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:430,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:433,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:433,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:433,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:433,col:37
     fesom_bin_restart_info_out:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:432,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:432,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:432,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:432,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:435,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:435,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:435,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:435,col:37
     fesom_bin_restart_tar_out:
-      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:434,col:37
-      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:434,col:37
-      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:434,col:37
-      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:434,col:37
+      init_to_exp: move  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:437,col:37
+      exp_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:437,col:37
+      run_to_work: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:437,col:37
+      work_to_run: move # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:437,col:37
     analysis:
       init_to_exp: copy  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:29,col:41
       exp_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:29,col:41
@@ -746,188 +753,188 @@ fesom:
       exp_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:29,col:41
       run_to_work: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:29,col:41
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:29,col:41
-  branchoff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:442,col:16
+  branchoff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:445,col:16
   namelist_changes:
     namelist.config:
       clockinit:
-        daynew: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:463,col:37
-        yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:464,col:38
+        daynew: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:466,col:37
+        yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:467,col:38
       calendar:
-        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:466,col:48
+        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:469,col:48
       paths:
-        MeshPath: /work/ab0246/a270092/input/fesom2/core2/  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:468,col:39
-        ClimateDataPath: /work/ab0246/a270092/input//FESOM2/hydrography/phc3.0/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:469,col:46
-        ResultPath: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:470,col:41
+        MeshPath: /work/ab0246/a270092/input/fesom2/core2/  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:471,col:39
+        ClimateDataPath: /work/ab0246/a270092/input//FESOM2/hydrography/phc3.0/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:472,col:46
+        ResultPath: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:473,col:41
       timestep:
-        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:472,col:43
-        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:473,col:41
-        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:474,col:46
+        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:475,col:43
+        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:476,col:41
+        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:477,col:46
       restart_log:
-        restart_length: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:476,col:45
-        restart_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:477,col:50
+        restart_length: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:479,col:45
+        restart_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:480,col:50
       inout:
-        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:479,col:42
-        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:480,col:44
-        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:481,col:49
-        restart_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:482,col:45
+        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:482,col:42
+        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:483,col:44
+        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:484,col:49
+        restart_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:485,col:45
       run_config:
-        lwiso: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:484,col:36
+        lwiso: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:487,col:36
       icebergs:
-        use_icebergs: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:486,col:43
-        use_icesheet_coupling: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:487,col:52
-        steps_per_ib_step: 8 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:488,col:48
+        use_icebergs: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:489,col:43
+        use_icesheet_coupling: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:490,col:52
+        steps_per_ib_step: 8 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:491,col:48
     namelist.forcing:
       forcing_exchange_coeff:
-        Ce_atm_oce: 0.00175  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:494,col:41
-        Ch_atm_oce: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:495,col:41
-        Cd_atm_oce: 0.001 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:496,col:41
-        Ce_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:497,col:41
-        Ch_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:498,col:41
-        Cd_atm_ice: 0.0012 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:499,col:41
+        Ce_atm_oce: 0.00175  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:497,col:41
+        Ch_atm_oce: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:498,col:41
+        Cd_atm_oce: 0.001 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:499,col:41
+        Ce_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:500,col:41
+        Ch_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:501,col:41
+        Cd_atm_ice: 0.0012 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:502,col:41
       forcing_bulk:
-        AOMIP_drag_coeff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:502,col:47
-        ncar_bulk_formulae: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:503,col:49
-        ncar_bulk_z_wind: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:504,col:47
-        ncar_bulk_z_tair: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:505,col:47
-        ncar_bulk_z_shum: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:506,col:47
+        AOMIP_drag_coeff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:505,col:47
+        ncar_bulk_formulae: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:506,col:49
+        ncar_bulk_z_wind: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:507,col:47
+        ncar_bulk_z_tair: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:508,col:47
+        ncar_bulk_z_shum: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:509,col:47
       nam_sbc:
-        nm_xwind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//uas.  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:509,col:44
-        nm_ywind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//vas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:510,col:44
-        nm_humi_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//huss. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:511,col:43
-        nm_qsr_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rsds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:512,col:42
-        nm_qlw_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rlds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:513,col:42
-        nm_tair_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//tas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:514,col:43
-        nm_prec_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prra. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:515,col:43
-        nm_snow_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prsn. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:516,col:43
-        nm_mslp_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//psl. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:517,col:43
-        nm_xwind_var: uas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:519,col:43
-        nm_ywind_var: vas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:520,col:43
-        nm_humi_var: huss # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:521,col:42
-        nm_qsr_var: rsds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:522,col:41
-        nm_qlw_var: rlds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:523,col:41
-        nm_tair_var: tas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:524,col:42
-        nm_prec_var: prra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:525,col:42
-        nm_snow_var: prsn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:526,col:42
-        nm_mslp_var: psl # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:527,col:42
-        nm_nc_iyear: 1900 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:529,col:42
-        nm_nc_imm: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:530,col:40
-        nm_nc_idd: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:531,col:40
-        nm_nc_freq: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:532,col:41
-        nm_nc_tmid: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:533,col:41
-        l_xwind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:534,col:38
-        l_ywind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:535,col:38
-        l_humi: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:536,col:37
-        l_qsr: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:537,col:36
-        l_qlw: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:538,col:36
-        l_tair: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:539,col:37
-        l_prec: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:540,col:37
-        l_mslp: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:541,col:37
-        l_cloud: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:542,col:38
-        l_snow: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:543,col:37
-        nm_runoff_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//CORE2_runoff.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:545,col:45
-        nm_sss_data_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//PHC2_salx.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:546,col:47
-        runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:548,col:49
-        sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:549,col:46
+        nm_xwind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//uas.  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:512,col:44
+        nm_ywind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//vas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:513,col:44
+        nm_humi_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//huss. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:514,col:43
+        nm_qsr_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rsds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:515,col:42
+        nm_qlw_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rlds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:516,col:42
+        nm_tair_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//tas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:517,col:43
+        nm_prec_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prra. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:518,col:43
+        nm_snow_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prsn. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:519,col:43
+        nm_mslp_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//psl. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:520,col:43
+        nm_xwind_var: uas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:522,col:43
+        nm_ywind_var: vas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:523,col:43
+        nm_humi_var: huss # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:524,col:42
+        nm_qsr_var: rsds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:525,col:41
+        nm_qlw_var: rlds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:526,col:41
+        nm_tair_var: tas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:527,col:42
+        nm_prec_var: prra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:528,col:42
+        nm_snow_var: prsn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:529,col:42
+        nm_mslp_var: psl # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:530,col:42
+        nm_nc_iyear: 1900 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:532,col:42
+        nm_nc_imm: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:533,col:40
+        nm_nc_idd: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:534,col:40
+        nm_nc_freq: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:535,col:41
+        nm_nc_tmid: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:536,col:41
+        l_xwind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:537,col:38
+        l_ywind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:538,col:38
+        l_humi: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:539,col:37
+        l_qsr: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:540,col:36
+        l_qlw: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:541,col:36
+        l_tair: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:542,col:37
+        l_prec: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:543,col:37
+        l_mslp: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:544,col:37
+        l_cloud: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:545,col:38
+        l_snow: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:546,col:37
+        nm_runoff_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//CORE2_runoff.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:548,col:45
+        nm_sss_data_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//PHC2_salx.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:549,col:47
+        runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:551,col:49
+        sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:552,col:46
     namelist.ice:
       ice_dyn:
-        whichEVP: 0  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:552,col:39
-        alpha_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:553,col:40
-        beta_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:554,col:39
-  use_landice_water: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:556,col:24
-  lasttime: 84600 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:580,col:15
-  currentday: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:581,col:17
+        whichEVP: 0  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:555,col:39
+        alpha_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:556,col:40
+        beta_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:557,col:39
+  use_landice_water: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:559,col:24
+  lasttime: 84600 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:583,col:15
+  currentday: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:584,col:17
   bin_sources:
-    bin: <TEST_DIR>/comp/fesom/fesom-2.6/bin/fesom.x  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:607,col:18
-    lib: <TEST_DIR>/comp/fesom/fesom-2.6/build/lib/libfesom.so # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:608,col:18
+    bin: <TEST_DIR>/comp/fesom/fesom-2.6/bin/fesom.x  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:610,col:18
+    lib: <TEST_DIR>/comp/fesom/fesom-2.6/build/lib/libfesom.so # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:611,col:18
   config_sources:
-    config: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.config  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:623,col:28
-    cvmix: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.cvmix # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:624,col:28
-    dyn: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.dyn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:625,col:28
-    nml_forcing: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.forcing # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:626,col:28
-    ice: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.ice # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:627,col:28
-    icepack: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.icepack # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:628,col:28
-    io: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.io # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:629,col:28
-    oce: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:630,col:28
-    tra: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.tra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:631,col:28
-    transit: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.transit # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:632,col:28
+    config: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.config  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:626,col:28
+    cvmix: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.cvmix # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:627,col:28
+    dyn: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.dyn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:628,col:28
+    nml_forcing: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.forcing # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:629,col:28
+    ice: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.ice # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:630,col:28
+    icepack: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.icepack # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:631,col:28
+    io: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.io # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:632,col:28
+    oce: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:633,col:28
+    tra: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.tra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:634,col:28
+    transit: <TEST_DIR>/comp/fesom/fesom-2.6/config//namelist.transit # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:635,col:28
     fesom.clock: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/config/fesom//fesom.clock # no provenance info
   coupling_fields:
     sst_feom:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:648,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:651,col:27
     sit_feom:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:650,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:653,col:27
     sie_feom:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:652,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:655,col:27
     snt_feom:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:654,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:657,col:27
     u_feom:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:656,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:659,col:27
     v_feom:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:658,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:661,col:27
     taux_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:660,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:663,col:27
     tauy_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:662,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:665,col:27
     taux_ico:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:664,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:667,col:27
     tauy_ico:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:666,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:669,col:27
     prec_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:668,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:671,col:27
     snow_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:670,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:673,col:27
     evap_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:672,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:675,col:27
     subl_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:674,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:677,col:27
     heat_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:676,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:679,col:27
     heat_ico:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:678,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:681,col:27
     heat_swo:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:680,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:683,col:27
     hydr_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:682,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:685,col:27
     calv_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:684,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:687,col:27
     enth_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:686,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:689,col:27
     u10w_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:688,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:691,col:27
     v10w_oce:
-      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:690,col:27
+      grid: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:693,col:27
   wiso_fields:
-  - o18w_oce  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:694,col:15
-  - hdow_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:695,col:15
-  - o16w_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:696,col:15
-  - o18i_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:697,col:15
-  - hdoi_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:698,col:15
-  - o16i_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:699,col:15
-  - w1_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:700,col:15
-  - w2_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:701,col:15
-  - w3_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:702,col:15
-  - i1_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:703,col:15
-  - i2_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:704,col:15
-  - i3_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:705,col:15
+  - o18w_oce  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:697,col:15
+  - hdow_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:698,col:15
+  - o16w_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:699,col:15
+  - o18i_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:700,col:15
+  - hdoi_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:701,col:15
+  - o16i_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:702,col:15
+  - w1_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:703,col:15
+  - w2_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:704,col:15
+  - w3_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:705,col:15
+  - i1_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:706,col:15
+  - i2_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:707,col:15
+  - i3_oce # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:708,col:15
   grids:
     feom:
-      name: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:721,col:27
-      nx: 126858 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:722,col:25
-      ny: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:723,col:25
-      oasis_grid_type: U # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:724,col:38
-      oyac_grid_type: GC # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:725,col:37
-      oyac_io_per_node: 4 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:726,col:39
-      number_of_overlapping_points: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:727,col:51
+      name: feom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:724,col:27
+      nx: 126858 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:725,col:25
+      ny: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:726,col:25
+      oasis_grid_type: U # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:727,col:38
+      oyac_grid_type: GC # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:728,col:37
+      oyac_io_per_node: 4 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:729,col:39
+      number_of_overlapping_points: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:730,col:51
   tidy_recipe:
-  - tidy_coupler  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:739,col:7
-  - tar_binary_restarts # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:740,col:7
-  - assemble # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:741,col:7
-  - check_for_unknown_files # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:742,col:7
-  - log_used_files # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:743,col:7
-  - throw_away_some_infiles # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:744,col:7
-  - copy_stuff_back_from_work # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:745,col:7
-  - copy_all_results_to_exp # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:746,col:7
-  - clean_run_dir # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:747,col:7
+  - tidy_coupler  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:742,col:7
+  - tar_binary_restarts # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:743,col:7
+  - assemble # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:744,col:7
+  - check_for_unknown_files # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:745,col:7
+  - log_used_files # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:746,col:7
+  - throw_away_some_infiles # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:747,col:7
+  - copy_stuff_back_from_work # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:748,col:7
+  - copy_all_results_to_exp # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:749,col:7
+  - clean_run_dir # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:750,col:7
   with_tripyview: false # <TEST_DIR>/run/fesom/fesom2.6-initial-daily/scripts/fesom2.6-initial-daily.yaml,line:29,col:25
   vis_project: None # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:60,col:18
   vis_user: <USER_ACCOUNT> # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:61,col:15
@@ -951,12 +958,12 @@ fesom:
   nproc: 288 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:159,col:28
   alpha_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:161,col:32
   beta_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:162,col:31
-  daynew: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:450,col:29
-  yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:451,col:30
+  daynew: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:453,col:29
+  yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:454,col:30
   create_config:
     fesom.clock:
-    - <--append-- 0.0000000000000 1 1958  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:594,col:39
-    - <--append-- 0.0000000000000 1 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:595,col:39
+    - <--append-- 0.0000000000000 1 1958  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:597,col:39
+    - <--append-- 0.0000000000000 1 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:598,col:39
   leapyear: true  # <CONFIGS_PATH>/components/fesom/fesom.forcing.yaml,line:128,col:27
   forcing_folder: /JRA55-do-v1.4.0/ # <CONFIGS_PATH>/components/fesom/fesom.forcing.yaml,line:129,col:33
   Ce_atm_oce: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom.forcing.yaml,line:131,col:29
@@ -1009,8 +1016,8 @@ fesom:
   runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom.forcing.yaml,line:184,col:37
   sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom.forcing.yaml,line:185,col:34
   chl_data_source: Sweeney # <CONFIGS_PATH>/components/fesom/fesom.forcing.yaml,line:186,col:34
-  starttime: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:584,col:32
-  startday: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:585,col:31
+  starttime: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:587,col:32
+  startday: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:588,col:31
   experiment_analysis_dir: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/analysis/fesom/ # no provenance info
   thisrun_analysis_dir: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/analysis/fesom/ # no provenance info
   all_filetypes:
@@ -1105,99 +1112,6 @@ fesom:
     mesh_diag: <TEST_DIR>/run/fesom/fesom2.6-initial-daily/run_19580101-19580101/log/fesom/fesom.mesh.diag.nc # no provenance info
   outdata_intermediate: {}
   restart_out_intermediate: {}
-  namelist_objs:
-    namelist.config:
-      clockinit:
-        daynew: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:463,col:37
-        yearnew: 1958 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:464,col:38
-      calendar:
-        include_fleapyear: true  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:466,col:48
-      paths:
-        meshpath: /work/ab0246/a270092/input/fesom2/core2/  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:468,col:39
-        climatedatapath: /work/ab0246/a270092/input//FESOM2/hydrography/phc3.0/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:469,col:46
-        resultpath: <TEST_DIR>/run/fesom//fesom2.6-initial-daily/run_19580101-19580101/work/ # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:470,col:41
-      timestep:
-        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:472,col:43
-        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:473,col:41
-        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:474,col:46
-      restart_log:
-        restart_length: 1  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:476,col:45
-        restart_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:477,col:50
-      inout:
-        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:479,col:42
-        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:480,col:44
-        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:481,col:49
-        restart_length: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:482,col:45
-      run_config:
-        lwiso: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:484,col:36
-      icebergs:
-        use_icebergs: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:486,col:43
-        use_icesheet_coupling: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:487,col:52
-        steps_per_ib_step: 8 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:488,col:48
-    namelist.cvmix: {}
-    namelist.dyn: {}
-    namelist.forcing:
-      forcing_exchange_coeff:
-        ce_atm_oce: 0.00175  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:494,col:41
-        ch_atm_oce: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:495,col:41
-        cd_atm_oce: 0.001 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:496,col:41
-        ce_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:497,col:41
-        ch_atm_ice: 0.00175 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:498,col:41
-        cd_atm_ice: 0.0012 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:499,col:41
-      forcing_bulk:
-        aomip_drag_coeff: false  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:502,col:47
-        ncar_bulk_formulae: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:503,col:49
-        ncar_bulk_z_wind: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:504,col:47
-        ncar_bulk_z_tair: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:505,col:47
-        ncar_bulk_z_shum: 10 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:506,col:47
-      nam_sbc:
-        nm_xwind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//uas.  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:509,col:44
-        nm_ywind_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//vas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:510,col:44
-        nm_humi_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//huss. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:511,col:43
-        nm_qsr_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rsds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:512,col:42
-        nm_qlw_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//rlds. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:513,col:42
-        nm_tair_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//tas. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:514,col:43
-        nm_prec_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prra. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:515,col:43
-        nm_snow_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//prsn. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:516,col:43
-        nm_mslp_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//psl. # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:517,col:43
-        nm_xwind_var: uas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:519,col:43
-        nm_ywind_var: vas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:520,col:43
-        nm_humi_var: huss # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:521,col:42
-        nm_qsr_var: rsds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:522,col:41
-        nm_qlw_var: rlds # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:523,col:41
-        nm_tair_var: tas # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:524,col:42
-        nm_prec_var: prra # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:525,col:42
-        nm_snow_var: prsn # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:526,col:42
-        nm_mslp_var: psl # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:527,col:42
-        nm_nc_iyear: 1900 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:529,col:42
-        nm_nc_imm: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:530,col:40
-        nm_nc_idd: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:531,col:40
-        nm_nc_freq: 1 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:532,col:41
-        nm_nc_tmid: 0 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:533,col:41
-        l_xwind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:534,col:38
-        l_ywind: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:535,col:38
-        l_humi: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:536,col:37
-        l_qsr: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:537,col:36
-        l_qlw: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:538,col:36
-        l_tair: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:539,col:37
-        l_prec: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:540,col:37
-        l_mslp: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:541,col:37
-        l_cloud: false # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:542,col:38
-        l_snow: true # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:543,col:37
-        nm_runoff_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//CORE2_runoff.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:545,col:45
-        nm_sss_data_file: /work/ab0246/a270092/input//forcing///JRA55-do-v1.4.0//PHC2_salx.nc # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:546,col:47
-        runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:548,col:49
-        sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:549,col:46
-    namelist.ice:
-      ice_dyn:
-        whichevp: 0  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:552,col:39
-        alpha_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:553,col:40
-        beta_evp: 250 # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:554,col:39
-    namelist.icepack: {}
-    namelist.io: {}
-    namelist.oce: {}
-    namelist.tra: {}
-    namelist.transit: {}
 defaults:
   clean_command: rm -rf build CMakeCache.txt  # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:1,col:16
   comp_command: mkdir -p build; cd build; cmake ..;   make install -j `nproc --all` # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:2,col:15

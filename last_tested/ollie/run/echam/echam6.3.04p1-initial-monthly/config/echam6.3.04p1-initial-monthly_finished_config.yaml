@@ -367,28 +367,6 @@ jsbach:
     nitro_codes: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/ignore/jsbach/echam6.3.04p1-initial-monthly_200002.01_nitro.codes # no provenance info
     veg_codes: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/ignore/jsbach/echam6.3.04p1-initial-monthly_200002.01_veg.codes # no provenance info
     land_codes: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/ignore/jsbach/echam6.3.04p1-initial-monthly_200002.01_land.codes # no provenance info
-  namelist_objs:
-    namelist.jsbach:
-      jsbach_ctl:
-        standalone: false  # no provenance info
-        ntiles: 11 # no provenance info
-        use_bethy: true # no provenance info
-        use_phenology: true # no provenance info
-        use_albedo: true # no provenance info
-        with_yasso: true # no provenance info
-        with_hd: true # no provenance info
-        use_roughness_lai: true # no provenance info
-        use_roughness_oro: false # no provenance info
-        veg_at_1200: false # no provenance info
-        file_type: 1 # no provenance info
-        file_ztype: 1 # no provenance info
-        lpost_echam: false # no provenance info
-        debug: false # no provenance info
-      soil_ctl:
-        nsoil: 5  # no provenance info
-      hydrology_ctl:
-        ldebughd: false  # no provenance info
-        diag_water_budget: true # no provenance info
 general:
   sections:
     jsbach: <CONFIGS_PATH>/components/jsbach/jsbach.datasets.yaml  # no provenance info
@@ -685,12 +663,12 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 454 # no provenance info
+  jobid: 499 # no provenance info
   batch: slurm # no provenance info
   experiment_log_file: <TEST_DIR>/run/echam//echam6.3.04p1-initial-monthly/log//echam6.3.04p1-initial-monthly_echam.log # no provenance info
-  esm_tools_version: 6.71.5 # no provenance info
-  logfile_path: <TEST_DIR>/run/echam//echam6.3.04p1-initial-monthly/log//echam6.3.04p1-initial-monthly_echam_prepcompute_20000101-20000131_454.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/echam//echam6.3.04p1-initial-monthly/run_20000101-20000131/log//echam6.3.04p1-initial-monthly_echam_prepcompute_20000101-20000131_454.log # no provenance info
+  esm_tools_version: 6.72.0 # no provenance info
+  logfile_path: <TEST_DIR>/run/echam//echam6.3.04p1-initial-monthly/log//echam6.3.04p1-initial-monthly_echam_prepcompute_20000101-20000131_499.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/echam//echam6.3.04p1-initial-monthly/run_20000101-20000131/log//echam6.3.04p1-initial-monthly_echam_prepcompute_20000101-20000131_499.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -710,6 +688,15 @@ general:
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:34,col:41
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
+  vcs_info:
+    jsbach: Not a git-controlled model!  # no provenance info
+    hdmodel: No model_dir defined for hdmodel. # no provenance info
+    echam: Not a git-controlled model! # no provenance info
+    esm_tools:
+      path: <CONFIGS_PATH>/../  # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 hdmodel:
   model: hdmodel  # <CONFIGS_PATH>/components/hdmodel/hdmodel.yaml,line:4,col:12
   repository: https://gitlab.dkrz.de/modular_esm/echam6 # <CONFIGS_PATH>/components/hdmodel/hdmodel.yaml,line:5,col:17
@@ -869,7 +856,6 @@ hdmodel:
   restart_out_intermediate:
     hdrestart: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/restart/hdmodel/restart_echam6.3.04p1-initial-monthly_20000131_hdrestart.nc  # no provenance info
   namelists: {}
-  namelist_objs: {}
 computer:
   name: ollie  # <CONFIGS_PATH>/machines/ollie.yaml,line:4,col:11
   accounting: false # <CONFIGS_PATH>/machines/ollie.yaml,line:6,col:17
@@ -2376,204 +2362,6 @@ echam:
     glim_codes: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/ignore/echam/echam6.3.04p1-initial-monthly_200002.01_glim.codes # no provenance info
     spim_codes: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/ignore/echam/echam6.3.04p1-initial-monthly_200002.01_spim.codes # no provenance info
     ism_codes: <TEST_DIR>/run/echam/echam6.3.04p1-initial-monthly/run_20000101-20000131/ignore/echam/echam6.3.04p1-initial-monthly_200002.01_ism.codes # no provenance info
-  namelist_objs:
-    namelist.echam:
-      runctl:
-        dt_start:
-        - 2000  # <CONFIGS_PATH>/components/echam/echam.yaml,line:967,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:968,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:969,col:39
-        dt_stop:
-        - 2000  # <CONFIGS_PATH>/components/echam/echam.yaml,line:971,col:39
-        - 2 # <CONFIGS_PATH>/components/echam/echam.yaml,line:972,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:973,col:39
-        putrerun:
-        - 1  # <CONFIGS_PATH>/components/echam/echam.yaml,line:982,col:39
-        - months # <CONFIGS_PATH>/components/echam/echam.yaml,line:983,col:39
-        - first # <CONFIGS_PATH>/components/echam/echam.yaml,line:984,col:39
-        - 0 # <CONFIGS_PATH>/components/echam/echam.yaml,line:985,col:39
-        lfractional_mask: false  # no provenance info
-        lresume: false # <CONFIGS_PATH>/components/echam/echam.yaml,line:978,col:38
-        out_datapath: <TEST_DIR>/run/echam//echam6.3.04p1-initial-monthly/run_20000101-20000131/work/ # <CONFIGS_PATH>/components/echam/echam.yaml,line:986,col:43
-        out_expname: echam6.3.04p1-initial-monthly # <CONFIGS_PATH>/components/echam/echam.yaml,line:965,col:42
-        rerun_filetype: 4 # no provenance info
-        delta_time: 450 # <CONFIGS_PATH>/components/echam/echam.yaml,line:980,col:41
-        putdata:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        nproma: 8  # no provenance info
-        lcouple: false # <CONFIGS_PATH>/components/echam/echam.yaml,line:979,col:38
-        getocean:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        putocean:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        lcouple_co2: true  # no provenance info
-        default_output: false # no provenance info
-        dt_resume:
-        - 2000  # <CONFIGS_PATH>/components/echam/echam.yaml,line:975,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:976,col:39
-        - 1 # <CONFIGS_PATH>/components/echam/echam.yaml,line:977,col:39
-      parctl:
-        nproca: 24  # <CONFIGS_PATH>/components/echam/echam.yaml,line:988,col:37
-        nprocb: 24 # <CONFIGS_PATH>/components/echam/echam.yaml,line:989,col:37
-      submodelctl:
-        lmethox: true  # no provenance info
-      submdiagctl:
-        vphysc_lpost: false  # no provenance info
-      _grp_mvstreamctl_0:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: spim  # no provenance info
-        source: sp # no provenance info
-        variables:
-        - st:mean  # no provenance info
-        - svo:mean # no provenance info
-        - lsp:mean # no provenance info
-        - sd:mean # no provenance info
-      _grp_mvstreamctl_1:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: glim  # no provenance info
-        source: gl # no provenance info
-        variables:
-        - xl:mean  # no provenance info
-        - xi:mean # no provenance info
-      _grp_mvstreamctl_2:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: aclcim  # no provenance info
-        source: g3b # no provenance info
-        variables: aclc:mean # no provenance info
-      _grp_mvstreamctl_3:
-        interval:
-        - 1  # no provenance info
-        - months # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: g3bim  # no provenance info
-        source: g3b # no provenance info
-        variables:
-        - t2min:min  # no provenance info
-        - t2max:max # no provenance info
-        - topmax:mean # no provenance info
-      _grp_mvstreamctl_4:
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: glday  # no provenance info
-        source: gl # no provenance info
-        variables: q:mean # no provenance info
-      _grp_mvstreamctl_5:
-        target: g3bday  # no provenance info
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        source: g3b  # no provenance info
-        meannam:
-        - tslm1  # no provenance info
-        - tsi # no provenance info
-      _grp_mvstreamctl_6:
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: g3bid  # no provenance info
-        source: g3b # no provenance info
-        variables:
-        - u10:mean  # no provenance info
-        - v10:mean # no provenance info
-        - temp2:mean # no provenance info
-        - relhum:mean # no provenance info
-        - albedo:mean # no provenance info
-        - dew2:mean # no provenance info
-        - ws:mean # no provenance info
-        - sn:mean # no provenance info
-        - wimax:max # no provenance info
-        - t2min:min # no provenance info
-        - t2max:max # no provenance info
-      _grp_mvstreamctl_7:
-        interval:
-        - 1  # no provenance info
-        - days # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: jsbid  # no provenance info
-        source: jsbach # no provenance info
-        variables: layer_moisture:mean # no provenance info
-      _grp_mvstreamctl_8:
-        interval:
-        - 6  # no provenance info
-        - hours # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: sp6h  # no provenance info
-        source: sp # no provenance info
-        variables:
-        - st:mean  # no provenance info
-        - svo:mean # no provenance info
-        - lsp:mean # no provenance info
-        - sd:mean # no provenance info
-      _grp_mvstreamctl_9:
-        interval:
-        - 1  # no provenance info
-        - hours # no provenance info
-        - last # no provenance info
-        - 0 # no provenance info
-        target: g3b1hi  # no provenance info
-        source: g3b # no provenance info
-        variables:
-        - u10:inst  # no provenance info
-        - v10:inst # no provenance info
-        - wimax:max # no provenance info
-      set_stream_element:
-        stream: aclcim  # no provenance info
-        name: aclc # no provenance info
-        code: 162 # no provenance info
-        lpost: 1 # no provenance info
-      _grp_set_stream_0:
-        stream: jsbach  # no provenance info
-        lpost: 0 # no provenance info
-      _grp_set_stream_1:
-        stream: land  # no provenance info
-        lpost: 0 # no provenance info
-      _grp_set_stream_2:
-        stream: veg  # no provenance info
-        lpost: 0 # no provenance info
-      _grp_set_stream_3:
-        stream: yasso  # no provenance info
-        lpost: 0 # no provenance info
-      radctl:
-        iaero: 3  # no provenance info
-        io3: 4 # no provenance info
-        isolrad: 6 # no provenance info
-        ich4: 3 # no provenance info
-        in2o: 3 # no provenance info
-        co2vmr: 0.000284316986084 # no provenance info
-        ch4vmr: 8.082490234375e-07 # no provenance info
-        n2ovmr: 2.730210571289e-07 # no provenance info
-        yr_perp: 1850 # no provenance info
 defaults:
   clean_command: rm -rf build CMakeCache.txt  # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:1,col:16
   comp_command: mkdir -p build; cd build; cmake ..;   make install -j `nproc --all` # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:2,col:15

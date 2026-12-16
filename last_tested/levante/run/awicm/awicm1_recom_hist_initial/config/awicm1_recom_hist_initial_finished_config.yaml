@@ -2265,7 +2265,7 @@ computer:
     LD_LIBRARY_PATH[(0)]: $HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:357,col:39
     LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
     LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:363,col:39
-    ACCOUNT: ab0995 # no provenance info
+    ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/awicm/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/awicm/awicm-1.0-recom # no provenance info
   load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:140,col:18
@@ -2323,12 +2323,12 @@ computer:
   nnodes: 1 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:152,col:13
   model: computer # no provenance info
   add_export_vars:
-    ACCOUNT: ab0995  # no provenance info
+    ACCOUNT: None  # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/awicm/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/awicm/awicm-1.0-recom # no provenance info
   post_run_commands:
   - '@conda_activate@'  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:55,col:11
-  launched_with_conda: true  # no provenance info
+  launched_with_conda: false  # no provenance info
   heterogeneous_parallelization: false # no provenance info
   load_python_command: []
   lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:157,col:22
@@ -2343,7 +2343,7 @@ computer:
   libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:307,col:29
   libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:26
   tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:23
-  accounting_flag: --account=ab0995 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
+  accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: cores # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:79,col:23
   srun_execution_command: srun -l --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:80,col:37
   hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:36,col:58
@@ -2408,7 +2408,7 @@ general:
   - recom # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:45,col:15
   setup_name: awicm  # <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/awicm1_recom_hist_initial.yaml,line:8,col:17
   post_processing: 0 # <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/awicm1_recom_hist_initial.yaml,line:11,col:22
-  account: ab0995 # <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/awicm1_recom_hist_initial.yaml,line:12,col:14
+  account: None # <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/awicm1_recom_hist_initial.yaml,line:12,col:14
   compute_time: 02:00:00 # <CONFIGS_PATH>/setups/awicm/awicm.yaml,line:28,col:39
   use_venv: false # no provenance info
   base_dir: <TEST_DIR>/run/awicm/ # <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/awicm1_recom_hist_initial.yaml,line:16,col:15
@@ -2427,7 +2427,7 @@ general:
   verbose: false # no provenance info
   contained_run: # no provenance info
   open_run: true # no provenance info
-  check: false # no provenance info
+  check: true # no provenance info
   modify_config_file: # no provenance info
   last_jobtype: prepcompute # no provenance info
   task: prepcompute # no provenance info
@@ -2443,7 +2443,7 @@ general:
   ignore_config_warnings: false # no provenance info
   computer_name: levante # no provenance info
   jobtype: prepcompute # no provenance info
-  original_command: awicm1_recom_hist_initial.yaml -e awicm1_recom_hist_initial --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+  original_command: awicm1_recom_hist_initial.yaml -e awicm1_recom_hist_initial --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
   started_from: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/ # no provenance info
   scriptname: awicm1_recom_hist_initial.yaml # no provenance info
   isinteractive: false # no provenance info
@@ -2478,7 +2478,7 @@ general:
     contained_run: # no provenance info
     open_run: true # no provenance info
     expid: awicm1_recom_hist_initial # no provenance info
-    check: false # no provenance info
+    check: true # no provenance info
     modify_config_file: # no provenance info
     last_jobtype: prepcompute # no provenance info
     task: prepcompute # no provenance info
@@ -2495,7 +2495,7 @@ general:
     computer_name: levante # no provenance info
     jobtype: prepcompute # no provenance info
     use_venv: false # no provenance info
-    original_command: awicm1_recom_hist_initial.yaml -e awicm1_recom_hist_initial --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+    original_command: awicm1_recom_hist_initial.yaml -e awicm1_recom_hist_initial --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
     started_from: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/ # no provenance info
     scriptname: awicm1_recom_hist_initial.yaml # no provenance info
     runscript_abspath: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/scripts/awicm1_recom_hist_initial.yaml # no provenance info
@@ -2676,14 +2676,14 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 1170224 # no provenance info
+  jobid: 498 # no provenance info
   batch: slurm # no provenance info
   coupler_config_dir: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/run_20070101-20070131/config/oasis3mct/ # no provenance info
   coupler: oasis3mct # no provenance info
   experiment_log_file: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/log//awicm1_recom_hist_initial_awicm.log # no provenance info
   esm_tools_version: 6.72.0 # no provenance info
-  logfile_path: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/log//awicm1_recom_hist_initial_awicm_prepcompute_20070101-20070131_1170224.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/run_20070101-20070131/log//awicm1_recom_hist_initial_awicm_prepcompute_20070101-20070131_1170224.log # no provenance info
+  logfile_path: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/log//awicm1_recom_hist_initial_awicm_prepcompute_20070101-20070131_498.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/run_20070101-20070131/log//awicm1_recom_hist_initial_awicm_prepcompute_20070101-20070131_498.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -2704,27 +2704,15 @@ general:
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
   vcs_info:
-    echam:
-      path: <TEST_DIR>/comp/awicm/awicm-1.0-recom/echam-6.3.04p1  # no provenance info
-      hash: 5a24ff7 # no provenance info
-      branch_name: co2_coupling # no provenance info
-      diffs: '' # no provenance info
-    fesom: Not a git-controlled model!  # no provenance info
-    oasis3mct:
-      path: <TEST_DIR>/comp/awicm/awicm-1.0-recom/oasis  # no provenance info
-      hash: 1681c1a # no provenance info
-      branch_name: v2.8 # no provenance info
-      diffs: '' # no provenance info
-    recom:
-      path: <TEST_DIR>/comp/awicm/awicm-1.0-recom/recom  # no provenance info
-      hash: b1bee01 # no provenance info
-      branch_name: oxygen # no provenance info
-      diffs: '' # no provenance info
+    echam: Not a git-controlled model!  # no provenance info
+    fesom: Not a git-controlled model! # no provenance info
+    oasis3mct: Not a git-controlled model! # no provenance info
+    recom: Not a git-controlled model! # no provenance info
     esm_tools:
       path: <CONFIGS_PATH>/../  # no provenance info
       hash: f7c0e490d # no provenance info
-      branch_name: v6.68.0-rc.4/dev # no provenance info
-      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..3e8819b59 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit 3e8819b59f468287b5448fa30ee7573f1f6e99ba" # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 fesom:
   model: fesom  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:6,col:12
   type: ocean # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:7,col:11
@@ -3939,7 +3927,6 @@ oasis3mct:
   bin_sources: {}
   config_sources:
     namcouple: <TEST_DIR>/run/awicm//awicm1_recom_hist_initial/run_20070101-20070131/config/oasis3mct//namcouple  # no provenance info
-    cf_glob_0: <TEST_DIR>/comp/awicm/awicm-1.0-recom/oasis/cf_name_table.txt # no provenance info
   version: 2.8 # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:44,col:14
   available_versions:
   - foci  # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.yaml,line:47,col:7
@@ -4229,7 +4216,6 @@ oasis3mct:
   bin_targets: {}
   config_targets:
     namcouple: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/run_20070101-20070131/work/namcouple  # no provenance info
-    cf_glob_0: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/run_20070101-20070131/work/cf_name_table.txt # no provenance info
   log_targets:
     nout: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/log/oasis3mct/nout.000000  # no provenance info
     debug_r1: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/log/oasis3mct/debug.root.01 # no provenance info
@@ -4300,7 +4286,6 @@ oasis3mct:
   bin_intermediate: {}
   config_intermediate:
     namcouple: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/run_20070101-20070131/config/oasis3mct/namcouple  # no provenance info
-    cf_glob_0: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/run_20070101-20070131/config/oasis3mct/cf_name_table.txt # no provenance info
   log_intermediate:
     nout: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/run_20070101-20070131/log/oasis3mct/nout.000000  # no provenance info
     debug_r1: <TEST_DIR>/run/awicm/awicm1_recom_hist_initial/run_20070101-20070131/log/oasis3mct/debug.root.01 # no provenance info

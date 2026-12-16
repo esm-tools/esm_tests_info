@@ -801,8 +801,8 @@ computer:
   add_export_vars:
     LD_LIBRARY_PATH[(4)]: $LD_LIBRARY_PATH:<TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/run_18500101-18500101/work//lib/fesom/  # <CONFIGS_PATH>/components/fesom/fesom.env.yaml,line:3,col:31
     USER: <USER_ACCOUNT> # no provenance info
-    HOME: <HOME_DIR> # no provenance info
-    ACCOUNT: ab0246 # no provenance info
+    HOME: /github/home # no provenance info
+    ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/icon-fesom/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/icon-fesom/icon-fesom-v2.0 # no provenance info
   name: levante  # <CONFIGS_PATH>/machines/levante.yaml,line:4,col:11
@@ -885,8 +885,8 @@ computer:
     mpi_DIR: $MPIROOT # <CONFIGS_PATH>/machines/levante.yaml,line:235,col:38
     LD_LIBRARY_PATH[(4)]: $LD_LIBRARY_PATH:<TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/run_18500101-18500101/work//lib/fesom/ # <CONFIGS_PATH>/components/fesom/fesom.env.yaml,line:3,col:31
     USER: <USER_ACCOUNT> # no provenance info
-    HOME: <HOME_DIR> # no provenance info
-    ACCOUNT: ab0246 # no provenance info
+    HOME: /github/home # no provenance info
+    ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/icon-fesom/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/icon-fesom/icon-fesom-v2.0 # no provenance info
   load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:140,col:18
@@ -951,7 +951,7 @@ computer:
   additional_flags: --threads-per-core=2 # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:3,col:23
   post_run_commands:
   - '@conda_activate@'  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:55,col:11
-  launched_with_conda: true  # no provenance info
+  launched_with_conda: false  # no provenance info
   heterogeneous_parallelization: false # no provenance info
   load_python_command: []
   lib_aec: ''  # <CONFIGS_PATH>/machines/levante.yaml,line:157,col:22
@@ -971,7 +971,7 @@ computer:
   mod_netcdf_f: netcdf-fortran/4.5.3-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:213,col:35
   mod_hdf5: hdf5/1.12.1-openmpi-4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:214,col:31
   netcdf_cxx_root: /work/ab0995/HPC_libraries/intel-oneapi-compilers/2022.0.1-gcc-11.2.0/openmpi/4.1.2-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:215,col:38
-  accounting_flag: --account=ab0246 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
+  accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: cores # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:79,col:23
   srun_execution_command: srun -l --kill-on-bad-exit=1 --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:80,col:37
   execution_command: srun -l --kill-on-bad-exit=1 --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:85,col:40
@@ -1034,10 +1034,10 @@ general:
   - fesom # <CONFIGS_PATH>/setups/icon-fesom/icon-fesom.yaml,line:16,col:7
   - yac # <CONFIGS_PATH>/setups/icon-fesom/icon-fesom.yaml,line:17,col:7
   use_venv: false # no provenance info
-  homedir: <HOME_DIR> # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:19,col:13
+  homedir: /github/home # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:19,col:13
   setup_name: icon-fesom # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:20,col:16
   compute_time: 00:08:00 # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:21,col:18
-  account: ab0246 # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:22,col:13
+  account: None # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:22,col:13
   base_dir: <TEST_DIR>/run/icon-fesom/ # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:23,col:14
   initial_date: '1850-01-01T00:00:00' # no provenance info
   final_date: '1850-01-03T00:00:00' # no provenance info
@@ -1051,7 +1051,7 @@ general:
   verbose: false # no provenance info
   contained_run: # no provenance info
   open_run: true # no provenance info
-  check: false # no provenance info
+  check: true # no provenance info
   modify_config_file: # no provenance info
   last_jobtype: prepcompute # no provenance info
   task: prepcompute # no provenance info
@@ -1067,7 +1067,7 @@ general:
   ignore_config_warnings: false # no provenance info
   computer_name: levante # no provenance info
   jobtype: prepcompute # no provenance info
-  original_command: icon-fesom-pictl-v2-daily.yaml -e icon-fesom-pictl-v2-daily --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+  original_command: icon-fesom-pictl-v2-daily.yaml -e icon-fesom-pictl-v2-daily --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
   started_from: <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/ # no provenance info
   scriptname: icon-fesom-pictl-v2-daily.yaml # no provenance info
   isinteractive: false # no provenance info
@@ -1102,7 +1102,7 @@ general:
     contained_run: # no provenance info
     open_run: true # no provenance info
     expid: icon-fesom-pictl-v2-daily # no provenance info
-    check: false # no provenance info
+    check: true # no provenance info
     modify_config_file: # no provenance info
     last_jobtype: prepcompute # no provenance info
     task: prepcompute # no provenance info
@@ -1119,7 +1119,7 @@ general:
     computer_name: levante # no provenance info
     jobtype: prepcompute # no provenance info
     use_venv: false # no provenance info
-    original_command: icon-fesom-pictl-v2-daily.yaml -e icon-fesom-pictl-v2-daily --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+    original_command: icon-fesom-pictl-v2-daily.yaml -e icon-fesom-pictl-v2-daily --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
     started_from: <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/ # no provenance info
     scriptname: icon-fesom-pictl-v2-daily.yaml # no provenance info
     runscript_abspath: <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml # no provenance info
@@ -1314,21 +1314,21 @@ general:
         run_after: tidy # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:95,col:36
         script_dir: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/scripts/fesom # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:96,col:37
         submit_to_batch_system: true # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:97,col:49
-        script: Subjob_tripy.sh <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-03T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/icon-fesom/ icon-fesom-pictl-v2-daily python3 True modvis.dkrz.de /var/www/projects/ab0246/<USER_ACCOUNT>/icon-fesom-pictl-v2-daily # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:98,col:33
+        script: Subjob_tripy.sh <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-03T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/icon-fesom/ icon-fesom-pictl-v2-daily python3 True modvis.dkrz.de /var/www/projects/None/<USER_ACCOUNT>/icon-fesom-pictl-v2-daily # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:98,col:33
         nproc: 1 # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:99,col:32
         subjob_cluster: Tripy_Fesom # no provenance info
     last_task_in_queue: tidy  # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:89,col:40
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:89,col:40
   submitted: false  # no provenance info
-  jobid: 2437264 # no provenance info
+  jobid: 609 # no provenance info
   batch: slurm # no provenance info
   coupler_config_dir: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/run_18500101-18500101/config/yac/ # no provenance info
   coupler: yac # no provenance info
   experiment_log_file: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/log//icon-fesom-pictl-v2-daily_icon-fesom.log # no provenance info
   esm_tools_version: 6.72.0 # no provenance info
-  logfile_path: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/log//icon-fesom-pictl-v2-daily_icon-fesom_prepcompute_18500101-18500101_2437264.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/run_18500101-18500101/log//icon-fesom-pictl-v2-daily_icon-fesom_prepcompute_18500101-18500101_2437264.log # no provenance info
+  logfile_path: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/log//icon-fesom-pictl-v2-daily_icon-fesom_prepcompute_18500101-18500101_609.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/run_18500101-18500101/log//icon-fesom-pictl-v2-daily_icon-fesom_prepcompute_18500101-18500101_609.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -1349,22 +1349,14 @@ general:
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
   vcs_info:
-    icon:
-      path: <TEST_DIR>/comp/icon-fesom/icon-fesom-v2.0/icon  # no provenance info
-      hash: 289490d6c # no provenance info
-      branch_name: release-2025.04-public # no provenance info
-      diffs: '' # no provenance info
-    fesom:
-      path: <TEST_DIR>/comp/icon-fesom/icon-fesom-v2.0/fesom-2.6  # no provenance info
-      hash: 075af145 # no provenance info
-      branch_name: fesom2-with-yac # no provenance info
-      diffs: '' # no provenance info
-    yac: Not a git-controlled model!  # no provenance info
+    icon: Not a git-controlled model!  # no provenance info
+    fesom: Not a git-controlled model! # no provenance info
+    yac: Not a git-controlled model! # no provenance info
     esm_tools:
       path: <CONFIGS_PATH>/../  # no provenance info
-      hash: bfa722764 # no provenance info
-      branch_name: v6.68.0-rc.4/dev # no provenance info
-      diffs: "diff --git a/configs/components/icon/icon.yaml b/configs/components/icon/icon.yaml\nindex 5c3bfa1d2..be2dc0cdb 100644\n--- a/configs/components/icon/icon.yaml\n+++ b/configs/components/icon/icon.yaml\n@@ -25,6 +25,7 @@ icon:\n \n    clean_command: ${defaults.clean_command}\n    executable: icon   \n+   destination: icon\n    # TODO: decide whether we wan't to treat jsbach and hd\n    # as separate models as we do it with ECHAM6\n    #include_models:\n@@ -166,7 +167,7 @@ icon:\n             msg_level: 1\n             restart_filename: ${expid}_restart_atm_<rsttime>.mfr\n          radiation_nml:\n-            ecrad_data_path: ${model_dir}/icon/externals/ecrad/data/ \n+            ecrad_data_path: ${model_dir}/externals/ecrad/data/ \n          output_nml:\n             # TODO: different file names, look at f90nml issue\n             # output_filename: ${expid}\n@@ -265,7 +266,7 @@ icon:\n       #   restart_atm_mfr: ${expid}_restart_atm_${end_rsttime}.mfr/*\n \n    bin_sources:\n-       bin_tag: ${model_dir}/bin/${executable} # This would be the normal way to do it\n+       bin_tag: ${general.model_dir}/bin/${executable} # This would be the normal way to do it\n \n    #\n    # input and forcing files\n@@ -372,17 +373,17 @@ icon:\n \n    input_sources:\n       # input files distributed with the source code\n-      cloud_optics: ${model_dir}/icon/data/ECHAM6_CldOptProps.nc\n-      radrrtm: ${model_dir}/icon/externals/ecrad/data/RADRRTM\n-      radsrtm: ${model_dir}/icon/externals/ecrad/data/RADSRTM\n-      socrates_droplet_rrtm: ${model_dir}/icon/externals/ecrad/data/socrates_droplet_scattering_rrtm.nc\n-      fu_ice_rrtm: ${model_dir}/icon/externals/ecrad/data/fu_ice_scattering_rrtm.nc\n-      mcica_gamma: ${model_dir}/icon/externals/ecrad/data/mcica_gamma.nc\n-      macv2_sp: ${model_dir}/icon/data/MACv2.0-SP_v1.nc\n+      cloud_optics: ${model_dir}/data/ECHAM6_CldOptProps.nc\n+      radrrtm: ${model_dir}/externals/ecrad/data/RADRRTM\n+      radsrtm: ${model_dir}/externals/ecrad/data/RADSRTM\n+      socrates_droplet_rrtm: ${model_dir}/externals/ecrad/data/socrates_droplet_scattering_rrtm.nc\n+      fu_ice_rrtm: ${model_dir}/externals/ecrad/data/fu_ice_scattering_rrtm.nc\n+      mcica_gamma: ${model_dir}/externals/ecrad/data/mcica_gamma.nc\n+      macv2_sp: ${model_dir}/data/MACv2.0-SP_v1.nc\n       # \"dictionary\" describing the translation of user-defined shortnames with names used\n       # in ICON's \"add_var\" call\n-      #vardict: ${model_dir}/icon/run/dict.iconam.mpim\n-      dictlatbc: ${model_dir}/icon/run/dict.latbc\n+      #vardict: ${model_dir}/run/dict.iconam.mpim\n+      dictlatbc: ${model_dir}/run/dict.latbc\n \n       # ICON grid description file\n       # TODO: implement nested grids correctly\n@@ -417,7 +418,7 @@ icon:\n       bc_land_sso: ${jsbach_ic_dir}/bc_land_sso.nc\n       bc_land_phys: ${jsbach_ic_dir}/bc_land_phys.nc\n       bc_land_soil: ${jsbach_ic_dir}/bc_land_soil.nc\n-      lctlib: ${model_dir}/icon/externals/jsbach/data/lctlib_nlct21.def\n+      lctlib: ${model_dir}/externals/jsbach/data/lctlib_nlct21.def\n \n       # HD model \n       bc_land_hd: ${jsbach_ic_dir}/hdpara_r2b4_0012_CORE2_sc_hfrac_s_v1.nc\ndiff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..2c1e7caf2 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit 2c1e7caf264a411ff8793a51be3c22c53b022d7f" # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 fesom:
   model: fesom  # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:4,col:12
   branch: yac # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:28,col:17
@@ -2317,10 +2309,10 @@ fesom:
   - copy_all_results_to_exp # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:749,col:7
   - clean_run_dir # <CONFIGS_PATH>/components/fesom/fesom-2.6.yaml,line:750,col:7
   with_tripyview: true # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:59,col:21
-  vis_project: ab0246 # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:60,col:18
+  vis_project: None # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:60,col:18
   vis_user: <USER_ACCOUNT> # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:61,col:15
   vis_server: modvis.dkrz.de # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:69,col:25
-  vis_publicdir: /var/www/projects/ab0246/<USER_ACCOUNT>/icon-fesom-pictl-v2-daily # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:70,col:28
+  vis_publicdir: /var/www/projects/None/<USER_ACCOUNT>/icon-fesom-pictl-v2-daily # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:70,col:28
   vis_sync: true # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:71,col:23
   tripyview_conda_module: python3 # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:72,col:37
   scripts_files:
@@ -2413,7 +2405,7 @@ fesom:
         run_after: tidy # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:95,col:36
         script_dir: <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/scripts/fesom # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:96,col:37
         submit_to_batch_system: true # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:97,col:49
-        script: Subjob_tripy.sh <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-03T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/icon-fesom/ icon-fesom-pictl-v2-daily python3 True modvis.dkrz.de /var/www/projects/ab0246/<USER_ACCOUNT>/icon-fesom-pictl-v2-daily # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:98,col:33
+        script: Subjob_tripy.sh <TEST_DIR>/run/icon-fesom//icon-fesom-pictl-v2-daily/outdata/fesom/ 1850-01-01T00:00:00 1850-01-02T00:00:00 1850-01-01T00:00:00 1850-01-03T00:00:00 /pool/data/AWICM//FESOM2/MESHES_FESOM2.1//core2/ <TEST_DIR>/run/icon-fesom/ icon-fesom-pictl-v2-daily python3 True modvis.dkrz.de /var/www/projects/None/<USER_ACCOUNT>/icon-fesom-pictl-v2-daily # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:98,col:33
         nproc: 1 # <CONFIGS_PATH>/components/fesom/fesom.tripyview.yaml,line:99,col:32
   input_sources:
     fesom_griddes: /work/bb0519/foci_input2/ICON-FESOM/YAC/core2_griddes_elements.nc  # <TEST_DIR>/run/icon-fesom/icon-fesom-pictl-v2-daily/scripts/icon-fesom-pictl-v2-daily.yaml,line:96,col:23

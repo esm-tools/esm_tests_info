@@ -1038,7 +1038,7 @@ computer:
     LD_LIBRARY_PATH[(0)]: $HDF5ROOT/lib:$NETCDFROOT/lib:$NETCDFFROOT/lib:$AEC_ROOT/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:357,col:39
     LD_LIBRARY_PATH[(1)]: /sw/spack-levante/intel-oneapi-mkl-2022.0.1-ttdktf/mkl/2022.0.1/lib/intel64:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:360,col:39
     LD_LIBRARY_PATH[(2)]: /sw/spack-levante/intel-oneapi-mpi-2021.5.0-mrcss7/mpi/2021.5.0/libfabric/lib:$LD_LIBRARY_PATH # <CONFIGS_PATH>/machines/levante.yaml,line:363,col:39
-    ACCOUNT: ab0246 # no provenance info
+    ACCOUNT: None # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/foci/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/foci/foci-default # no provenance info
   load_python: false  # <CONFIGS_PATH>/machines/levante.yaml,line:140,col:18
@@ -1096,12 +1096,12 @@ computer:
   nnodes: 1 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:152,col:13
   model: computer # no provenance info
   add_export_vars:
-    ACCOUNT: ab0246  # no provenance info
+    ACCOUNT: None  # no provenance info
     ESM_TESTING_DIR: <TEST_DIR>/run/foci/ # no provenance info
     MODEL_DIR: <TEST_DIR>/comp/foci/foci-default # no provenance info
   post_run_commands:
   - '@conda_activate@'  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:55,col:11
-  launched_with_conda: true  # no provenance info
+  launched_with_conda: false  # no provenance info
   heterogeneous_parallelization: false # no provenance info
   load_python_command: []
   lib_aec: '$AEC_ROOT/lib:'  # <CONFIGS_PATH>/machines/levante.yaml,line:150,col:22
@@ -1116,7 +1116,7 @@ computer:
   libaec_version: 1.0.5-intel-2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:307,col:29
   libaec_path: /sw/spack-levante/libaec-1.0.5-gij7yv # <CONFIGS_PATH>/machines/levante.yaml,line:308,col:26
   tbb_path: /sw/spack-levante/intel-oneapi-compilers-2022.0.1-an2cbq/tbb/2021.5.0 # <CONFIGS_PATH>/machines/levante.yaml,line:309,col:23
-  accounting_flag: --account=ab0246 # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
+  accounting_flag: --account=None # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:28,col:38
   cpu_bind: cores # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:79,col:23
   srun_execution_command: srun -l --cpu-bind=cores --distribution=cyclic:cyclic --hint=nomultithread --multi-prog hostfile_srun # <CONFIGS_PATH>/other_software/batch_system/slurm.yaml,line:80,col:37
   hyperthreading_flag: --ntasks-per-core=1 # <CONFIGS_PATH>/machines/levante.yaml,line:36,col:58
@@ -1206,7 +1206,7 @@ general:
   initial_date: '1850-01-01T00:00:00' # no provenance info
   final_date: '1850-01-03T00:00:00' # no provenance info
   nday: 1 # no provenance info
-  account: ab0246 # <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml,line:14,col:13
+  account: None # <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml,line:14,col:13
   base_dir: <TEST_DIR>/run/foci/ # <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml,line:15,col:14
   runscript_abspath: <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml # no provenance info
   additional_files: []
@@ -1216,7 +1216,7 @@ general:
   task_log_files: false # no provenance info
   contained_run: # no provenance info
   open_run: true # no provenance info
-  check: false # no provenance info
+  check: true # no provenance info
   modify_config_file: # no provenance info
   last_jobtype: prepcompute # no provenance info
   task: prepcompute # no provenance info
@@ -1232,7 +1232,7 @@ general:
   ignore_config_warnings: false # no provenance info
   computer_name: levante # no provenance info
   jobtype: prepcompute # no provenance info
-  original_command: foci-initial-piCtl-test_daily_restart_lowcpu.yaml -e foci-initial-piCtl-test_daily_restart_lowcpu --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+  original_command: foci-initial-piCtl-test_daily_restart_lowcpu.yaml -e foci-initial-piCtl-test_daily_restart_lowcpu --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
   started_from: <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/ # no provenance info
   scriptname: foci-initial-piCtl-test_daily_restart_lowcpu.yaml # no provenance info
   isinteractive: false # no provenance info
@@ -1267,7 +1267,7 @@ general:
     contained_run: # no provenance info
     open_run: true # no provenance info
     expid: foci-initial-piCtl-test_daily_restart_lowcpu # no provenance info
-    check: false # no provenance info
+    check: true # no provenance info
     modify_config_file: # no provenance info
     last_jobtype: prepcompute # no provenance info
     task: prepcompute # no provenance info
@@ -1284,7 +1284,7 @@ general:
     computer_name: levante # no provenance info
     jobtype: prepcompute # no provenance info
     use_venv: false # no provenance info
-    original_command: foci-initial-piCtl-test_daily_restart_lowcpu.yaml -e foci-initial-piCtl-test_daily_restart_lowcpu --open-run --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
+    original_command: foci-initial-piCtl-test_daily_restart_lowcpu.yaml -e foci-initial-piCtl-test_daily_restart_lowcpu --open-run -c --computer levante --no-motd --last-jobtype prepcompute -t prepcompute # no provenance info
     started_from: <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/ # no provenance info
     scriptname: foci-initial-piCtl-test_daily_restart_lowcpu.yaml # no provenance info
     runscript_abspath: <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml # no provenance info
@@ -1464,14 +1464,14 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 435870 # no provenance info
+  jobid: 498 # no provenance info
   batch: slurm # no provenance info
   coupler_config_dir: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/config/oasis3mct/ # no provenance info
   coupler: oasis3mct # no provenance info
   experiment_log_file: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/log//foci-initial-piCtl-test_daily_restart_lowcpu_foci.log # no provenance info
   esm_tools_version: 6.72.0 # no provenance info
-  logfile_path: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/log//foci-initial-piCtl-test_daily_restart_lowcpu_foci_prepcompute_18500101-18500101_435870.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/log//foci-initial-piCtl-test_daily_restart_lowcpu_foci_prepcompute_18500101-18500101_435870.log # no provenance info
+  logfile_path: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/log//foci-initial-piCtl-test_daily_restart_lowcpu_foci_prepcompute_18500101-18500101_498.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/log//foci-initial-piCtl-test_daily_restart_lowcpu_foci_prepcompute_18500101-18500101_498.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -1492,31 +1492,15 @@ general:
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
   vcs_info:
-    echam:
-      path: <TEST_DIR>/comp/foci/foci-default/echam-6.3.05p2-foci  # no provenance info
-      hash: f55a48a # no provenance info
-      branch_name: esm-tools # no provenance info
-      diffs: "diff --git a/CMakeLists.txt b/CMakeLists.txt\nindex 8bff9ee..aed7ed8 100644\n--- a/CMakeLists.txt\n+++ b/CMakeLists.txt\n@@ -8,5 +8,5 @@ endif()\n \n project(ECHAM6)\n set(TOPLEVEL_DIR ${CMAKE_CURRENT_LIST_DIR})\n-set(ECHAM6_COUPLED OFF CACHE BOOL \"compile coupled standalone or with oasis support (i.e. coupled)\")\n+set(ECHAM6_COUPLED ON CACHE BOOL \"compile coupled standalone or with oasis support (i.e. coupled)\")\n add_subdirectory(src/echam)" # no provenance info
-    nemo:
-      path: <TEST_DIR>/comp/foci/foci-default/nemo-ORCA05_LIM2_KCM_AOW  # no provenance info
-      hash: 029bd6e # no provenance info
-      branch_name: esm-tools # no provenance info
-      diffs: "diff --git a/CONFIG/cfg.txt b/CONFIG/cfg.txt\nindex 6aa877f..56f64ec 100644\n--- a/CONFIG/cfg.txt\n+++ b/CONFIG/cfg.txt\n@@ -1,2 +1 @@\n-GYRE_XIOS OPA_SRC\n-GYRE OPA_SRC\n+ORCA05_LIM2_KCM_AOW OPA_SRC TOP_SRC LIM_SRC_2" # no provenance info
-    xios:
-      path: <TEST_DIR>/comp/foci/foci-default/xios  # no provenance info
-      hash: 6ba09e6b # no provenance info
-      branch_name: 2.5_r2497 # no provenance info
-      diffs: "diff --git a/bld_dir.cfg b/bld_dir.cfg\nindex c983f46e..d504d88a 100644\n--- a/bld_dir.cfg\n+++ b/bld_dir.cfg\n@@ -1,4 +1,4 @@\n-inc    /home/shkifmsw/esm/models/foci-default/xios/.//arch.fcm\n-inc    /home/shkifmsw/esm/models/foci-default/xios/.//config.fcm\n-dir::root  /home/shkifmsw/esm/models/foci-default/xios/./\n-src::blitz /home/shkifmsw/esm/models/foci-default/xios/extern/blitz/src\n+inc    <TEST_DIR>/comp/foci/foci-default/xios/.//arch.fcm\n+inc    <TEST_DIR>/comp/foci/foci-default/xios/.//config.fcm\n+dir::root  <TEST_DIR>/comp/foci/foci-default/xios/./\n+src::blitz <TEST_DIR>/comp/foci/foci-default/xios/extern/blitz/src\ndiff --git a/tools/archive/FCM.tar.gz b/tools/archive/FCM.tar.gz\ndeleted file mode 100644\nindex bca900a6..00000000\nBinary files a/tools/archive/FCM.tar.gz and /dev/null differ\ndiff --git a/tools/archive/blitz.tar.gz b/tools/archive/blitz.tar.gz\ndeleted file mode 100644\nindex 1d79d571..00000000\nBinary files a/tools/archive/blitz.tar.gz and /dev/null differ\ndiff --git a/tools/archive/boost.tar.gz b/tools/archive/boost.tar.gz\ndeleted file mode 100644\nindex 9a4756ed..00000000\nBinary files a/tools/archive/boost.tar.gz and /dev/null differ\ndiff --git a/tools/archive/rapidxml.tar.gz b/tools/archive/rapidxml.tar.gz\ndeleted file mode 100644\nindex cd55cf0f..00000000\nBinary files a/tools/archive/rapidxml.tar.gz and /dev/null differ" # no provenance info
-    oasis3mct:
-      path: <TEST_DIR>/comp/foci/foci-default/oasis  # no provenance info
-      hash: 46d1f5c # no provenance info
-      branch_name: oasis3mct2.8-foci # no provenance info
-      diffs: '' # no provenance info
+    echam: Not a git-controlled model!  # no provenance info
+    nemo: Not a git-controlled model! # no provenance info
+    xios: Not a git-controlled model! # no provenance info
+    oasis3mct: Not a git-controlled model! # no provenance info
     esm_tools:
       path: <CONFIGS_PATH>/../  # no provenance info
-      hash: bfa722764 # no provenance info
-      branch_name: v6.68.0-rc.4/dev # no provenance info
-      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..29b0f0760 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit 29b0f07606f366f4fa4d43fe8647de6621c5c078-dirty" # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 nemo:
   model: nemo  # <CONFIGS_PATH>/components/nemo/nemo.yaml,line:10,col:12
   generation: 3.6 # <CONFIGS_PATH>/components/nemo/nemo.yaml,line:11,col:17
@@ -2622,8 +2606,8 @@ oasis3mct:
     sstocean_recv: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//sstocean_recv # no provenance info
     flxatmos_recv: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//flxatmos_recv # no provenance info
   restart_in_sources:
-    sstocean: /work/bb0519/foci_input2/OASIS3_ECHAM6T63_ORCA05/input/T63_ORCA05//sstocean_18491231-18491231  # no provenance info
-    flxatmos: /work/bb0519/foci_input2/OASIS3_ECHAM6T63_ORCA05/input/T63_ORCA05//flxatmos_18491231-18491231 # no provenance info
+    sstocean: <CONFIGS_PATH>/../src/esm_tests/resources/runscripts/foci/run_files4check_runs/foci-initial-piCtl-test_daily_restart_lowcpu/sstocean_18491231-18491231  # no provenance info
+    flxatmos: <CONFIGS_PATH>/../src/esm_tests/resources/runscripts/foci/run_files4check_runs/foci-initial-piCtl-test_daily_restart_lowcpu/flxatmos_18491231-18491231 # no provenance info
   ignore_sources:
     nout: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//nout.000000  # no provenance info
   model_dir: <TEST_DIR>/comp/foci/foci-default/oasis # <CONFIGS_PATH>/setups/foci/foci.yaml,line:794,col:20
@@ -2853,7 +2837,7 @@ oasis3mct:
   yac_libs: '' # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:42,col:27
   yac_inc_path: '' # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:43,col:31
   yac_lib_path: '' # <CONFIGS_PATH>/components/oasis3mct/oasis3mct.env.yaml,line:44,col:31
-  ini_parent_dir: /work/bb0519/foci_input2/OASIS3_ECHAM6T63_ORCA05/input/T63_ORCA05// # <CONFIGS_PATH>/setups/foci/foci.yaml,line:1568,col:36
+  ini_parent_dir: <CONFIGS_PATH>/../src/esm_tests/resources/runscripts/foci/run_files4check_runs/foci-initial-piCtl-test_daily_restart_lowcpu/ # <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml,line:43,col:29
   leapyear: true # <CONFIGS_PATH>/components/nemo/nemo.yaml,line:2380,col:19
   experiment_analysis_dir: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/analysis/oasis3mct/ # no provenance info
   thisrun_analysis_dir: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/analysis/oasis3mct/ # no provenance info
@@ -2899,7 +2883,7 @@ oasis3mct:
   last_parent_date: '1849-12-31T23:30:00' # no provenance info
   parent_expid: unset # <CONFIGS_PATH>/setups/foci/foci.yaml,line:806,col:28
   parent_date: '18491231' # <CONFIGS_PATH>/setups/foci/foci.yaml,line:807,col:26
-  parent_restart_dir: /work/bb0519/foci_input2/OASIS3_ECHAM6T63_ORCA05/input/T63_ORCA05// # <CONFIGS_PATH>/setups/foci/foci.yaml,line:1568,col:36
+  parent_restart_dir: <CONFIGS_PATH>/../src/esm_tests/resources/runscripts/foci/run_files4check_runs/foci-initial-piCtl-test_daily_restart_lowcpu/ # <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml,line:43,col:29
   outdata_sources:
     AIceFrac_echam6_01.nc: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//AIceFrac_echam6_01.nc  # no provenance info
     OIceFrac_oceanx_01.nc: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//OIceFrac_oceanx_01.nc # no provenance info
@@ -2940,7 +2924,7 @@ oasis3mct:
     O_dQnsdT_oceanx_19.nc: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//O_dQnsdT_oceanx_19.nc # no provenance info
     A_dQnsdT_echam6_19.nc: <TEST_DIR>/run/foci//foci-initial-piCtl-test_daily_restart_lowcpu/run_18500101-18500101/work//A_dQnsdT_echam6_19.nc # no provenance info
   ini_restart_date: *id001
-  ini_restart_dir: /work/bb0519/foci_input2/OASIS3_ECHAM6T63_ORCA05/input/T63_ORCA05// # <CONFIGS_PATH>/setups/foci/foci.yaml,line:1568,col:36
+  ini_restart_dir: <CONFIGS_PATH>/../src/esm_tests/resources/runscripts/foci/run_files4check_runs/foci-initial-piCtl-test_daily_restart_lowcpu/ # <TEST_DIR>/run/foci/foci-initial-piCtl-test_daily_restart_lowcpu/scripts/foci-initial-piCtl-test_daily_restart_lowcpu.yaml,line:43,col:29
   file_movements:
     analysis:
       init_to_exp: copy  # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:29,col:41

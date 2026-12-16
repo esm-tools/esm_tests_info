@@ -289,12 +289,12 @@ general:
     first_task_in_queue: prepcompute # no provenance info
     next_run_triggered_by: tidy # no provenance info
   submitted: false  # no provenance info
-  jobid: 453 # no provenance info
+  jobid: 498 # no provenance info
   batch: slurm # no provenance info
   experiment_log_file: <TEST_DIR>/run/fesom//fesom1.4-initial-monthly/log//fesom1.4-initial-monthly_fesom.log # no provenance info
-  esm_tools_version: 6.71.5 # no provenance info
-  logfile_path: <TEST_DIR>/run/fesom//fesom1.4-initial-monthly/log//fesom1.4-initial-monthly_fesom_prepcompute_19500101-19500101_453.log # no provenance info
-  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom1.4-initial-monthly/run_19500101-19500101/log//fesom1.4-initial-monthly_fesom_prepcompute_19500101-19500101_453.log # no provenance info
+  esm_tools_version: 6.72.0 # no provenance info
+  logfile_path: <TEST_DIR>/run/fesom//fesom1.4-initial-monthly/log//fesom1.4-initial-monthly_fesom_prepcompute_19500101-19500101_498.log # no provenance info
+  logfile_path_in_run: <TEST_DIR>/run/fesom//fesom1.4-initial-monthly/run_19500101-19500101/log//fesom1.4-initial-monthly_fesom_prepcompute_19500101-19500101_498.log # no provenance info
   relevant_filetypes:
   - bin  # no provenance info
   - config # no provenance info
@@ -314,6 +314,13 @@ general:
       work_to_run: copy # <CONFIGS_PATH>/esm_software/esm_runscripts/defaults.yaml,line:34,col:41
   files_source: thisrun  # no provenance info
   files_target: work # no provenance info
+  vcs_info:
+    fesom: Not a git-controlled model!  # no provenance info
+    esm_tools:
+      path: <CONFIGS_PATH>/../  # no provenance info
+      hash: f7c0e490d # no provenance info
+      branch_name: DETACHED HEAD at commit f7c0e490de0c21230f3a38e725bd55fb72f56d8d # no provenance info
+      diffs: "diff --git a/src/esm_tests/resources b/src/esm_tests/resources\nindex 78269d1ca..a229bb8b8 160000\n--- a/src/esm_tests/resources\n+++ b/src/esm_tests/resources\n@@ -1 +1 @@\n-Subproject commit 78269d1cae04241c7a24e6956eb41328087f24c5\n+Subproject commit a229bb8b8a172452fd82dab414d96af17d2f1dc1" # no provenance info
 computer:
   name: ollie  # <CONFIGS_PATH>/machines/ollie.yaml,line:4,col:11
   accounting: false # <CONFIGS_PATH>/machines/ollie.yaml,line:6,col:17
@@ -1640,203 +1647,6 @@ fesom:
   ignore_intermediate:
     gf: <TEST_DIR>/run/fesom/fesom1.4-initial-monthly/run_19500101-19500101/ignore/fesom/goodfile  # no provenance info
     chloro: <TEST_DIR>/run/fesom/fesom1.4-initial-monthly/run_19500101-19500101/ignore/fesom/Chl_Sweeney.dat # no provenance info
-  namelist_objs:
-    namelist.config:
-      modelname:
-        runid: fesom  # no provenance info
-      timestep:
-        step_per_day: 48  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:215,col:43
-        run_length: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:216,col:41
-        run_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:217,col:46
-      clockinit:
-        timenew: 0.0  # no provenance info
-        daynew: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:203,col:37
-        yearnew: 1950 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:204,col:38
-      paths:
-        meshpath: /work/ollie/pool/FESOM/meshes_default/core/  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:209,col:39
-        climatedatapath: /work/ollie/pool/FESOM//hydrography/ # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:211,col:46
-        forcingdatapath: /work/ollie/pool/FESOM//forcing/ # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:208,col:46
-        resultpath: <TEST_DIR>/run/fesom//fesom1.4-initial-monthly/run_19500101-19500101/work/ # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:213,col:41
-      initialization:
-        use_prepared_init_ice: false  # no provenance info
-        oceclimadataname: Winter_PHC3_ts.out # no provenance info
-      inout:
-        restartflag: last  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:219,col:42
-        output_length: 1 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:220,col:44
-        output_length_unit: d # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:221,col:49
-        logfile_outfreq: 100 # no provenance info
-      mesh_def:
-        grid_type: 1  # no provenance info
-      geometry:
-        domain_length: 360.0  # no provenance info
-        cartesian: false # no provenance info
-        fplane: false # no provenance info
-        betaplane: false # no provenance info
-        f_fplane: -0.00014 # no provenance info
-        beta_betaplane: 2e-11 # no provenance info
-        rotated_grid: true # no provenance info
-        force_rotation: true # no provenance info
-        alphaeuler: 50.0 # no provenance info
-        betaeuler: 15.0 # no provenance info
-        gammaeuler: -90.0 # no provenance info
-      calendar:
-        include_fleapyear: false  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:206,col:48
-    namelist.forcing:
-      forcing_exchange_coeff:
-        ce_atm_oce: 0.00175  # no provenance info
-        ch_atm_oce: 0.00175 # no provenance info
-        cd_atm_oce: 0.001 # no provenance info
-        ce_atm_ice: 0.00175 # no provenance info
-        ch_atm_ice: 0.00175 # no provenance info
-        cd_atm_ice: 0.0012 # no provenance info
-      forcing_source:
-        wind_data_source: CORE2  # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:228,col:47
-        rad_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:229,col:46
-        precip_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:230,col:49
-        runoff_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:231,col:49
-        sss_data_source: CORE2 # <CONFIGS_PATH>/components/fesom/fesom.yaml,line:232,col:46
-        wind_ttp_ind: 1 # no provenance info
-        rad_ttp_ind: 2 # no provenance info
-        precip_ttp_ind: 3 # no provenance info
-        runoff_ttp_ind: 4 # no provenance info
-        sss_ttp_ind: 4 # no provenance info
-      forcing_reso: {}
-      forcing_bulk:
-        aomip_drag_coeff: false  # no provenance info
-        ncar_bulk_formulae: true # no provenance info
-      land_ice:
-        use_landice_water: false  # no provenance info
-        landice_start_mon: 5 # no provenance info
-        landice_end_mon: 10 # no provenance info
-    namelist.oce:
-      viscdiff:
-        ah0: 0.0  # no provenance info
-        ahb0: 30000000000000.0 # no provenance info
-        biharmonic_visc: true # no provenance info
-        smagorinsky_visc: true # no provenance info
-        increase_equ_zonal_visc: true # no provenance info
-        fac_visc_increase: 2.0 # no provenance info
-        kh0: 1500.0 # no provenance info
-        kh_flow_depend: true # no provenance info
-        scale_mixing_h: true # no provenance info
-        scale_mixing_type: 2 # no provenance info
-        scalevol: 5800000000.0 # no provenance info
-        redi_gm: true # no provenance info
-        s_neutral_max: 0.01 # no provenance info
-        av0: 0.0001 # no provenance info
-        kv0: 1e-05 # no provenance info
-        kv0_const: false # no provenance info
-        mix_scheme: KPP # no provenance info
-        visc_sh_limit: 0.01 # no provenance info
-        diff_sh_limit: 0.01 # no provenance info
-        double_diffusion: false # no provenance info
-        smooth_blmc: true # no provenance info
-        pp_max_mix_coeff: 0.01 # no provenance info
-        wndmix: 0.0 # no provenance info
-        allow_convect_global: true # no provenance info
-        add_tb04_to_pp: true # no provenance info
-        modiff: 0.01 # no provenance info
-        tidal_mixing: false # no provenance info
-        use_drag_dissipation: true # no provenance info
-        use_wave_dissipation: false # no provenance info
-        read_tide_speed: true # no provenance info
-        default_tide_speed: 0.01 # no provenance info
-        max_drag_diffusivity: 0.005 # no provenance info
-        max_wave_diffusivity: 0.005 # no provenance info
-        tmix_tidalconstituent: M2 # no provenance info
-        tmix_tidalmodelname: tpxo71 # no provenance info
-        brine_rejection_param: true # no provenance info
-        visc_conv_limit: 1.0 # no provenance info
-        diff_conv_limit: 1.0 # no provenance info
-        c_d: 0.0025 # no provenance info
-      boundary:
-        ts_surfbd: true  # no provenance info
-        ref_sss_local: true # no provenance info
-        ref_sss: 34.0 # no provenance info
-        restore_s_surf: 1.929e-06 # no provenance info
-        restore_t_surf: 0.0 # no provenance info
-        balance_salt_water: true # no provenance info
-        buffer_zone: false # no provenance info
-        restore_ts_buff: 2.3148e-06 # no provenance info
-      oce_scheme:
-        gamma_stab: 0.99  # no provenance info
-        gamma_stab_nh: 0.5 # no provenance info
-        gamma_fct: 0.5 # no provenance info
-        alpha_ab: 1.55 # no provenance info
-        alpha_trapez: 0.55 # no provenance info
-        theta_ssh: 0.5 # no provenance info
-        theta_vel: 0.5 # no provenance info
-        use_cori_semi: true # no provenance info
-      denspress:
-        density_linear: false  # no provenance info
-        use_ref_density: true # no provenance info
-      param_freesurf:
-        max_ice_loading: 0.0  # no provenance info
-      tide_obc:
-        nmbr_tidal_cons: 4  # no provenance info
-        tidal_constituent: M2S2K1O1 # no provenance info
-        tidemodelname: tpxo71 # no provenance info
-        tide_opbnd_type: vel # no provenance info
-        tide_amplify_coeff: 0.0 # no provenance info
-      passive_tracer:
-        use_passive_tracer: false  # no provenance info
-        num_passive_tracer: 3 # no provenance info
-        ptr_start_year: 1968 # no provenance info
-        passive_tracer_flux: false # no provenance info
-        passive_tracer_restore: true # no provenance info
-        ptr_restore_in_volume: true # no provenance info
-        ptr_background_value: 0.0 # no provenance info
-        ptr_restore_value: 1.0 # no provenance info
-      age_tracer:
-        use_age_tracer: false  # no provenance info
-        num_age_tracer: 1 # no provenance info
-        age_tracer_start_year: 1947 # no provenance info
-        age_tracer_global_surf: true # no provenance info
-        age_release_in_volume: false # no provenance info
-        zero_age_at_release: true # no provenance info
-        age_tracer_restore_time: 86400.0 # no provenance info
-      tracer_cutoff:
-        limit_salinity: true  # no provenance info
-        salinity_min: 0.5 # no provenance info
-        coeff_limit_salinity: 0.0019 # no provenance info
-    namelist.ice:
-      ice_stress:
-        pstar: 30000.0  # no provenance info
-        c_pressure: 20.0 # no provenance info
-      ice_fric:
-        cd_oce_ice: 0.0055  # no provenance info
-        kh_ice: 0.0 # no provenance info
-      ice_rheology:
-        evp_rheology: true  # no provenance info
-        evp_rheol_steps: 120 # no provenance info
-        evp_tdamp_ratio: 3 # no provenance info
-        vp_rheol_steps: 500 # no provenance info
-      ice_scheme:
-        ice_gamma_fct: 0.1  # no provenance info
-      ice_therm:
-        sice: 4.0  # no provenance info
-        h0: 0.5 # no provenance info
-        emiss_ice: 0.97 # no provenance info
-        emiss_wat: 0.97 # no provenance info
-        albsn: 0.81 # no provenance info
-        albsnm: 0.77 # no provenance info
-        albi: 0.7 # no provenance info
-        albim: 0.68 # no provenance info
-        albw: 0.1 # no provenance info
-    namelist.diag:
-      diag_flag:
-        check_run_state: true  # no provenance info
-        diag_oce: true # no provenance info
-        diag_oce_ke: true # no provenance info
-        diag_oce_energy_conv: false # no provenance info
-        diag_oce_mix_layer: true # no provenance info
-        diag_oce_transp: true # no provenance info
-        diag_oce_gm_vel: false # no provenance info
-        diag_oce_sgs_transp: false # no provenance info
-        diag_oce_kv: false # no provenance info
-        diag_ice: true # no provenance info
-        diag_forcing: true # no provenance info
-        diag_mesh: false # no provenance info
 defaults:
   clean_command: rm -rf build CMakeCache.txt  # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:1,col:16
   comp_command: mkdir -p build; cd build; cmake ..;   make install -j `nproc --all` # <CONFIGS_PATH>/defaults/download_and_compile.yaml,line:2,col:15
