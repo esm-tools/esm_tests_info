@@ -13,7 +13,7 @@ module load netcdf-fortran/4.5.4-openmpi4.1.3-intel2021.6.0
 module load netcdf-cxx4/4.3.1-openmpi4.1.3-intel2021.6.0
 module load eccodes/2.25.0-openmpi4.1.3-intel2021.6.0
 module load libaec/1.0.6-intel2021.6.0
-module load cdo/2.0.5
+module load cdo/2.5.2
 module load nco/5.0.1
 module load git/2.35.2
 module load perl/5.35.0-gcc12.1.0
